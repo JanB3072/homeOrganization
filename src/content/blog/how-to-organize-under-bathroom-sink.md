@@ -80,9 +80,9 @@ Step 4: sort and cut (10 min)
 Pile by pile:
 - Bin the expired. Three-summers-ago sunscreen. That old prescription, the half-solid moisturizer, gone. Meds have real expiry dates; check them.
 - Merge duplicates. You probably have three half-used tubes of the same hand cream. One gets consolidated, keep the unopened backup, recycle the rest.
-- Relocate the strays. Kitchen cleaning sprays, tools, candles. Each goes to its actual home. Under-sink is prime real estate; it only earns it holding bathroom things.
+- Relocate the strays. Kitchen cleaning sprays, tools, candles. Each goes to its actual home. Under-sink is prime real estate; it only earns it holding bathroom things, and backup bottles are better here than in the [shower caddy](/blog/hanging-shower-caddy-storage-hacks/).
 
-A healthy target: this step usually cuts my starting pile by a third before any bin enters the picture. Decluttering first is what makes organizing last; bins around clutter just make tidier clutter.
+A healthy target: this step usually cuts my starting pile by a third before any bin enters the picture, which is the same cut the [20-20 decluttering rule](/blog/20-20-decluttering-rule-explained/) makes. Decluttering first is what makes organizing last; bins around clutter just make tidier clutter.
 
 Step 5: assign zones (10 min)
 
@@ -93,7 +93,7 @@ With the trap traced and the pile cut, give each item a zone by how often you to
 - Above the trap: a shallow shelf or small bin, light items only (cotton pads, small towels).
 - On the trap: nothing. Ever.
 
-Two rules keep it alive: daily items never go in the back (if you reach past something every morning, the system is already dying), and nothing sits in front of the trap (when a leak or clog happens you need access without unloading six containers). I keep daily items in a pull-out basket with a few holes drilled near the top for airflow. Closed bins in this humid spot go musty. The ventilation reasoning is in the materials post.
+Two rules keep it alive: daily items never go in the back (if you reach past something every morning, the system is already dying), and nothing sits in front of the trap (when a leak or clog happens you need access without unloading six containers). I keep daily items in a pull-out basket with a few holes drilled near the top for airflow, or one of the [clear divided bins](/blog/clear-acrylic-bathroom-bins-with-dividers/) that wipe dry in seconds. Closed bins in this humid spot go musty. The ventilation reasoning is in the materials post, and the [magnetic cabinet organizer](/blog/magnetic-organizer-for-bathroom-cabinet/) uses the same door-back space without a shelf.
 
 Step 6: label and schedule (5 min)
 
@@ -117,12 +117,12 @@ Total for my current setup: about $35.
 - 1 absorbent mat, $5▶
 - masking tape + marker for labels, already owned
 
-Skip: multi-tier sliding drawer units (unless your clearance number says otherwise (they rarely fit above the trap), bamboo anything in this humidity, and any bin you buy before measuring. Good news) this is one of the cheapest organizing projects in the house. The hardware matters far less than the order you do it in.
+Skip: multi-tier sliding drawer units (unless your clearance number says otherwise (they rarely fit above the trap), bamboo anything in this humidity, and any bin you buy before measuring. Good news) this is one of the cheapest organizing projects in the house. The hardware matters far less than the order you do it in, and if the cabinet is truly too small, a [rolling cart](/blog/rolling-cart-organization-for-small-bathroom/) or the [shelf above](/blog/diy-bathroom-shelf-organization/) takes the overflow.
 
 Before your first run
 
 Quick checklist: 40 minutes blocked off, a trash bag ready, mild cleaner and a rag, your phone's measuring app or a tape measure, and a repeating monthly reminder to set at the end.
 
-Once this cabinet's done, the same zone logic works everywhere, one shelf at a time. My [over-the-toilet breakdown](/blog/over-the-toilet-storage-ideas/) covers the space directly above it, and if the wardrobe's the real bottleneck, the same measure-first habit is in my [vertical closet post](/blog/vertical-closet-system-maximize-small-wardrobe/). The other end of the same logic is the counter: whatever earns a spot in the open gets picked by usage rate, not by how it looks, which is the whole premise of my [bathroom counter budget](/blog/bathroom-counter-clutter-solutions/).
+Once this cabinet's done, the same zone logic works everywhere, one shelf at a time. My [over-the-toilet breakdown](/blog/over-the-toilet-storage-ideas/) covers the space directly above it, and if the wardrobe's the real bottleneck, the same measure-first habit is in my [vertical closet post](/blog/vertical-closet-system-maximize-small-wardrobe/). The other end of the same logic is the counter: whatever earns a spot in the open gets picked by usage rate, not by how it looks, which is the whole premise of my [bathroom counter budget](/blog/bathroom-counter-clutter-solutions/), and a stone top there adds the [marble care rules](/blog/how-to-clean-marble-vanity-top/).
 
 I'm tracking how long the labels survive on the baskets, my bet is the tape yellows before it peels. I'll report back either way. And the trap this post keeps working around is the same reason some vanities ship drawers with a U-cutout and others ship short ones; the [small vanity guide](/blog/small-bathroom-vanity-with-built-in-storage/) puts numbers on that block of pipe-owned space, and the [hidden storage ladder](/blog/hidden-storage-solutions-for-bathroom-vanity/) extends the same cabinet downward, into the toe-kick and the door backs.

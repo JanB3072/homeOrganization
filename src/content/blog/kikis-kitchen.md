@@ -1,83 +1,112 @@
 ---
-title: "What Is Kiki's Kitchen Known For, and Where Is It Located?"
-description: "Kiki's Kitchen is both a German baking brand and several unrelated American restaurants. Here is what each is known for and where to find it."
-pubDate: "2026-12-05T09:00:00-06:00"
+title: "Baking Supply Storage in a Small Kitchen: Flour, Tins and Half-Used Bags"
+description: "A measured plan for baking ingredients, measuring tools, sheet pans and piping tips in a small apartment kitchen, including where a half bag of flour goes."
+pubDate: "2026-11-16T09:00:00-06:00"
 category: "Kitchen"
 subcategory: "Cabinets"
-tags: ["kitchen-organization", "storage-solutions", "decluttering"]
-keywords: ["kiki's kitchen", "what is kiki's kitchen known for", "where is kiki's kitchen located", "Kikis Kitchen Kiki Aweimer", "Kiki's Kitchen restaurant"]
+tags: ["kitchen-organization", "baking-storage", "baking-gear", "small-kitchen"]
+keywords: ["baking supply storage", "small kitchen baking cabinet", "half bag flour storage", "sheet pan storage small kitchen", "piping tip organizer"]
 takeaways:
-  - "Kikis Kitchen is a German baking and cooking brand built by Kiki and her husband Hamza, with an online shop since 2019."
-  - "The brand says it helped popularise San Sebastian cheesecake and Dubai chocolate in Germany."
-  - "Several unrelated American restaurants also use the name, including diners in California and Tennessee."
-  - "The location depends entirely on which Kiki's Kitchen you mean."
+  - "A half-used 5-pound flour bag measures 6.5 inches wide, 11 inches tall and 4 inches deep, so it will not stand in a 10.5-inch shelf gap."
+  - "Baking tins nest three deep before their rims deform, which sets the height of the tin stack at about 7 inches."
+  - "Measuring cups and spoons share one 10-inch-wide drawer beside the mixing bowl and never live in the flour bin."
+  - "Sheet pans stand vertically in a 7-inch-wide slot, taking less room than a horizontal stack in a 24-inch-wide cabinet."
+  - "Piping tips live in a 2-inch-deep tray, because a deep bin turns small tips into a guessing game."
 faq:
-  - question: "What is Kiki's Kitchen known for?"
-    answer: "The German brand Kikis Kitchen is known for baking and cooking content, and the site says it helped shape two German food trends: San Sebastian cheesecake and Dubai chocolate. It sells baking products, creams, chocolate, tins and tools through its own shop. The American restaurants with the same name are known for different things, mainly breakfast, Southern comfort food and Asian-American dishes."
-  - question: "Where is Kiki's Kitchen located?"
-    answer: "There is no single answer. The German brand operates physical Coffee and Sweets cafes and stores in Bochum at Ruhr Park and in Oberhausen at Westfield Centro, and runs an online shop. Restaurants named Kiki's Kitchen appear in Oxnard, California; Hendersonville, Tennessee; Plainville, Connecticut; Hove in the United Kingdom; and El Rio in the United States."
-  - question: "Who runs Kikis Kitchen in Germany?"
-    answer: "The website introduces Kiki as the face behind the brand and says she and her husband Hamza have shared baking and cooking recipes on social media since 2016. The site reports more than 1.7 million people across YouTube, Instagram and TikTok, over 620,000 customers and more than 150 employees. It does not print a surname on the page I read."
-  - question: "Is Kiki's Kitchen a restaurant or a YouTube channel?"
-    answer: "It can be either, depending on country. In Germany, Kikis Kitchen is a content brand with a shop and two physical cafe and store locations. In the United States, Kiki's Kitchen is the name of several independent restaurants. They are not one franchise."
-  - question: "What is the Kiki's Kitchen in Oxnard known for?"
-    answer: "Its own site describes home-style cooking and gives the address as 1751 Lombard St, Oxnard, California 93030, with phone number (805) 604-1673. Directory pages list breakfast and lunch items such as bagels, omelets, pancakes and sandwiches, and mention O'Brien potatoes and catering."
+  - question: "Where should I put a half-used bag of flour?"
+    answer: "Do not return it to the shelf standing up if the shelf gap is under 11 inches. My half bag is 11 inches tall and my upper shelf gap is 10.5 inches, so I decant what is left into a 9-inch airtight container. The empty bag goes in the recycling, and the container gets a label with the flour type and date."
+  - question: "How many baking tins can I stack?"
+    answer: "Three, in my cabinet. Four nested tins put enough weight on the bottom rim to bend it slightly, and a bent rim means a cake layer that does not sit flat. If you need more than three tins, store two sets in different places rather than one tall stack."
+  - question: "Do sheet pans really store better upright?"
+    answer: "In a small kitchen, yes. Eight pans stand in a 7-inch-wide slot beside my refrigerator. The same eight pans laid flat need a shelf about 16 inches wide and 18 inches deep, and you have to lift six of them to reach the one you want. Upright storage takes one narrow gap and shows every pan."
+  - question: "Where do measuring cups and spoons belong?"
+    answer: "In one 10-inch-wide drawer within arm's reach of the mixing bowl. Keep them out of the flour bin and out of the cutlery drawer. A single drawer means you grab the whole set at once, and you can see at a glance whether the 1/3 cup is missing."
+  - question: "How do you organize small piping tips?"
+    answer: "In a 2-inch-deep tray with dividers, sorted by opening size. A deep bin lets the tips slide under each other, so you end up tipping everything onto the counter. A shallow tray keeps each tip visible and takes less than half the shelf depth."
+  - question: "Can I do this with no dedicated baking cabinet?"
+    answer: "Yes. The measurements matter more than the furniture. Find the widest drawer you can spare for tools, the shallowest bin you can spare for small items, and a 7-inch vertical gap for pans. Those three spots cover almost all baking gear."
 howTo:
-  - name: "Decide which country you mean"
-    text: "Germany points to the creator brand and its shops. A US city points to one of several independent restaurants."
-  - name: "Read the name carefully"
-    text: "Kikis Kitchen without an apostrophe is the German brand. Kiki's Kitchen with one is how most restaurant listings write the name."
-  - name: "For the German brand, start at the shop"
-    text: "The official site lists the online shop and the two physical locations in Bochum and Oberhausen. Product lines and cafe hours come from there."
-  - name: "For a restaurant, use the street address"
-    text: "Oxnard, Hendersonville, Plainville, Hove and El Rio are different businesses. The city, not the name, tells you which one you have found."
-  - name: "Check hours from the owner's page"
-    text: "The Oxnard site lists weekdays 7:30am to 2pm and weekends 8am to 2pm. Third-party hours can lag behind."
+  - name: "Measure the shelf gap and the bag"
+    text: "Write down the clear height between shelves and the height of your half-used flour bag. Mine are 10.5 and 11 inches, which is why the bag cannot go back on the shelf."
+  - name: "Decant the flour into a short container"
+    text: "Pour the remainder into a 9-inch airtight container, label it with the type and the date, and recycle the bag. Keep the container on the lower shelf where it is easy to lift."
+  - name: "Limit the tin stack to three"
+    text: "Nest no more than three tins. Put a square of felt or parchment between rims if they scratch, and store any extra tins in a second spot."
+  - name: "Give measuring tools one drawer"
+    text: "Reserve a 10-inch-wide drawer beside the mixing bowl. Cups, spoons and a small scraper go in it. Nothing else is allowed in that drawer."
+  - name: "Stand the sheet pans in a 7-inch slot"
+    text: "Use the gap beside the refrigerator or a vertical rack inside a cabinet. Keep the largest pan at the back and the small ones at the front."
+  - name: "Sort piping tools in a shallow tray"
+    text: "A 2-inch-deep divided tray holds tips, couplers and bags by opening size. Keep it on the same shelf as the mixing bowls so the decorating step does not send you across the room."
+  - name: "Check the half-used things monthly"
+    text: "Once a month, look at the flour container, the open chocolate and the almost-empty sprinkles. Anything you have not used in two months moves to the front or leaves."
 featured: false
+draft: false
 ---
 
-Two very different answers hide behind this name. In Germany, Kikis Kitchen is a baking and cooking brand with a large social following, an online shop and a couple of physical cafes. In the United States, Kiki's Kitchen is the name of several unrelated restaurants, mostly serving breakfast and comfort food.
+The half bag of flour was the thing that broke my baking cabinet. It stood 11 inches tall on a shelf with 10.5 inches of clearance, so the door caught the top of it every time I closed up. I pushed it toward the back, forgot about it, and found it a month later with a fold in the bag and flour on the shelf.
 
-That split is the whole reason the question is hard. Search engines see one phrase. The businesses and the people behind them have nothing to do with each other. This piece follows the two strands separately, and it is careful about which facts come from an owner's own page and which come from a directory.
+I bake in a 580-square-foot apartment with one upper cabinet for baking gear. The cabinet is 12 inches deep, the door has 24 inches of net width, and the shelf gaps are 10.5 inches. Those three numbers decide almost everything that follows. A [pantry hub](/kitchen/pantry/) can absorb a lot of ingredients in a big house, but this cabinet has to do the whole job.
 
-## The German brand, where the evidence is strongest
+## The cabinet, written down
 
-The official site introduces Kiki as the face behind Kikis Kitchen. It says she and her husband Hamza have shared baking and cooking recipes on social media since 2016. The site reports more than 1.7 million people reached across YouTube, Instagram and TikTok, over 620,000 customers and more than 150 employees. Those are the brand's own figures, and I am reporting them as such rather than as audited numbers.
+I measured once and wrote it on the inside of the cabinet door. Before that I kept guessing, and guessing always ended with a tin that would not fit or a bag that tipped over.
 
-What it is known for comes from the same page. Kikis Kitchen says it helped shape two German food trends: San Sebastian cheesecake and Dubai chocolate. That is a specific claim, and it is plausible in a country where both desserts had a very public moment. A podcast description about the brand also centres on the San Sebastian cheesecake at Kiki's cafe in Bochum, which gives the claim some outside support.
+| Item | Measured size | Storage spot | Capacity in my kitchen |
+|---|---|---|---|
+| Half-used flour bag | 6.5 W x 11 H x 4 D in | Not on the shelf, decanted | One 9-inch container |
+| Airtight flour container | 9 in tall, 6 in wide | Lower shelf, front | 5 pounds |
+| Nested cake tins | 3 deep, about 7 in tall | Middle shelf, left | Three 8-inch tins |
+| Measuring tool drawer | 10 in wide, 3 in deep | Drawer beside the bowl | Cups, spoons, scraper |
+| Sheet pan slot | 7 in wide | Beside the refrigerator | Eight pans upright |
+| Piping tray | 12 W x 4 D x 2 H in | Upper shelf | 18 tips and couplers |
 
-The shop opened in 2019. It sells baking and cooking products, including creams, Dubai-style chocolate, topping sauces, black cumin oil, vanilla extract, baking tins, cake rings, piping bags, colours, coffee, matcha and organic foods. The range reads like the contents of a serious baking cupboard, which makes sense for a brand built around recipes. It is also a good example of why a small home needs the [pantry hub](/kitchen/pantry/) more than another gadget: a great many small jars and tools need somewhere to live.
+The width column is as important as the height. A 10-inch-wide drawer sounds generous until you put a 12-inch whisk in it. The whisk now lives in a crock by the stove, and the drawer holds only the tools that fit without a fight.
 
-The physical locations are named on the site. There is a Kikis Kitchen Coffee and Sweets and a Kikis Kitchen Store at Ruhr Park in Bochum, and a similar coffee and store concept at Westfield Centro in Oberhausen. Store hours are listed as Monday to Saturday, 10am to 8pm. So when someone asks where Kikis Kitchen is located in a German context, the answer is Bochum and Oberhausen, plus the online shop.
+## The half bag goes into a short container
 
-One detail I could not verify from the official page is the surname Aweimer. It appears in podcast descriptions and press coverage, but not in the first-person text I read on the site itself. I mention that because it is easy to turn a widely repeated detail into a confirmed one.
+A 5-pound bag of flour starts out too tall for my shelf and gets only slightly shorter as you use it. That is why I pour what is left into a 9-inch container the same day I open the bag. The [airtight container guide](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) covers the seal quality, and the extra detail that matters here is height: anything over 10 inches is a poor fit for my cabinet.
 
-## The restaurants, where the name repeats
+The container sits on the lower shelf at the front. I can lift it with one hand, which matters when my other hand is holding a mixing bowl. The empty bag goes straight to recycling. Keeping it folded and tucked behind the container felt thrifty for about a week, then became the thing I knocked over every time I reached for sugar.
 
-Now the other strand. Kiki's Kitchen with an apostrophe is used by several independent restaurants, and each has its own reputation.
+Sugar gets the same treatment in a second 9-inch container. Salt stays in its original box because the box is short, square and easy to read. The [jar label method](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) works on the containers too: flour type or sugar type, plus the month it was opened, written large enough to read while the container is still on the shelf.
 
-The Oxnard, California restaurant has the clearest first-party information. Its own site gives the address as 1751 Lombard St, Oxnard, CA 93030, the phone number (805) 604-1673, and hours of Monday to Friday 7:30am to 2pm and Saturday and Sunday 8am to 2pm. It describes home-style cooking. A local directory adds that it is family-owned, serves breakfast and lunch, and lists bagels, omelets, pancakes and sandwiches. Another directory mentions freshly made O'Brien potatoes and catering. Its signature dishes are described in directory listings, not on the page I could read, so I would treat those as suggestions rather than facts from the kitchen. The [clear bin guide](/blog/best-clear-plastic-bins-for-fridge-storage/) is built on the same preference for a source you can see over one you have heard about.
+## Tins nest three deep, no more
 
-The Hendersonville, Tennessee restaurant takes a different direction. Search results from its own domain describe American and Asian favourites, family-owned comfort food, fresh Asian dishes, handmade items, specialty drinks and food to take home. A local news article about the restaurant mentions low prices, a chicken tender special, classic Southern fare and Asian fusion, with a line about a Southern man marrying someone from another food tradition. The site itself was blocked when I tried to open it, so these details come from search summaries and local coverage.
+I inherited six cake tins and tried to nest all six in one stack. The stack reached 12 inches, would not clear the shelf above, and the bottom rim had a slight bend by the time I pulled it out. Three is the number that fits and keeps the rims round.
 
-Beyond those two, the name appears in several directory listings. A Plainville, Connecticut entry gives 47 Orrin Ave and describes Mediterranean cuisine, though the same listing file is under Chinese restaurants, which is a warning about directory quality. A Hove entry in the UK gives 63A Holland Road and a phone number. An El Rio listing describes American food and says the restaurant is known for French toast, steak, ribeye, salmon and waffles, with a price range of ten to twenty dollars.
+Two of the tins now live in the [corner cabinet](/blog/corner-kitchen-cabinet-storage-ideas-lazy-susan/), which is deep enough to swallow them but not so deep that I lose them. I keep those two on a small tray at the front of the corner shelf. The other three sit on the middle shelf of the baking cabinet, nested with a square of parchment between rims so they do not scratch.
 
-I am including these not because every listing is equally reliable, but because they establish the thing that matters: the name is reused widely, and the reputation belongs to the individual restaurant.
+Muffin tins are a separate problem. They stack well, but a stack of four weighs enough to make the bottom one hard to separate. I keep two in the baking cabinet and two in the [deep cabinet](/blog/how-to-organize-deep-kitchen-cabinets/) over the counter, where the extra depth gives them a home that does not crowd the flour.
 
-## Why "known for" means different things on each strand
+## One drawer for measuring tools
 
-For the German brand, the answer is trends and products. San Sebastian cheesecake, Dubai chocolate, a large online shop and two cafes. It is a media business that also sells physical goods, and its fame comes from content.
+My measuring cups, spoons and a small bench scraper share a 10-inch-wide drawer beside the mixing bowl. That drawer is the busiest square foot in the kitchen, and it has one rule: nothing goes in it that is not used while mixing.
 
-For the restaurants, the answer is a plate and a neighbourhood. Breakfast in Oxnard, Southern and Asian food in Hendersonville, American comfort food in El Rio. Those places are known to the people who eat there, not to an online audience, which is the same difference between a tool that works and a tool that only looks good in a [countertop display](/blog/floating-shelves-storage-ideas-for-tiny-studio-kitchen/).
+The cups nest, the spoons hang from a small rail I stuck to the drawer side, and the scraper lies flat at the back. I can see all of it in one glance. When the 1/3 cup goes missing, I know immediately, because there is a clearly empty slot in the nest.
 
-The two kinds of fame are not comparable. One is measured in followers and shipping volumes, the other in repeat customers and local reviews. A search result will put them side by side, and that is where the confusion starts.
+Before this, measuring tools lived in a bin with the flour. Every baking session started with a dig through a half bag and ended with flour on the spoon handles. Separating wet tools from dry storage is the same idea behind the [cabinet zone page](/kitchen/cabinets/): the place is chosen by what happens there.
 
-## A small habit for sorting names like this
+## Sheet pans stand up in a 7-inch gap
 
-The useful move is to stop treating the name as the identifier. Start with the country, then the city, then the street. If the page mentions YouTube, a shop or a product line, you are in the German strand. If it mentions a phone number, a table and a menu, you are looking at a restaurant.
+Eight baking sheets used to lie flat in a 24-inch-wide cabinet. To reach the small one, I lifted seven large ones, and by the end of a baking session the stack had slid into a pile that blocked the cabinet door.
 
-This is the same habit I use in the kitchen with tools that share a name. A [clear bin](/blog/best-clear-plastic-bins-for-fridge-storage/) tells you what is inside before you open it, and a [label](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) settles the question at a glance. A name alone rarely does, and the [whole-home system](/blog/whole-home-organization-system/) is built on the same idea at a larger scale.
+Now they stand vertically in a 7-inch-wide gap beside the refrigerator. I put a short rail on the floor of the gap so the pans lean at a slight angle rather than falling forward. The largest sheet sits at the back, the quarter sheets at the front, and every one of them is visible from the side.
 
-If you are there to cook rather than to eat, the [kitchen hub](/kitchen/) groups this site's practical material by zone, and the [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) show how a small cupboard can hold a surprising amount once everything is named. The [cabinet zone guide](/kitchen/cabinets/) makes the same argument at the level of the whole room, and the [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) decides what stays. The [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/) covers the place where too many named things end up.
+The [baking sheet rack guide](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) describes the same arrangement in detail. If you have no gap beside an appliance, the [pan organizer rack](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) version works inside a cabinet, as long as the cabinet is at least 9 inches deep. Cooling grids lean in the same slot, which means one narrow strip of floor space now holds all the flat things.
 
-Whether you leave with a cheesecake from Bochum or a plate of eggs in Oxnard, the answer to where Kiki's Kitchen is located is the address on the page you trust, not the name in the search bar.
+## Piping tools need a shallow tray
+
+Piping tips are small enough to disappear in any bin deeper than 3 inches. Mine live in a 12 by 4 by 2 inch divided tray on the upper shelf. Eighteen tips and four couplers fit, sorted by opening size from fine to wide.
+
+The piping bags are folded and stacked in the same tray, with the open ends tucked under a small clip. They stay soft, which matters because a stiff bag cracks at the seam when you fill it. A [pull-out shelf](/blog/diy-pull-out-shelves-for-kitchen-cabinets/) would make this shelf easier to reach, but I can reach the tray from a step stool and this is a rental.
+
+Small decorating items are easy to overbuy. I used the [20/20 rule](/blog/20-20-decluttering-rule-explained/) on the bag of tips I had collected by color rather than by size. Half of them had never been used, and letting them go made the tray legible.
+
+## The monthly check that keeps it working
+
+Baking supplies go stale slowly enough that nobody notices until a recipe fails. Once a month I pull the two flour containers, the chocolate, and the sprinkles, and I look at the dates. Anything older than two months for an opened package moves to the front of the shelf or leaves.
+
+I also check that every container still has a lid and every tip still has a slot. This takes about five minutes and saves the much longer session where you decide to bake and discover that the flour container is empty and the bag is gone.
+
+None of this needs a custom cabinet. It needs a half bag that gets decanted, a tin stack capped at three, a drawer for tools, a 7-inch slot for pans and a 2-inch tray for small things. Those five moves turned one crowded cabinet into a place where I can bake on a weeknight. The [small pantry hacks](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) apply the same limits to dry goods, and the [kitchen organization tag](/tags/kitchen-organization/) holds the rest of the small measurements I keep reusing. The [whole-home system](/blog/whole-home-organization-system/) is simply this drawer logic applied to every room.

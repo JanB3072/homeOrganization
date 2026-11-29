@@ -21,6 +21,19 @@ faq:
     answer: "Air-dry them upright, bristles up, away from the toilet, ideally more than three feet or in a closed cabinet. Covered holders trap moisture and grow more bacteria than an open cup in most tests. Replace heads on schedule, and do not store brushes flat in a drawer while wet."
   - question: "Do trays and jars actually reduce clutter or just prettify it?"
     answer: "A tray with a lip genuinely reduces work, because it turns twelve small objects into one unit you can lift off while cleaning. Jars hide cotton pads and swabs but do nothing for bottles. What reduces clutter is the decision about which items earn counter space; trays only make that decision visible."
+howTo:
+  - name: "Measure the working surface"
+    text: "Subtract the basin, the dead strip behind the tap, the front edge and the soap's permanent footprint from the counter's square inches before deciding what stays."
+  - name: "Write the frequency budget"
+    text: "List each item with its area and weekly use. Daily items stay, weekly items move one motion into a drawer, and monthly items go two motions away."
+  - name: "Consolidate the small loose things"
+    text: "Put clips, bands and odds and ends in one lipped tray you can lift to wipe, rather than several shallow dishes."
+  - name: "Choose a draining riser"
+    text: "Use a perforated or slatted two-tier riser for daily bottles, short in front and tall behind, so water cannot pool underneath."
+  - name: "Keep teeth and electricity out of the splash"
+    text: "Store brushes upright and well away from the toilet, and coil charger cords behind the tap strip rather than across the basin."
+  - name: "Audit the tray monthly"
+    text: "Lift the tray, wipe the counter, and move anything untouched for a month one level deeper into the cabinet or under the sink."
 image: ./images/bathroom-counter-clutter-solutions.jpg
 imageAlt: "Bathroom Counter Clutter Solutions: A Surface Budget That Holds"
 featured: false
@@ -46,7 +59,7 @@ Writing it down as a budget, with the item, how often it got used, and what it c
 | Spare cotton pads jar | 20 sq in | 2 | To the cabinet |
 | Electric flosser + charger | 45 sq in | 3 | Stays, replug-tested |
 
-That last row mattered more than I expected. The flosser needs a plug, and the only outlet is beside the sink, so it either lives on the counter or nowhere. Before writing the budget I had been feeling vaguely guilty about it as clutter. It is not clutter, it is infrastructure, and the counter is where infrastructure goes. The weekly treatments were the opposite: perfectly nice products with a use rate that did not justify 30 square inches of prime real estate. They moved into the [vanity drawer system](/blog/bathroom-vanity-drawer-organization-tips/) without any sense of loss.
+That last row mattered more than I expected. The flosser needs a plug, and the only outlet is beside the sink, so it either lives on the counter or nowhere. Before writing the budget I had been feeling vaguely guilty about it as clutter. It is not clutter, it is infrastructure, and the counter is where infrastructure goes. The weekly treatments were the opposite: perfectly nice products with a use rate that did not justify 30 square inches of prime real estate. They moved into the [vanity drawer system](/blog/bathroom-vanity-drawer-organization-tips/) without any sense of loss. The [magnetic cabinet strip](/blog/magnetic-organizer-for-bathroom-cabinet/) is where the small steel tools belong for the same reason.
 
 ## Why visible items get used
 
@@ -60,7 +73,7 @@ A tray earns its place by consolidation. Everything small and loose, clips, band
 
 Jars are honest about what they are: they hide things you already own. A glass jar of cotton pads looks calm because you cannot see the fifty pads inside, and it genuinely beats the flimsy half-open bag that falls over weekly. But jars do not reduce the count of objects on the counter, they only dress them. If the jar holds something used twice a month, it is a 20-square-inch tenant paying no rent.
 
-A two-tier riser doubles vertical space on the same footprint and works well beside the tap for the daily bottles, short at the front, tall at the back, so nothing hides behind anything. It has one real failure mode: risers with a solid lower shelf trap water under the bottles. Perforated or slatted ones drain and wipe clean. The material logic is the same as everywhere else in this room, non-porous, wipeable, nothing woven, which I went through in more detail in the [shelf reset](/blog/diy-bathroom-shelf-organization/).
+A two-tier riser doubles vertical space on the same footprint and works well beside the tap for the daily bottles, short at the front, tall at the back, so nothing hides behind anything. It has one real failure mode: risers with a solid lower shelf trap water under the bottles. Perforated or slatted ones drain and wipe clean. The material logic is the same as everywhere else in this room, non-porous, wipeable, nothing woven, which I went through in more detail in the [shelf reset](/blog/diy-bathroom-shelf-organization/). The [lighting rules](/blog/bathroom-vanity-lighting-placement-rules/) add another reason to keep bottles low: a source at eye height warms the back row.
 
 For a makeup-heavy morning, the counter may not be the right workspace at all. A dedicated vanity with a lit mirror puts the work at a proper height and leaves the bathroom surface for washing, which is the division the [vanity and lighting guide](/blog/best-makeup-vanity-table-with-lights-storage/) is built around. And if the collection is small enough to fit in divided cells, the [acrylic bin setup](/blog/clear-acrylic-bathroom-bins-with-dividers/) in the drawer beats any tray on the counter, because a drawer closes and the dust stays out.
 
@@ -78,6 +91,6 @@ Anything electric on the counter has to respect the water too. In most modern wi
 
 Backup stock of any kind, the second shampoo, the spare toothpaste, the multipack of deodorant, has no business on a surface that is wiped daily and splashed hourly. Neither does anything that only comes out for guests. The counter of a small bathroom that works looks slightly underfilled, because its budget is sized for daily use plus one or two shared items, not for the whole inventory of the room.
 
-Weekly maintenance is a single job now rather than a negotiation. Lift the tray, wipe, put it back. Monthly, the tray contents get the same audit as the original budget: anything not touched in a month moves a level deeper. The budget does drift, because products arrive and habits change, but a written table makes the drift visible within a month instead of within a year.
+Weekly maintenance is a single job now rather than a negotiation. Lift the tray, wipe, put it back. A [rolling cart](/blog/rolling-cart-organization-for-small-bathroom/) is the fallback when even the drawer is full. Monthly, the tray contents get the same audit as the original budget: anything not touched in a month moves a level deeper. The budget does drift, because products arrive and habits change, but a written table makes the drift visible within a month instead of within a year.
 
 The one thing that no product will fix is a counter that is simply too small, usually a pedestal sink with a shelf's worth of tasks expected of it. In that case the answer is not trays, it is moving the morning routine elsewhere, a wall cabinet, a small vanity, or the [over-the-toilet vertical space](/blog/over-the-toilet-storage-ideas/), and letting the tiny surface do only what it can. The wall above the surface has its own measure-first logic; the [mirror placement guide](/blog/double-vanity-mirror-placement-guide/) works out the height from eye geometry rather than habit. And for cosmetics specifically, the [vanity display guide](/blog/vanity-top-makeup-organizer-ideas/) adds a constraint this budget ignores: the products' own shelf-life enemies, light, heat and steam. Stone counters add a third layer entirely; the [marble cleaning guide](/blog/how-to-clean-marble-vanity-top/) sorts every mark on calcite into four families and explains why the descaler that works on tile is the one product this surface must never meet. The rest of the [bathroom storage guides](/bathroom/storage/) map out those alternatives room by room.

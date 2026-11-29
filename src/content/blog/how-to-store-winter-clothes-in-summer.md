@@ -49,13 +49,13 @@ This is the full system: the enemies first, then the ten-minute ritual that hand
 
 1. Moisture and mold. Humidity above about 60 percent, trapped against fabric, grows mildew in weeks, and mildew smell is nearly permanent. The countermeasure is dry clothes into breathable containers, stored off concrete floors (concrete wicks moisture), with a desiccant packet in each bin in humid climates.
 
-2. Clothes moths. The counterintuitive one: larvae eat the stuff on the fabric, body oils, sweat, food traces, more than the wool itself. A clean sweater is a poor meal; a worn-three-times sweater is a buffet. This is why "wash everything before storage" is the entire moth strategy, and cedar is the garnish. Cedar blocks smell nice and repel weakly; their oil fades within a few months, and research consistently ranks them below sealed storage in effectiveness. Use them as a scent layer inside a sealed or zipped system, never as the system.
+2. Clothes moths. The counterintuitive one: larvae eat the stuff on the fabric, body oils, sweat, food traces, more than the wool itself. A clean sweater is a poor meal; a worn-three-times sweater is a buffet. This is why "wash everything before storage" is the entire moth strategy, and cedar is the garnish. Cedar blocks smell nice and repel weakly; their oil fades within a few months, and research consistently ranks them below sealed storage in effectiveness. Use them as a scent layer inside a sealed or zipped system, never as the system. The [cedar blocks guide](/blog/cedar-blocks-for-closet-moth-protection/) covers the sanding-and-replace rhythm those blocks need, and the [cashmere wash routine](/blog/how-to-wash-and-store-cashmere-sweaters/) is how I handle the delicate wool in this bin.
 
-3. Dust. Harmless but grim. Dust settling into knits for a season means a wash cycle and some fiber wear at unpacking. Any lidded bin or zipped bag solves it; open shelving in a guest-room closet does not.
+3. Dust. Harmless but grim. Dust settling into knits for a season means a wash cycle and some fiber wear at unpacking. Any lidded bin or zipped bag solves it; open shelving in a guest-room closet does not. For the structured pieces, a [breathable garment bag](/blog/breathable-garment-bags-for-wedding-dress-storage/) does the same job without crushing the shape.
 
-4. Heat. Attics and garages hit 90°F-plus in summer, and sustained heat embrittles elastic, weakens fibers, and sets any invisible stains permanently. The countermeasure is location: interior closet, under-bed, anything that stays near living temperatures.
+4. Heat. Attics and garages hit 90°F-plus in summer, and sustained heat embrittles elastic, weakens fibers, and sets any invisible stains permanently. The countermeasure is location: interior closet, under-bed, anything that stays near living temperatures, which is also the ranking in the [off-season coat guide](/blog/where-to-store-heavy-winter-coats-off-season/).
 
-5. Creasing and compression. Six months of a sharp fold embosses a permanent line into wool; six months in a vacuum bag flattens down insulation so badly it may never fully re-loft. Knits fold fine (fold along existing seams, refold halfway through summer if you're near them); coats hang.
+5. Creasing and compression. Six months of a sharp fold embosses a permanent line into wool; six months in a vacuum bag flattens down insulation so badly it may never fully re-loft. Knits fold fine (fold along existing seams, refold halfway through summer if you're near them); coats hang. The [holiday sweater method](/blog/storing-holiday-sweaters-without-stretching/) uses the same seam fold for knits that sit ten months.
 
 ## The container decision, by fabric
 
@@ -81,13 +81,13 @@ The whole process fits in one session per category, and it's a genuine HowTo. He
 
 3. Sort by fabric and by frequency. Wool with wool, synthetics with synthetics, and a separate "definitely next winter" pile from the "maybe" pile. The maybe pile is where the [one-year rule from moving decluttering](/blog/how-to-declutter-before-moving-checklist/) applies, and June is its natural audition date.
 
-4. Pack by the container table above. Fold knits along seams with tissue paper at the fold for delicate cashmere; hang coats on wide shaped hangers in breathable bags; boots get stuffed and binned.
+4. Pack by the container table above. Fold knits along seams with tissue paper at the fold for delicate cashmere; hang coats on wide shaped hangers in breathable bags; boots get stuffed and binned. A fold along the seam is the same move the [folded sweater dividers](/blog/closet-shelf-dividers-for-folded-sweaters/) protect, and the [boot storage guide](/blog/how-to-store-leather-boots-in-closet/) covers the stuffed-and-upright part.
 
 5. Choose the location last. Interior closet floor, under the bed, or the upper shelf of a bedroom closet. The [second rod and upper zones of a small closet](/blog/vertical-closet-system-maximize-small-wardrobe/) are exactly where seasonal gear lives double-duty. Cool, dark, dry, off concrete.
 
 6. Add the passive protectors. Desiccant packets in humid climates, cedar or lavender as the scent layer, and one labeled inventory list taped inside the bin lid, because October-you does not remember what June-you packed.
 
-7. Set the October check. A calendar note to open each container: ten minutes to air everything, check for moth activity or must, sand or replace cedar, and refold anything that's been folded four months.
+7. Set the October check. A calendar note to open each container: ten minutes to air everything, check for moth activity or must, sand or replace cedar, and refold anything that's been folded four months. I pair that note with the [seasonal rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/), which asks the same questions when the clothes come back out.
 
 ## The unpack side (half the system)
 
@@ -109,7 +109,7 @@ The response rule: if one sweater shows damage, the entire container gets treate
 The container decision gets all the attention, but location does more damage or less. Best to worst, from real summers:
 
 1. Interior bedroom closet (floor or top shelf): living temperatures, dark, dry, the default winner.
-2. Under the bed in low flat bins: same climate, invisible, and out of the way; the only trade is dust, which lidded bins handle.
+2. Under the bed in low flat bins: same climate, invisible, and out of the way; the only trade is dust, which lidded bins handle. The [flat under-bed boxes](/blog/under-bed-winter-clothes-storage-boxes/) are the version I use for blankets.
 3. Guest room or hall closet: fine if it stays cool and doesn't share walls with the water heater.
 4. Basement: only with dehumidified air and shelving, because concrete floors wick moisture straight into boxes.
 5. Garage and attic: last resort, honestly closer to "don't." A summer up there costs elastic, adhesives in down baffles, and any starch or sizing in the fabric.
@@ -123,13 +123,13 @@ The fabric table covers cloth; the specialty materials have their own rules and 
 - Leather jackets: condition before storage, then hang on a wide hanger in a breathable bag, never plastic, which dries the hide and fails long-term without conditioning. Leather wants to breathe and be slightly humid-proofed, which is the opposite of wool's needs.
 - Fur and structured wool coats: professional storage is genuinely worth considering for real fur; home storage means cool, wide hangers, breathable cotton, and absolutely no compression.
 - Boots with leather soles: clean, condition, stuff with acid-free paper, and store upright, because collapsed shafts crease permanently within weeks.
-- Technical gear (ski pants, shells): zip everything closed so zippers don't set in a bent position, and keep them out of vacuum bags, because membranes and seam tape dislike heat and compression.
+- Technical gear (ski pants, shells): zip everything closed so zippers don't set in a bent position, and keep them out of vacuum bags, because membranes and seam tape dislike heat and compression. The [ski gear closet guide](/blog/how-to-store-ski-gear-in-a-closet/) covers the same no-compression rule.
 
 ## Three storage mistakes that cost gear
 
 The sealed attic tub. Wool in a gasket-sealed bin in a 95°F attic gets humidity, heat, and darkness, three enemies at once. Location first, container second.
 
-Vacuum-bagging the down. It saves space now and destroys insulation permanently. Down hangs or breathes, always.
+Vacuum-bagging the down. It saves space now and destroys insulation permanently. Down hangs or breathes, always. The [bulky storage bag guide](/blog/space-saving-storage-bags-for-blankets-bulky-clothes/) marks the same line between what compresses and what does not.
 
 Treating cedar as armor. Cedar smells like protection and performs like a perfume. Clean clothes plus sealed or zipped bags are the protection; cedar is the air freshener on top.
 

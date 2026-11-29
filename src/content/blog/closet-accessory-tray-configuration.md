@@ -65,7 +65,7 @@ Two things fell out of that table before I spent a dollar.
 
 Glasses do not belong in the tray at all. At 145 mm wide they would consume three cells each and still need a lid to keep dust off the lenses. They went into a shallow shelf basket above the drawer instead, which is the same reasoning I used for [storing jewelry in a small closet armoire](/blog/how-to-organize-jewelry-in-a-small-closet-armoire/), where the bulky case gets a shelf and the small pieces get the drawer.
 
-The second finding was less obvious. My most frequently touched items are also my tallest and heaviest. Watches are 12 mm high and get picked up five times a week. Earring studs are 5 mm high and get picked up three times a week. A grid of identical squares treats those as the same object. A configuration that respects the table cannot. I had made the same mistake with a [jewelry organizer box with drawers](/blog/closet-jewelry-organizer-box-with-drawers/) in the bedroom, where every compartment was sized for a necklace and the rings rolled around in the leftover space.
+The second finding was less obvious. My most frequently touched items are also my tallest and heaviest. Watches are 12 mm high and get picked up five times a week. Earring studs are 5 mm high and get picked up three times a week. A grid of identical squares treats those as the same object. A configuration that respects the table cannot. I had made the same mistake with a [jewelry organizer box with drawers](/blog/closet-jewelry-organizer-box-with-drawers/) in the bedroom, where every compartment was sized for a necklace and the rings rolled around in the leftover space. The same test sent my hair clips and elastics out of the tray: I keep them in a small pocket on the door, the approach I use in [hair accessory storage hacks for the wardrobe](/blog/hair-accessory-storage-hacks-for-wardrobe/), because a 6 mm elastic disappears in a 48 mm cell.
 
 ## A drawer has a cell budget, and it is smaller than it looks
 
@@ -154,7 +154,7 @@ START: hold the item in your hand
 
 The last branch is the one that keeps the configuration alive. A grid at 100% has no slack, so the next gift or repair forces a reshuffle, and a reshuffle is when pairs separate again. I use a shortened version of the [20-20 decluttering rule](/blog/20-20-decluttering-rule-explained/) for this: if the item that has to leave can be replaced for under twenty dollars in under twenty minutes, it can leave. For accessory drawers the threshold is much lower than for kitchen gear, because the whole contents of the tray are worth less than the space and the calm.
 
-The same branching habit scales up. The [whole-home system](/blog/whole-home-organization-system/) uses decisions rather than room-by-room checklists for the same reason: a rule about "where small metal things go" survives a move, while a diagram of one specific drawer does not.
+The same branching habit scales up. My whole-home system uses decisions rather than room-by-room checklists for the same reason: a rule about "where small metal things go" survives a move, while a diagram of one specific drawer does not.
 
 ## What the trays are made of, and why that changed the layout
 

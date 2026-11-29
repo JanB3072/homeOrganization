@@ -78,7 +78,7 @@ The trunk has its own physics. Nothing heavy rides on the duvet bag, same shelf 
 
 ## What I run now
 
-The whole system costs about $22 and one Saturday afternoon. Three bags on the top shelf, duvet plus spare blankets plus pillows, two bags in the trunk holding the heavy sweaters, each bag about three quarters full so the zipper closes without a fight, the slider run twice because the second pass catches the gap the first leaves. Six bags bought, five in service, and the sixth holds beach towels in the trunk's summer rotation. The sweater bags get packed by the [fold rules](/blog/how-to-fold-hoodies-to-save-space/) rather than stuffed, because a hoodie folded into a brick stores flat and a hoodie stuffed into a bag comes out with a memory of its cramming.
+The whole system costs about $22 and one Saturday afternoon. Three bags on the top shelf, duvet plus spare blankets plus pillows, two bags in the trunk holding the heavy sweaters, each bag about three quarters full so the zipper closes without a fight, the slider run twice because the second pass catches the gap the first leaves. Six bags bought, five in service, and the sixth holds beach towels in the trunk's summer rotation. The sweater bags get packed by the [fold rules](/blog/how-to-fold-hoodies-to-save-space/) rather than stuffed, because a hoodie folded into a brick stores flat and a hoodie stuffed into a bag comes out with a memory of its cramming. The flat sheets and pillowcases go in by the same rule I use for [linen closet folding and organization hacks](/blog/linen-closet-folding-and-organization-hacks/), folded to the bag's footprint so the stack stays level on the shelf.
 
 ## The April switch, and the claim that matters most
 

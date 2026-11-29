@@ -1,93 +1,107 @@
 ---
-title: "What Is MOB Kitchen, and Where Is Its Menu?"
-description: "MOB Kitchen is a British recipe platform, not a restaurant. That is why you cannot find a dine-in menu. Here is where the recipes live."
-pubDate: "2026-12-04T09:00:00-06:00"
+title: "Recipe Notes to a Drawer System in My 580-Square-Foot Kitchen"
+description: "How I turned recipe clippings, phone screenshots and shopping lists into a paper and digital drawer system that fits a small kitchen."
+pubDate: "2026-11-15T09:00:00-06:00"
 category: "Kitchen"
 subcategory: "Cabinets"
 tags: ["kitchen-organization", "storage-solutions", "decluttering"]
-keywords: ["mob kitchen", "what is mob kitchen", "mob kitchen menu", "MOB Kitchen recipes", "Ben Lebus"]
+keywords: ["recipe notes drawer system", "small kitchen recipe storage", "recipe clippings organizer", "recipe screenshot storage", "shopping list organization"]
 takeaways:
-  - "MOB Kitchen is an online recipe and meal-plan platform, not a restaurant or a delivery service."
-  - "It began in 2016 when founder Ben Lebus made cooking videos aimed at students and busy young people."
-  - "There is no dine-in menu. What people call the menu is the recipe collection on mobkitchen.co.uk and mob.co.uk."
-  - "The site organises recipes by meal type, diet tag and batch cooking, with a planner and shopping list."
+  - "A recipe is only useful if you can find it while the pan is already warm."
+  - "My top drawer is 12 cm deep, so letter paper has to be cut to 9 by 13 cm or it folds at the wrong line."
+  - "One paper system and one digital folder beat two half systems, because every transfer is a place to lose a recipe."
+  - "The shopping list lives under the recipe cards, not on the fridge door where it gets wiped by Sunday."
+  - "A ten-minute monthly pass removes the recipes I saved for the photograph rather than for dinner."
 faq:
-  - question: "What is MOB Kitchen?"
-    answer: "MOB Kitchen is a British online cooking brand built around quick, cheap recipes. It was started in 2016 by Ben Lebus, who made short recipe videos for students and busy young cooks. The brand now publishes recipes on its website, in books and on social channels, with a planner and shopping list on mob.co.uk."
-  - question: "Where can I find the MOB Kitchen menu?"
-    answer: "There is no restaurant menu. The equivalent is the recipe archive at mobkitchen.co.uk, where dishes are grouped into collections such as Dinner, Packed Lunches, Meal Prep and High-Protein Dinners. Individual recipes sit at addresses like /recipes/thai-green-chicken-curry. The planner and shopping list are at mob.co.uk/planner."
-  - question: "Is MOB Kitchen a restaurant or a delivery service?"
-    answer: "No. It is a content platform. It does not have dining rooms, table service or a food delivery menu. Confusing it with a restaurant is common because of the word kitchen in the name and because its early videos showed finished meals in a domestic setting."
-  - question: "What kind of recipes does MOB Kitchen publish?"
-    answer: "The homepage shows collections including Dinner, New Recipes, High-Protein Dinners, Packed Lunches, Make-Ahead Breakfasts, Quick and Healthy Dinners, Batch Cooking and Freezable Dinners. Recipes carry diet filters such as Vegan, Vegetarian, Gluten-Free, Dairy-Free, Nut-Free and Shellfish-Free. The Telegraph described the recipes as vibrant and budget-friendly."
-  - question: "Who writes the MOB Kitchen recipes?"
-    answer: "The site lists a long group of contributing chefs on its homepage, including Ben Lebus, Ben Lippett, Ed Smith, Sophie Wyburd, Nicola Lamb, Chloe René and many others. Recipe cards name the individual author, so the person credited differs from dish to dish."
+  - question: "Do I need a special recipe box?"
+    answer: "No. A 12 cm deep kitchen drawer with two dividers worked better for me than a decorative box on a shelf, because I can see the tabs the moment the drawer opens. A box with a lid makes me lift it before I cook."
+  - question: "How do I store recipes saved on my phone?"
+    answer: "I keep one folder called Dinner Notes and file a screenshot the same evening I save it. I also copy the ingredient list into the note itself, because a screenshot of a recipe site loses its text when the page changes or the image is cropped."
+  - question: "Should I print recipes or keep them digital?"
+    answer: "Both, but only one is the master. In my kitchen the paper card is the master for dishes I cook monthly, and the digital folder holds everything else. Printing every saved recipe just creates paper I never touch."
+  - question: "What size cards fit a shallow drawer?"
+    answer: "I cut sheets to 9 by 13 cm, which lies flat in my 12 cm deep drawer with room for a tab above it. Full letter paper needs folding, and a folded recipe opens at the wrong step when your hands are wet."
+  - question: "Where does the shopping list go?"
+    answer: "In the same drawer, on a slim clip board that slides under the recipe cards. A list on the fridge gets covered by a magnet, and a list that exists only on the phone is easy to leave behind at the store."
+  - question: "How do I stop the collection growing forever?"
+    answer: "I run a ten-minute pass once a month. If a recipe has not been cooked in three months and I cannot say why I kept it, it leaves the drawer. The digital folder gets the same test, which keeps it from reaching hundreds of notes."
 howTo:
-  - name: "Drop the word menu from the search"
-    text: "Search for MOB Kitchen recipes rather than a menu. The word menu sends you toward restaurant listings that do not exist for this brand."
-  - name: "Start from the recipe collections"
-    text: "Open mobkitchen.co.uk and choose a collection such as Dinner or Batch Cook. That is the closest thing to a menu."
-  - name: "Filter by diet and time"
-    text: "Use the tags on the recipe cards: vegan, gluten-free, dairy-free and the rest. Then pick a recipe that fits the time you have."
-  - name: "Use the planner for shopping"
-    text: "The shopping list at mob.co.uk/planner collects ingredients into one list, which is more useful than opening six recipes separately."
-  - name: "Cook from one pan if your kitchen is small"
-    text: "Many MOB recipes are traybakes or one-pot meals. Choose those first, because they reduce the number of pans you have to wash."
+  - name: "Empty the drawer and the table"
+    text: "Take every loose page and every saved screenshot out of hiding. The pile is the only honest measure of what the system has to hold."
+  - name: "Measure the drawer before choosing a paper size"
+    text: "My drawer is 12 cm deep and 41 cm wide inside, which is why I cut cards to 9 by 13 cm instead of folding letter paper."
+  - name: "Sort by what you actually cook"
+    text: "Monthly dishes earn a paper card. Everything else stays in one digital folder, so the drawer stays small enough to scan."
+  - name: "Give each format one home"
+    text: "Cards go in the top drawer, sleeves in the lower drawer, and screenshots in Dinner Notes. No recipe gets two homes."
+  - name: "Type the ingredients under every screenshot"
+    text: "A saved image is not a usable recipe. Copy the quantities into the same note so they survive a site change or a cropped image."
+  - name: "Park the shopping list with the cards"
+    text: "A clip board slides under the cards in the same drawer. The list and the recipe are then one move apart."
+  - name: "Set a monthly ten-minute pass"
+    text: "Anything uncooked for three months with no clear reason to stay leaves the drawer and the digital folder."
 featured: false
+draft: false
 ---
 
-The first thing to clear up is the reason the question is hard to answer. MOB Kitchen is not a place you can walk into. It has no dining room, no host stand, no printed menu and no delivery window. It is a British recipe platform, and the word kitchen in the name is doing a lot of misleading work.
+I'm Clara, and for two years my recipe system was a stack of paper on the kitchen table plus roughly ninety screenshots on my phone. We live in a 580-square-foot apartment, so that table is also my desk, and the stack lost every argument about where dinner goes. The breaking point was a Tuesday night when I knew I had a recipe for the exact beans I was holding, and I could not find it in either place.
 
-Once you know that, finding its "menu" is easy. The recipes live on mobkitchen.co.uk, grouped into collections like Dinner, Packed Lunches and Meal Prep. Individual dishes have their own pages, and there is a planner with a shopping list on the sister site mob.co.uk. This piece explains how the brand got there, where to look, and how to use the recipes in a small kitchen without turning the counter into a disaster.
+What fixed it was not a better app. It was one drawer, a paper size that fits that drawer, and a rule about where a recipe lives from the moment it enters the kitchen. Here is the system, including the measurements that made it hold.
 
-## The misunderstanding, stated plainly
+## Why recipe storage fails in a small kitchen
 
-Searching for a restaurant menu when the brand is a content site produces a particular kind of frustration. You find directory pages with addresses that do not exist, or lists of dishes with no order button. The problem is not that the information is hidden. It is that the question assumes the wrong kind of business.
+A recipe file is easy to start and hard to use. You clip an article, screenshot a page, or copy a note from a friend, and each of those lands in a different place. The problem shows up when the pan is already warm and you need the ingredient list in ten seconds, not when you are tidying on a Sunday.
 
-MOB began in 2016. The Telegraph reported that Ben Lebus, then a university student, noticed that none of his friends were cooking and started making recipe videos with his phone. The aim was to help busy young people cook good food without spending much. The Evening Standard described the early proposition as meals for four people under ten pounds. That origin explains the whole brand: cheap, fast, filmed, and shared online.
+In a small kitchen the cost of a bad system is higher because there is no spare surface. My counter is 118 cm across, and a cookbook left open takes nearly a third of it. A pile of printed pages takes more. I stopped trying to keep everything within arm's reach and picked one spot instead: the top drawer under the counter, which is 12 cm deep and 41 cm wide inside. That drawer now decides the format of everything I keep.
 
-By 2020 the company had built a proper website. Its own welcome post, dated 1 July 2020, describes a new cooking space that brought existing content together and added profiles, recipes, weekly articles and a shopping list. The same post mentions four MOB books and a shop. Nothing in that description is a restaurant.
+## Measure the drawer before you choose the paper
 
-## What people mean when they say menu
+Most recipe boxes are built for full-size paper, and my drawer is not. A standard letter sheet is 21.6 by 28 cm. Laid flat it fits the width, but at 12 cm deep the sheet has to be folded twice, and a folded recipe opens at the wrong line when your hands are wet. I cut sheets down to 9 by 13 cm instead, which lies flat with room for a tab above it.
 
-On the MOB site, the closest word to menu is collection. The homepage I checked showed sections named Dinner sorted, New Recipes, High-Protein Dinners, Packed Lunches, Make-Ahead Breakfasts, Quick and Healthy Dinners, Meal Prep made easy, Healthy Snacks and Get Ahead. There are also batch-cooking collections, including one called One Batch, Multiple Dinners and another for reheating leftovers.
+| Item | Measured size | Capacity | Where it lives |
+|---|---|---|---|
+| Cut recipe cards | 9 by 13 cm | 40 cards in one row | Top drawer, 12 cm deep |
+| Clip board for lists | 10 by 14 cm | One week of lists | Under the cards, same drawer |
+| Phone screenshot folder | Typical phone screen capture | About 90 notes | One folder, backed up monthly |
+| Slip-in sleeves | 10 by 15 cm | 2 cards per sleeve | Lower drawer, behind dividers |
+| Label roll | 5 cm wide | One label per jar | Shelf above, 11.25 inch spacing |
 
-Individual recipes sit at clear addresses. A Thai Green Chicken Curry is at /recipes/thai-green-chicken-curry, a Spicy Chorizo and Pepper Stew at /recipes/spicy-chorizo-pepper-stew, and a batch of Overnight Oats at /recipes/pb-j-overnight-oats-with-a-chocolate-smash-lid. Those pages are the menu in practical terms: ingredients, method, and often a video.
+The cabinet next to that drawer has a clear opening of 20.5 inches when the door is fully open. I measured that because I wanted a narrow wall rack for the sleeves, and the hinge and handle eat about 1.5 inches of the nominal door width. A rack described as fitting a 20 inch door would have hit the handle. The [cabinet zone guide](/kitchen/cabinets/) explains why I sort by what happens at each opening before I buy anything for it.
 
-There is a second use of the word menu on the older MOB website. The 2020 post describes a feature allowing users to save recipes into different menus in their profiles. That is a personal collection, closer to a pinboard than a restaurant card. If you read an old article mentioning MOB menus, this is probably what it meant.
+## What goes on paper and what stays on the phone
 
-Diet filters make the archive easier to navigate. Recipe cards on the homepage carried tags including Vegan, Vegetarian, Gluten-Free, Dairy-Free, Nut-Free and Shellfish-Free. That is a real improvement over the early video era, when you had to watch a clip and hope it suited you.
+I use one simple test. If I cook a dish at least once a month, it gets a paper card. Everything else stays in a single digital folder called Dinner Notes. That split keeps the drawer small enough to scan at a glance and keeps the phone folder honest, because I am not printing recipes I will never make.
 
-## Who actually writes the recipes
+The digital side has one rule too: I copy the ingredients into the note itself. A screenshot of a recipe page is a picture of someone else's layout, and if the site changes or the image is cropped, the quantities vanish. I take the screenshot for the photograph, then type the list underneath it in the same note. It takes forty seconds and has saved me more than once.
 
-One detail surprised me. The site does not read like a single author's blog. Its homepage lists a long roll of contributing chefs, including Ben Lebus, Ben Lippett, Ed Smith, Sophie Wyburd, Nicola Lamb, Chloe René, Justin Tsang, Christina Soteriou and many more. Recipe cards name the person responsible for each dish.
+I do not keep a second photo album of recipes. Two places means two places to forget. The [whole-home organization system](/blog/whole-home-organization-system/) uses the same argument at room scale, and it applies just as well to a folder on a phone.
 
-That matters when you are deciding whether a recipe is trustworthy. A site with one founder and thirty contributors is a different proposition from a person cooking for their own audience. It also explains the range: the homepage mixes meal-prep recipes, puddings, packed lunches and contributions from brands such as ZOE. You are not getting one person's idea of dinner. You are getting a magazine-style selection.
+## Turning clippings into cards without a craft afternoon
 
-The founder is still present. Ben Lebus appears in the chef list, and the press coverage of the 2016 origin names him as the person who started it. But treating every recipe as his work would be wrong, and it would miss the point of what the site has become.
+When a printed recipe earns a card, I cut it to 9 by 13 cm and slide it into a sleeve. If the clipping is longer than one side, I split it at a natural step rather than shrinking the text. Small print is the reason people stop cooking from paper.
 
-## A practical way to use the archive
+Handwritten notes go into the same size sleeve, with the original kept behind the copy. I write the dish name and the year on the tab, not the source. A tab that says bean soup, 2024 tells me what is inside. A tab that says from a friend makes me lift the card to find out. For family cards I expect to keep for years, I use the [family recipe storage method](/blog/nanas-kitchen/) to keep the original dry and a scan safe.
 
-If you arrived here wanting dinner tonight, here is the shortest route. Open mobkitchen.co.uk, choose Dinner or Quick and Healthy Dinners, then filter by whatever you actually need. Pick one recipe. Add its ingredients to the shopping list at mob.co.uk/planner rather than opening five tabs and trying to remember them all.
+For the jars and leftovers that come out of those recipes, I use the habits in the [pantry label guide](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/). A dated label and a card in the drawer answer the same question: what is this and when did it arrive. The [airtight container test](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) is where I learned to check a lid before I trust a stored ingredient, which matters when a recipe calls for flour that has been on the shelf since winter.
 
-The planner is the part most people overlook. It is more useful than the recipes themselves if you cook for a household, because it turns a set of dishes into one list. The 2020 welcome post describes the ability to add ingredients from a recipe to a shopping list and tick them off while shopping. That is a small feature with a large effect on how often you follow a recipe instead of improvising at the fridge.
+## The shopping list belongs in the same drawer
 
-If you are new to this kind of cooking, start with a traybake or a one-pot dish. The site has a whole collection of them, and they suit a small kitchen because the washing up is short. A recipe that uses one baking sheet and a bowl is more likely to be repeated than one that uses four pans and a blender. I made the same argument in the [baking sheet organizer guide](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/): if the equipment is awkward to reach, the recipe quietly disappears from the rotation. The [pull-out shelf guide](/blog/diy-pull-out-shelves-for-kitchen-cabinets/) solves the same problem when the tray lives in a deep lower cupboard.
+This was the change that made the system stick. My list used to live on the fridge door, where it got covered by a magnet and wiped when I cleaned the shelf. Now a slim clip board slides under the recipe cards in the same drawer. I write the week's list there, take the board to the store, and bring it back. If a recipe is in the drawer, its ingredients can be on the board without me opening a second app.
 
-## The small-kitchen problem with recipe sites
+The phone still holds a backup list, but it is not the master. A master list on paper survives a dead battery and a pocket full of receipts. When I get home I tick off what I bought against the card I plan to cook, which takes ten seconds and stops the usual midweek discovery that I own no cumin.
 
-Recipe platforms make food look easy. The photographs show a finished plate, a clean worktop and a person who seems to have appeared in the kitchen only once. Real cooking leaves a trail: packaging, a half-used herb, three bowls and a tray that needs a home.
+Around the drawer, the rest of the kitchen does less work than it used to. A [clear bin](/blog/best-clear-plastic-bins-for-fridge-storage/) in the fridge holds the herbs and tomatoes a recipe assumes are on hand, and the [fridge zone guide](/kitchen/fridge/) tells me which shelf they belong on. Dry goods stay in the small cupboard arrangement from the [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/), so a recipe's pantry items are visible before the pan is hot.
 
-The way to handle that is not to cook less. It is to decide where the ingredients go before you start. A [clear bin](/blog/best-clear-plastic-bins-for-fridge-storage/) in the fridge makes it obvious what needs using up, and the [fridge zone guide](/kitchen/fridge/) sorts the cold side by what happens where. On the dry side, the [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) show how a narrow cupboard can hold a week's worth of ingredients without hiding them.
+## Keeping the collection from taking over
 
-Batch cooking deserves a mention because MOB publishes so much of it. A batch recipe only saves time if the containers are ready. A [label](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) and a stack of boxes turn leftover soup into next Tuesday's lunch. Without them it becomes an unlabelled container at the back of the fridge, which is a different kind of waste. The [airtight container comparison](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) is worth reading before you buy a set, and the [cabinet zone guide](/kitchen/cabinets/) helps decide where the set lives.
+A drawer with a limit is useful. Mine holds forty cards, and when the fortieth is full, one has to leave. I run a ten-minute pass at the start of each month. If a card has not been cooked in three months and I cannot say why I kept it, it goes in a discard pile. I do the same with the digital folder, which is the only way I know it will not quietly reach four hundred notes.
 
-There is one more trap. Recipe sites encourage you to save everything. MOB lets you save recipes and group them into menus, which is genuinely useful until you have two hundred saved dinners and cook none of them. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) applies to digital clutter as well: if a saved recipe has not been cooked in a month, it is entertainment, not a plan.
+The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is the version I use for the borderline cards. If a recipe would take longer to dig out than to cook, it does not deserve the drawer. The [decluttering starting guide](/blog/how-to-start-decluttering-when-overwhelmed/) helped when I faced the first big pile, because the paper represented years of good intentions and it was easier to sort by what I cook than by what I felt I should cook.
 
-## Why the name keeps causing confusion
+Some cards moved out of the kitchen entirely. My desk doubles as the kitchen table, so the [small-apartment desk setup](/blog/desk-organization-small-apartment-kitchen-table/) now has a folder for the two or three recipes I am testing slowly, away from the daily rotation. Keeping them out of the drawer is what makes the forty-card limit realistic.
 
-Kitchen in a brand name is a shortcut. It tells you the subject matter and nothing about the business model. MOB Kitchen is a recipe publisher, a book brand, a video channel and a planner. It is not a place to eat, and no amount of searching for a table will change that.
+## What changed after six months
 
-The useful answer to "where is its menu" is therefore a set of links rather than an address. The recipe archive, the collections and the planner are where the value sits. If you want cheap meals for four, start there and ignore anything that looks like a restaurant directory.
+I stopped standing in front of the fridge with my phone in one hand and a packet in the other. The drawer opens, the tab says what I need, and the list underneath tells me whether I have the ingredients. The [baking sheet rack](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) and the [pull-out shelf guide](/blog/diy-pull-out-shelves-for-kitchen-cabinets/) solved the equipment side of the same problem, because a recipe you cannot reach the tray for is a recipe you stop making.
 
-The rest of this site is about making the room those recipes happen in work a little better. The [kitchen hub](/kitchen/) groups it by zone, and the [whole-home organization system](/blog/whole-home-organization-system/) takes the same approach across the apartment. A good recipe and a workable kitchen are two separate problems, and solving the second one makes the first one far more likely to happen.
+The system is not fancy. It is a 12 cm drawer, one paper size, one phone folder, and a rule that nothing enters the kitchen without choosing a home. That is the whole method. If you have a 580-square-foot apartment and a table that has to be a desk, it is worth more than another saved recipe you will never open. The [kitchen organization tag](/tags/kitchen-organization/) and the [kitchen hub](/kitchen/) collect the other small-space fixes that grew out of the same drawer.

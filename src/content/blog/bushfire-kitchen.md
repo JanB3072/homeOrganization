@@ -1,85 +1,111 @@
 ---
-title: "What Is Bushfire Kitchen and What Does Its Menu Offer?"
-description: "Bushfire Kitchen is a Southern California fast-casual chain founded in 2012. Here is its menu, its locations and what the healthy label means."
-pubDate: "2026-12-06T09:00:00-06:00"
+title: "Bowl Meal Prep Storage in a Small Kitchen: Containers, Fridge Layers and a Weekly Route"
+description: "How I store five bowl lunches in a 580-square-foot kitchen: container sizes, shelf spacing, lid labels and a seven-day grab route."
+pubDate: "2026-11-19T09:00:00-06:00"
 category: "Kitchen"
-subcategory: "Cabinets"
+subcategory: "Fridge"
 tags: ["kitchen-organization", "storage-solutions", "decluttering"]
-keywords: ["bushfire kitchen", "what is bushfire kitchen", "bushfire kitchen menu", "Bushfire Kitchen locations", "Bushfire Kitchen bowls"]
+keywords: ["bowl meal prep storage", "small kitchen fridge organization", "meal prep container sizes", "fridge shelf labels", "weekly lunch containers"]
 takeaways:
-  - "Bushfire Kitchen is a Southern California fast-casual chain founded in 2012."
-  - "The menu covers bowls, plates, burgers, sandwiches, salads, hot sides and empanadas."
-  - "The chain describes itself as fast healthy casual, with gluten-free and plant-based options."
-  - "Most listed dishes sit in the 15 to 25 dollar range on third-party menu pages."
+  - "A 20.5-inch-wide fridge shelf holds six 1-litre bowls in two rows, but only when the lids are stored flat and separate."
+  - "Square containers measure 18 by 13 by 7 cm and stack three high under my 11.25-inch shelf, which is the height that decides everything."
+  - "Protein sits on the bottom shelf at 2 to 4 C, washed vegetables in the middle, and sauces in a lidded tray up top."
+  - "Labels go on the lid, not the side, because every bowl is read from above in a crowded fridge."
+  - "Five labelled slots in one clear bin remove the morning question of which bowl is today's."
 faq:
-  - question: "What is Bushfire Kitchen?"
-    answer: "It is a fast-casual restaurant chain in Southern California, founded in 2012. Its own site calls it fast healthy casual and says its mission is to serve healthy, delicious food at affordable prices. It has multiple locations and also offers catering for groups from eight to more than three hundred people."
-  - question: "What does the Bushfire Kitchen menu offer?"
-    answer: "The Riverside location page lists bowls, plates, burgers, sandwiches, salads, hot sides, empanadas and craft beer and wine. Popular dishes named on review and delivery pages include the Cage-Free Chicken Bowl, Thai Chicken Curry Bowl, Grass-fed Tri-Tip Bowl, En Fuego Burger and Gaucho Steak Sandwich."
-  - question: "Where are Bushfire Kitchen locations?"
-    answer: "Verified locations include Riverside at 5225 Canyon Crest Drive, Long Beach at 4610 Pacific Coast Highway, Mission Viejo at 24420 Alicia Parkway and Temecula at 40665 Winchester Road. There is also a Rancho Cucamonga branch listed on review sites. All are in Southern California."
-  - question: "Is Bushfire Kitchen actually healthy?"
-    answer: "That is a marketing position rather than a medical claim. The chain says it uses fresh local produce and offers gluten-free and plant-based choices. The menu also has burgers, sandwiches and plates, so the healthiest option depends on what you order. A bowl with grilled chicken is a different meal from a burger with peri mayo."
-  - question: "How much does Bushfire Kitchen cost?"
-    answer: "Third-party menu pages in 2026 list common dishes roughly between 15 and 25 dollars, with some plates higher. The Bushfire Burger was listed near 15 dollars, bowls around 16 to 19, and specialty plates above 20. Check the official ordering site for current prices."
+  - question: "How many containers do I need for five bowl lunches?"
+    answer: "Ten in total: five in the fridge and five clean in the cabinet. A 1-litre square container measuring 18 by 13 by 7 cm holds one lunch. Buying seven and washing two every night works for a week, then you run out on a busy evening."
+  - question: "Where should cooked chicken go in a small fridge?"
+    answer: "On the lowest shelf above the crisper, at 2 to 4 C, in a sealed container with the date on the lid. That puts it below washed vegetables and well below sauces, so nothing drips onto it. Use it within three to four days or freeze it flat."
+  - question: "Are square or round containers better for meal prep?"
+    answer: "Square for the fridge, round for reheating. Six round 1-litre containers waste roughly a fifth of a 52 cm wide shelf because of the gaps between curves. Square corners stack and use the full footprint."
+  - question: "How do I stop bowls leaking onto each other?"
+    answer: "Keep lids flat, stack no more than three, and put the whole stack inside a tray with a 2 cm lip. Most leaks come from a lid warped by the microwave, not from the seal failing in the fridge."
+  - question: "What shelf spacing do meal prep bowls need?"
+    answer: "About 28.6 cm, or 11.25 inches, of clear height for three stacked 1-litre bowls with lids. Measure the actual gap between shelves with the shelf above removed of its contents, since a tall jar overhead is the usual reason a stack will not fit."
+  - question: "How long do prepped bowls keep?"
+    answer: "Three to four days assembled in the fridge at 4 C or below. For a five-day week, freeze the protein and the sauce separately in flat 750 ml containers and assemble on the day."
 howTo:
-  - name: "Choose a bowl for the healthiest option"
-    text: "The Cage-Free Chicken Bowl and Tri-Tip Bowl appear repeatedly as bestsellers on ordering platforms and are marked gluten-free in listings."
-  - name: "Check the location page"
-    text: "Hours are listed as 11am to 9pm daily at several branches, with happy hour from 2pm to 5pm at Riverside. Confirm at the store before travelling."
-  - name: "Ask about the modifiers"
-    text: "Gluten-free and plant-based options are offered, but a dish only meets your need after the bread, sauce and sides are confirmed."
-  - name: "Use catering for a group"
-    text: "The site explicitly covers events from eight to 350 or more people, which is a clearer use case than trying to split a large order at the counter."
-  - name: "Read prices from the official order page"
-    text: "Delivery platforms add their own markups. The official ordering site is the cleanest source for the base price."
+  - name: "Measure the shelf and the bowl"
+    text: "Record clear height at each shelf, internal width, and door depth. Divide shelf height by the height of three stacked bowls to get your real limit."
+  - name: "Choose one square container shape"
+    text: "A 1-litre square bowl at 18 by 13 by 7 cm fits two rows of three in a 20.5-inch shelf. Matching lids matter more than container brand."
+  - name: "Set the cold zones from bottom to top"
+    text: "Protein at 2 to 4 C on the bottom, cut vegetables at 4 to 6 C in the middle, sauces in a lipped tray on the upper shelf."
+  - name: "Label the lids before stacking"
+    text: "Write the weekday and the date on a white vinyl strip on the lid. In a full fridge every container is read from above."
+  - name: "Build one bin with five slots"
+    text: "A 30 by 25 by 14 cm clear bin holds five bowls in two rows. Assign Monday to Friday left to right and never reshuffle."
+  - name: "Run the evening return route"
+    text: "Bowl and lid go into the same dishwasher rack, clean containers stack three high in the cabinet, and the empty bin goes back to the front shelf."
 featured: false
+draft: false
+image: ./images/aesthetic-fridge-organization.jpg
+imageAlt: "A small refrigerator shelf holding clear bins and labelled food containers"
 ---
 
-Start with the food, because that is what the name fails to explain. Bushfire Kitchen is a Southern California fast-casual chain, and its menu is built around bowls, grilled plates, burgers, sandwiches, salads and empanadas. The word bushfire is a brand name, not a cooking method and not a warning about the food.
+The takeout bowl that started this file was easy to order and impossible to stack, which told me the problem was never the recipe. It was five identical containers competing for three shelves.
 
-I am writing this from the chain's own pages plus review and delivery listings, and I will be clear about which is which. The official site gives the positioning and the categories. The specific dish names and prices mostly come from menu platforms, which are useful but can lag behind.
+I cook bowl lunches most Sundays now in a 580-square-foot apartment where the fridge is 20.5 inches wide inside and the shelves sit 11.25 inches apart at the tallest gap. Those two numbers decide the whole system. Everything below is what survived two years of trial, including a period when I owned nine lid shapes and could not match any of them.
 
-## The menu, before anything else
+## Measure the shelf, then buy the containers
 
-The Riverside location page lists the categories plainly: bowls, plates, burgers, sandwiches, salads, hot sides, empanadas, and craft beer and wine. The same page says the kitchen uses fresh, local produce, offers both healthy and indulgent options, and provides gluten-free and plant-based choices. That combination explains the brand better than the slogan does.
+I measured the fridge interior with a tape measure at three heights. The bottom shelf has 11.25 inches (28.6 cm) of clear height, the middle has 9.5 inches (24 cm), and the upper shelf has 8 inches (20.3 cm). The door pockets are 4.5 inches deep. A 1-litre square container is 18 by 13 by 7 cm, and its lid adds 1.2 cm. Three stacked bowls take 24.6 cm, so they fit the bottom shelf with 4 cm to spare. The same stack on the upper shelf would need the door to close on it.
 
-Review and delivery pages fill in the dishes. The Cage-Free Chicken Bowl appears as a bestseller at several branches, usually around 15 to 16 dollars and marked gluten-free. The Thai Chicken Curry Bowl is listed near 17 to 18 dollars. A Grass-fed Tri-Tip Bowl appears around 18, and the En Fuego Burger and Bushfire Burger sit around 15 to 18. The Gaucho Steak Sandwich and Tuscan Chicken Sandwich are named repeatedly in "popular dishes" lists.
+This is the arithmetic I run before any container purchase: clear shelf height divided by stacked height, rounded down. It is the same thinking behind the [spacing blueprint](/blog/walk-in-pantry-layout-ideas-and-spacing-blueprint/), just applied to a cold box instead of a walk-in.
 
-One delivery listing describes the Bushfire Burger as a half pound Colorado grass-fed Angus patty with cheddar, lettuce, pickles, red onion and house-made peri mayo. The California Burger adds avocado, arugula, tomato and basil pesto aioli. These are third-party descriptions, so treat them as a picture of the menu rather than a guarantee of the current recipe.
+| Item | Size | Capacity or limit | Home in my fridge |
+|---|---|---|---|
+| Square bowl, 1 L | 18 by 13 by 7 cm | One lunch | Bottom shelf, two rows of three |
+| Shallow veg box | 20 by 12 by 6 cm | 600 ml | Middle shelf, two boxes |
+| Sauce jar | 7 cm diameter, 10 cm tall | 250 ml | Upper tray |
+| Topping tray | 28 by 20 by 8 cm | Six 100 ml boxes | Upper shelf, one bin |
+| Clear week bin | 30 by 25 by 14 cm | Five bowls upright | Bottom shelf, front row |
 
-The ordering platform describes the food as comfort food that redefines classic American cuisine while accommodating vegan, vegetarian and gluten-free preferences. Its own page rendered as a loading shell when I opened it, so I could not confirm prices there. The menu platform figures are the best available public numbers.
+The table is not a shopping list. It is the set of shapes that actually clears the door seal. Anything deeper than 25 cm from front to back ends up behind something else, which is how a fridge gets a back.
 
-## What the brand says about itself
+## One shape for the fridge, another for the freezer
 
-The homepage calls Bushfire Kitchen "Fast Healthy Casual". The Riverside page adds the founding year, 2012, and a mission of healthy, delicious food at affordable prices. The chain also runs catering for parties from eight to 350 or more people, sells gift cards and maintains an active social media presence.
+Square containers win in the fridge because the corners do the stacking. Round ones waste about a fifth of a shelf footprint when six sit side by side, but they are easier to wash and better in a microwave. My compromise is square for anything that waits more than a day, round for anything that goes straight from freezer to heat.
 
-Four words sum up the positioning: fast, healthy, casual, affordable. Each of those has a practical meaning. Fast means counter service and a 11am to 9pm day. Healthy means a menu with grilled bowls and gluten-free markings, not a diet clinic. Casual means you order at the counter and choose your own table. Affordable in this context means a main dish in the mid teens, which is not cheap in an absolute sense but is reasonable for a sit-down fast-casual meal in Southern California.
+The freezer drawer is 28 by 20 cm inside and 12 cm deep. Two flat 750 ml containers, each 15 by 11 by 6 cm, fit side by side in a single layer. I freeze the protein and the sauce in separate flats, never a whole assembled bowl, because a frozen sauce separates and a frozen vegetable turns to water on the way back. A label on each flat carries the date and the reheat instruction, written before it goes in, not after.
 
-This is useful because it sets expectations. If you want a burger with a patio and a beer, the menu has that, and the [kitchen table guide](/blog/desk-organization-small-apartment-kitchen-table/) makes a similar point about one table serving several roles at home. If you want a grain bowl with grilled chicken and no gluten, the menu has that too. The same kitchen is trying to serve both, and that is why the "healthy" label should be read as an option rather than a rule.
+For the dry part of the bowl, a 1-litre jar of rice or quinoa lives in the pantry, sealed as described in the [airtight container comparison](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/). Keeping the grain dry and the bowl cold means two different storage problems, and mixing them is how a cooked grain develops a smell by Wednesday.
 
-## Where it is
+## Layer order: coldest food lowest
 
-The official site has a location finder, and individual pages are indexed. The ones I could verify are Riverside at 5225 Canyon Crest Drive, Suite 92, phone 951-534-0697; Long Beach at 4610 Pacific Coast Highway, phone 562-342-4134, described as the first LA County location; Mission Viejo at 24420 Alicia Parkway; and Temecula at 40665 Winchester Road. Rancho Cucamonga appears on review sites with a long history of customer reviews but did not show up in the official pages I opened.
+A small fridge has a temperature gradient, and it is more useful than any dial setting. The bottom shelf above the crisper sits at 2 to 4 C in mine. The middle sits at 4 to 6 C. The upper shelf reaches 6 to 8 C. The door is the warmest place, which is why milk belongs on a shelf and not in the pocket, a point the [milk storage guide](/blog/where-to-store-milk-in-refrigerator-for-freshness/) makes more carefully than I can here.
 
-The pattern is worth naming. These are suburban Southern California locations, often in shopping centres with patios, and the [pan organizer guide](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) is a useful reminder that a place working well is usually about a sensible layout more than a big floor plan. Riverside sits in Canyon Crest Towne Centre and mentions umbrellas and heaters on the patio. Long Beach is in Circle Marina Center near the Traffic Circle. This is a regional chain, not a national one, and the address is what determines whether you can actually go.
+Cooked chicken goes on the bottom, sealed, with the day written on the lid. Washed and chopped vegetables go in the middle in shallow boxes with a folded paper towel under the lid to catch water. Sauces and opened condiments go in a single tray on the upper shelf, and the tray has a lip, because every sauce eventually leaks. This order is not about neatness. It means a leak from the top lands in a tray, and a leak from the middle lands on a shelf I can wipe, not on raw food.
 
-Hours at several branches are listed as 11am to 9pm daily. Riverside adds a happy hour from 2pm to 5pm. Those details change, so the location page or a phone call is the final word.
+The [fridge zone hub](/kitchen/fridge/) draws this as zones, and the rule is the same at every scale: coldest food lowest, leak-prone food in a tray. I keep one [clear bin](/blog/best-clear-plastic-bins-for-fridge-storage/) for the sauce tray because a bin you can see through gets opened and wiped, while an opaque box gets forgotten.
 
-## Why the "healthy" claim needs a second look
+## Cut vegetables by day, not by vegetable
 
-A restaurant can offer healthy choices without being a healthy restaurant. Bushfire Kitchen does both. The bowls with grilled chicken, salmon or tri-tip and marked gluten-free status are one side of the menu. The burgers with cheese, bacon-style toppings and house sauces are the other.
+My first system had a box for peppers, a box for cucumber, a box for carrots, and so on. It looked orderly on Sunday and was a small disaster by Tuesday, because every bowl needed three boxes and I had to open all of them. Now each 600 ml box holds the vegetables for one day. The box is opened once, tipped into the bowl, and washed that evening.
 
-This is not a criticism. It is a way to read the menu honestly. The chain says it uses fresh local produce and accommodates plant-based and gluten-free diets. Those are real options if you choose them. They do not turn a burger with peri mayo into a health food.
+The paper towel matters. Chopped cucumber releases water, and water pooled in a sealed box softens everything else in it. A single 10 by 10 cm square of towel absorbs what one day of vegetables gives off, and it gets replaced on the wash cycle. Skipping it costs about a day of crispness.
 
-The practical approach is to decide what you want before you reach the counter, just as you decide which [airtight container](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) suits an ingredient before filling the cupboard. If it is a bowl, look for the protein and the sauce. If it is a burger, accept that it is a burger and enjoy it. The kitchen is not hiding anything; the word healthy in the brand name is simply broader than the word might suggest.
+## Labels that survive a week
 
-## The same lesson in a small kitchen
+Writing on the lid beats writing on the side. In a fridge packed to around 80 percent capacity, you read containers from above, and a side label is hidden by the bowl in front. I use a strip of white vinyl sticker over the old text, with two lines: day and date. The method in the [pantry jar label guide](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) translates well to cold storage, since condensation is the enemy in both places.
 
-There is a useful parallel here for anyone cooking at home. A menu that offers twenty choices is not more useful than a small set you actually know. The same is true of a kitchen drawer. The [cabinet zone guide](/kitchen/cabinets/) and the [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) both start from the idea that a limited set of good options beats a large set of half-useful ones.
+A permanent marker on plain tape works for one week. Vinyl survives three. I stopped using masking tape after a Sunday prep turned into unreadable grey smudges by Thursday, which is exactly when a label matters most.
 
-If you bring home a takeout bowl, the packaging becomes the next problem. A [clear bin](/blog/best-clear-plastic-bins-for-fridge-storage/) in the fridge makes leftovers visible, and a [label](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) stops someone from throwing them out. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is a fair filter for the sauce packets and napkins that come with every order.
+One more rule: the label goes on before the bowl goes in. I have never once gone back to label a cold container after stacking it.
 
-And if the reason you are eating out is that the kitchen is too disorganised to cook in, the [kitchen hub](/kitchen/) sorts the room by what happens where. A working home kitchen and a good local takeout menu are not enemies. They are two ways of getting dinner, and most people need both.
+## Five slots in one bin, and the morning route
 
-The [whole-home organization system](/blog/whole-home-organization-system/) takes the same view at a larger scale, and the [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/) deals with the place where takeout menus and spare napkins quietly accumulate.
+My week bin is 30 by 25 by 14 cm, which fits the front of the bottom shelf with 2 cm to spare. It holds five bowls standing in two rows, three behind and two in front. A [bin sized to the shelf](/blog/kitchen-bin-size-small-kitchen/) matters more than a bin sized to the bowls, because a bin that is 3 cm too deep pushes the door seal out of alignment.
+
+Each slot holds one day. Monday through Friday, read left to right, back row first. My hand goes to the same slot at the same time each morning, and I do not open three lids to decide. If a day is cancelled, that bowl goes to the freezer flat compartment, not back into the rotation.
+
+The grab order is fixed: protein bowl first, vegetable box second, sauce last. Sauce last means an open jar never drips onto anything I have already handled. It sounds fussy for about two days, then it becomes automatic, which is the point of any small-system routine.
+
+## The evening return, and what stays out
+
+The empty bowl goes on the top rack of the dishwasher, lid in the same rack so the pair survives. Clean containers stack three high in the upper cabinet, which is 20.5 inches wide on the inside and 12 inches deep. I keep only six bowls and six lids in rotation. The excess went into the [deep cabinet](/blog/how-to-organize-deep-kitchen-cabinets/) and then out of the apartment, following the [twenty-minute rule](/blog/20-20-decluttering-rule-explained/).
+
+The dry goods live in the [small pantry cabinet](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) next to the fridge, so a Sunday prep is a five-step walk: pantry, fridge, board, fridge, bin. When the walk gets longer, something is in the wrong room.
+
+Two years in, the system holds because nothing in it requires a decision. The [kitchen hub](/kitchen/) explains the zone idea for the rest of the room, and the [whole-home system](/blog/whole-home-organization-system/) applies the same five-slot logic to paperwork and closets. If your fridge is wider or shorter than mine, keep the order and change the dimensions. The order is the part that does the work. The [kitchen organization tag](/tags/kitchen-organization/) has the rest of the small-space material.

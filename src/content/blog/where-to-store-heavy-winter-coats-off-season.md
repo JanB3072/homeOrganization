@@ -1,7 +1,7 @@
 ---
 title: "How to Store Winter Coats in Summer"
 description: "How to store winter coats in summer is a temperature question, not a space question. The attic and the garage are where a coat quietly ruins."
-pubDate: "2026-12-02T09:30:00-06:00"
+pubDate: "2026-11-20T09:30:00-06:00"
 category: "Closet"
 subcategory: "Seasonal"
 tags: ["closet", "winter-coats", "off-season-storage", "seasonal", "storage-locations"]
@@ -76,7 +76,7 @@ A garage's humidity number looks survivable on paper, somewhere between 60 and 9
 
 Metal is cooler than the air at night. That is where the water goes, which means zips, snaps, buckles and the metal eyelets on a hood. A coat can sit in a garage that never feels damp and still come out with a zip that will not run, because the rust formed on the inside of the teeth where nobody looked.
 
-The same mechanism explains why a shed is worse than a garage, and why a car trunk is the single worst place a coat can spend a summer.
+The same mechanism explains why a shed is worse than a garage, and why a car trunk is the single worst place a coat can spend a summer. The [garage clothing bin guide](/blog/best-plastic-storage-bins-for-garage-clothes-storage/) solves a different problem, since those bins are for tools and boots that can take the swing.
 
 ## Storage units, priced honestly
 
@@ -118,9 +118,9 @@ Compression is safe up to a point, and the point is different for each fill.
 
 Down tolerates about three months of firm compression without measurable loss. Past six months, loft recovery drops to roughly 90 percent of original, and the loss compounds if the same coat is compressed the same way every year. That is still acceptable for a parka worn twenty times a season and not acceptable for the one worn daily.
 
-Vacuum bags are the wrong tool for down, not because compression is harmful but because sealing is. The bag holds whatever moisture was in the coat against the feathers for months, and a coat that went in slightly damp comes out smelling of a wet dog. Pressing the air out by hand and leaving the bag breathable gets most of the space with none of that.
+Vacuum bags are the wrong tool for down, not because compression is harmful but because sealing is. The bag holds whatever moisture was in the coat against the feathers for months, and a coat that went in slightly damp comes out smelling of a wet dog. Pressing the air out by hand and leaving the bag breathable gets most of the space with none of that. The [vacuum bag review](/blog/vacuum-storage-bags-for-comforters-review/) is where I learned the same lesson with comforters.
 
-Wool should not be compressed at all. Leather should not be sealed at all, because it needs 45 to 55 percent humidity to stay supple and moulds in a sealed bag. The specialty cases are covered in more detail in the [rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/), which is where the bin numbers get recorded.
+Wool should not be compressed at all. Leather should not be sealed at all, because it needs 45 to 55 percent humidity to stay supple and moulds in a sealed bag. For wool specifically, the [cashmere storage guide](/blog/how-to-wash-and-store-cashmere-sweaters/) uses the same air-and-fold rule. The specialty cases are covered in more detail in the [rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/), which is where the bin numbers get recorded.
 
 ## What four coats look like now
 

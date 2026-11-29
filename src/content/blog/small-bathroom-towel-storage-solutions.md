@@ -64,6 +64,23 @@ Beach towels and heavy bath sheets leave the bathroom in October, exactly the wa
 
 The three-per-person rule is not minimalism for its own sake; it is the arithmetic the whole tour runs on. Three people, three towels each, nine towels total: two drying on hooks at any moment, six in reserve between basket and bins, and the guest set on the shelf. Buy towel count against that equation and the bathroom never becomes a linen warehouse. The moment a household hits five people, the off-season exit in zone six stops being optional, because the humid-air math changes faster than the shelf math.
 
+## The dimensions behind the six zones
+
+I keep these in the note app on my phone, because a small room punishes an inch:
+
+| Zone | Size I used | Clearance that mattered |
+| --- | --- | --- |
+| Hook rail behind door | 16 inches of rail, four hooks at 4 inches on center, 60 inches high | 2 inches between hook tips and the doorframe |
+| Ladder over tank | 18 inches wide, three tiers, 22 inches tall | 1 inch of gap behind the tank |
+| Rolling basket | 14 inches across, 2-inch casters | 21 inches of floor space beside the vanity, door swing free |
+| Shelf niche | 12 inches wide | 3 inches above the ladder's top tier |
+
+The basket is the zone I would measure twice. The casters add 2 inches to its height, and a 14-inch basket in a 21-inch gap leaves 7 inches of reach, which is exactly one forearm. Any narrower and the rolls wedge against the vanity door.
+
+## What wears out and when
+
+Hooks stay put; towels do not. I wash a daily towel after three wears, which in this house is every other day, and I wipe the four hook tips with a damp cloth on Sundays when the bathroom gets its weekly clean. The seagrass basket gets emptied and turned upside down once a month, because lint collects under the casters and stops them rolling. The vacuum bags under the sink get checked at the start of each season; a bag with a pinhole means the reserve towels smell musty by spring. I drilled four anchor holes for the rail and asked the landlord first; at move-out I filled them and the deposit came back whole.
+
 ## Guest mode
 
 Weekends add two humans and the tour absorbs them without rearranging: the guest set comes down from the shelf niche, the basket rolls toward the door, and one styled towel takes the bar next to the [vanity lighting](/blog/best-makeup-vanity-table-with-lights-storage/), because guests dry hands where the light is, not where the hooks are. Monday, everything rolls back to its zone address. A small bathroom hosts fine when storage moves, and badly when it cannot.

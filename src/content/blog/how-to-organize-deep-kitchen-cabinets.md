@@ -21,6 +21,21 @@ faq:
     answer: "Size the basket to the cabinet's inner depth minus about 1 inch so it clears the door and side walls. In a 24-inch-deep base, a 20 to 22-inch basket on full-extension rails reaches almost everything. Shallower cabinets under 15 inches deep usually do better with a simple turntable."
   - question: "How do I stop items from getting lost behind each other?"
     answer: "Give every item a front-facing home and a depth rule: nothing taller than the basket, nothing stacked behind something you reach for weekly. A monthly 10-minute reset and a one-in-one-out rule keep the back from becoming a graveyard."
+howTo:
+  - name: "Empty and wipe the cabinet"
+    text: "Take everything out before planning, because you cannot plan around inventory you have not seen."
+  - name: "Measure four numbers"
+    text: "Write down inner depth, inner width, clearance above the door and side gaps before buying any basket or turntable."
+  - name: "Assign the back zone first"
+    text: "Put one deep bin at the rear for bulk or rare items, or install full-extension rails and baskets there now."
+  - name: "Fit a turntable in the door zone"
+    text: "Place a two-tier turntable on the bottom plane at the front for oils and spices."
+  - name: "Assign by frequency, not by type"
+    text: "Keep weekly items in the pull-out baskets, monthly items in the turntable, and seasonal items in the back bin."
+  - name: "Front-face everything"
+    text: "Turn each jar so its lid or label shows, and never flat-stack anything behind an item you reach for weekly."
+  - name: "Reset monthly"
+    text: "Do a 10-minute reset the first month and every month after, before the back fills with reach-for-later items."
 featured: false
 draft: false
 image: ./images/deep-cabinet-organizer.jpg
@@ -39,7 +54,7 @@ Three things make it worse:
 
 - Flat shelves stack depth on top of depth. A shelf at 12 inches deep already exceeds your reach; put a second shelf above it and you've doubled the dead zone vertically too.
 - Round and odd items roll. A can or a bottle shoved to the back migrates sideways every time you grab something, so the back becomes a random pile rather than order.
-- Out of sight, out of mind. The back row never gets seen, so duplicates get bought and the real inventory is a mystery. I once found two identical olive oil bottles, one expired, both in the back.
+- Out of sight, out of mind. The back row never gets seen, so duplicates get bought and the real inventory is a mystery, the same problem the [fridge organization guide](/blog/aesthetic-fridge-organization-tips/) solves with front-facing zones. I once found two identical olive oil bottles, one expired, both in the back, the exact waste the [20-20 decluttering rule](/blog/20-20-decluttering-rule-explained/) is meant to catch.
 
 The fix is to divide the cabinet by distance from the door and give each band a tool that brings it to you, rather than stacking on more shelves.
 
@@ -70,13 +85,13 @@ If you skip this and guess. you'll buy a basket that doesn't clear the door or a
 
 Rather than a shopping list, here's what goes where by depth.
 
-Door zone, turntables for round things. Spices, oils, vinegars, and small jars are round and love to roll into the back. A 10 to 12-inch turntable in the door-band turns a spinning circle into a visible pantry. For corner cabinets, a D-shaped or pie-cut turntable fits the awkward wedge better than a full circle.
+Door zone, turntables for round things. Spices, oils, vinegars, and small jars are round and love to roll into the back. A 10 to 12-inch turntable in the door-band turns a spinning circle into a visible pantry. For corner cabinets, a D-shaped or pie-cut turntable fits the awkward wedge better than a full circle, which is the same wedge the [corner cabinet guide](/blog/corner-kitchen-cabinet-storage-ideas-lazy-susan/) solves.
 
-Middle zone, pull-out baskets on rails. This is the heart of the fix. A full-extension pull-out basket slides the entire contents, including the back row, out to the door. You no longer reach; you pull. I run two side-by-side baskets in my 28-inch-wide cabinet. Each about 12 inches wide and 20 inches deep, on full-extension ball-bearing rails rated for 35 to 50 pounds.
+Middle zone, pull-out baskets on rails. This is the heart of the fix. A full-extension pull-out basket slides the entire contents, including the back row, out to the door. You no longer reach; you pull, whether the basket is store-bought or one of the [DIY pull-out shelves](/blog/diy-pull-out-shelves-for-kitchen-cabinets/). I run two side-by-side baskets in my 28-inch-wide cabinet. Each about 12 inches wide and 20 inches deep, on full-extension ball-bearing rails rated for 35 to 50 pounds.
 
-Back zone, fixed bins you refill from the front. If you don't want a full rail install, drop a deep, open-front bin at the very back and treat it as a single bulk slot: rice, paper towels, the stockpot. You refill it from the front and never need to climb in, because the pull-out baskets in front of it carry the weekly items.
+Back zone, fixed bins you refill from the front. If you don't want a full rail install, drop a deep, open-front bin at the very back and treat it as a single bulk slot: rice, paper towels, the stockpot, with dry goods in the same [airtight containers](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) I use for flour and sugar. You refill it from the front and never need to climb in, because the pull-out baskets in front of it carry the weekly items.
 
-Vertical, risers and shelf doublers. A 24-inch-deep cabinet often has only one shelf. A simple wire or acrylic shelf doubler in the door zone adds a second level for plates or lids without a drill. It doesn't fix depth, but it stops the depth problem from also becoming a height problem.
+Vertical, risers and shelf doublers. A 24-inch-deep cabinet often has only one shelf. A simple wire or acrylic shelf doubler in the door zone adds a second level for plates or lids without a drill, the same vertical move the [baking sheet rack](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) makes. It doesn't fix depth, but it stops the depth problem from also becoming a height problem, as does a [floating shelf](/blog/floating-shelves-storage-ideas-for-tiny-studio-kitchen/) on the wall above.
 
 ## Lazy Susans: the cheap win
 
@@ -86,7 +101,7 @@ A lazy Susan is the lowest-effort upgrade here, and for round items nothing beat
 - Two-tier (10▶2 in, stacked). Recovers the vertical space above the bottom shelf, so you get two levels of spices in the footprint of one. This is the one I'd buy first for a 24-inch cabinet.
 - D-shaped or pie-cut. Designed for corner cabinets where a full circle can't sit. If you have a blind corner. This is the only turntable that fits the wedge.
 
-What not to put on a turntable: heavy cast-iron pans (they tip the whole thing) and tall bottles that exceed the clearance above the door. Keep those for the pull-outs.
+What not to put on a turntable: heavy cast-iron pans (they tip the whole thing, and the [pan rack](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) is the better home for them) and tall bottles that exceed the clearance above the door. Keep those for the pull-outs.
 
 ## Pull-out baskets: the reach extender
 
@@ -104,10 +119,10 @@ If your cabinet is deeper than about 18 inches, a turntable alone won't save the
 3. Decide the back slot. Put one deep bin at the rear for bulk/rare items. If going full pull-out, install rails and baskets now.
 4. Install the door-zone turntable (or two-tier) on the bottom plane in the front.
 5. Assign by frequency, not by type. Weekly items in the pull-out baskets; monthly in the turntable; seasonal in the back bin.
-6. Front-face everything. Labels optional, but every jar should show its lid or front. Nothing flat-stacked behind something you grab weekly.
+6. Front-face everything. Labels optional, though the [pantry jar labels](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) make a front-facing shelf easier to scan, but every jar should show its lid or front. Nothing flat-stacked behind something you grab weekly.
 7. Do a 10-minute reset the first month, then monthly after. The system degrades only if you let the back fill with reach-for-later items.
 
-For my 30-inch-wide, 24-inch-deep base, the result is two pull-out baskets up front holding the daily pantry, a two-tier turntable in the door wedge for oils and spices, and one back bin for paper towels and the stockpot. Previously unreachable. That back 10 inches now holds a full month of paper goods. The overflow lives one room over, and if you're planning real food storage at scale, the [walk-in pantry spacing blueprint](/blog/walk-in-pantry-layout-ideas-and-spacing-blueprint/) is the same reach-zone logic applied to a whole room.
+For my 30-inch-wide, 24-inch-deep base, the result is two pull-out baskets up front holding the daily pantry, a two-tier turntable in the door wedge for oils and spices, and one back bin for paper towels and the stockpot. Previously unreachable. That back 10 inches now holds a full month of paper goods. The overflow lives one room over, where the [small pantry hacks](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) pick up the same job on a smaller footprint, and if you're planning real food storage at scale, the [walk-in pantry spacing blueprint](/blog/walk-in-pantry-layout-ideas-and-spacing-blueprint/) is the same reach-zone logic applied to a whole room.
 
 ## Two mistakes I made
 

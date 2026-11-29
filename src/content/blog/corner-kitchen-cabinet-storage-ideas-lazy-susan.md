@@ -199,7 +199,7 @@ If the cabinet floor is particleboard and slightly bowed, put a 3 mm rubber mat 
 
 If you need screws to make it work, do not buy it. A freestanding turntable with its own post and two collars comes out in one piece, leaves four small scuffs on a rubber mat, and goes into the next apartment with you.
 
-If the tallest bottle is over 10 inches, move that bottle out rather than raising the upper tier until the disc no longer fits under the counter. The [clear bins I use in the fridge](/blog/best-clear-plastic-bins-for-fridge-storage/) taught me that a container which fits the shelf but cannot be lifted out is not stored, it is parked. The same goes for the [glass bottles I keep on the door shelves](/blog/aesthetic-fridge-organization-tips/): height is a decision about hands, not about space.
+If the tallest bottle is over 10 inches, move that bottle out rather than raising the upper tier until the disc no longer fits under the counter. The [clear bins I use in the fridge](/blog/best-clear-plastic-bins-for-fridge-storage/) taught me that a container which fits the shelf but cannot be lifted out is not stored, it is parked. The same goes for the [glass bottles I keep on the door shelves](/blog/aesthetic-fridge-organization-tips/): height is a decision about hands, not about space. I use the same height check for the [condiment cabinet](/blog/kitchen-bouquet/), where my 9.25-inch vinegar fits a 10.5-inch door pocket with an inch and a quarter to spare.
 
 If the dead triangle is visible from the doorway, give it one labeled bag and stop trying to make it productive. If it is not visible, put the twice-a-year things there and write the month on the label.
 

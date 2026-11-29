@@ -78,11 +78,17 @@ Materials make the difference between a rack you buy once and a rack you buy twi
 
 A freestanding rack skips installation entirely and slides out for cabinet cleaning, which matters more in a baking cabinet than it sounds, because flour dust finds every horizontal surface you own.
 
+## Four numbers on the cabinet door
+
+I taped four numbers inside the door: 14 inches of width at the front rail, 13.25 at the back wall, 18.5 inches of depth, and 19 inches of clear height after I raised the adjustable shelf. A half-sheet turned on edge needs about 13 inches of that depth and 18 of the height, so a pan clears the frame with room to spare. Measure only the front rail and a rack jams against the back taper by an inch. In a rental I used the freestanding rack, left the shelf brackets untouched, and move-out found no holes.
+
+Once a month I slide the rack out and wipe the flour line beneath it. Every three months I check that a pan stands upright with its neighbor slot empty.
+
 ## Muffin tins and cutting boards
 
 Muffin tins are the odd shape in the drawer. Cupped, nestable, and wedge-prone. They get their own wide slots, one tin per slot, or they live on a shelf with a divider doing the same job I give folded sweaters in the [closet shelf system](/blog/closet-shelf-dividers-for-folded-sweaters/). Cutting boards are the easy guest: thin boards slide into standard slots beside the pans, thick butcher blocks go vertical against the cabinet wall.
 
-Small strays, piping sheets, cooling racks, the pizza stone, go in a bin at the cabinet floor. A clear bin, the same cheap visibility trick as the [stackable shoe boxes](/blog/clear-plastic-shoe-boxes-stackable-design/).
+Small strays, piping sheets, cooling racks, the pizza stone, go in a bin at the cabinet floor. A clear bin, the same cheap visibility trick as the [stackable shoe boxes](/blog/clear-plastic-shoe-boxes-stackable-design/). The [pizza-night setup](/blog/california-kitchen-pizza/) and my [baking supply cabinet](/blog/kikis-kitchen/) start from the same plan, one using an upside-down sheet pan in place of a stone and the other keeping tins and piping tips in a shallow tray.
 
 ## Edit before you buy
 

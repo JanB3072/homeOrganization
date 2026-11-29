@@ -1,7 +1,7 @@
 ---
 title: "Velvet Jewelry Drawer Inserts That Actually Fit: Measure Four Things First"
 description: "Upgrade your walk-in wardrobe with velvet jewelry drawer inserts custom-fit for your vanity. Protect delicate rings and necklaces."
-pubDate: "2026-12-05T09:30:00-06:00"
+pubDate: "2026-11-21T09:30:00-06:00"
 category: "Closet"
 subcategory: "Accessories"
 tags: ["closet", "jewelry storage", "velvet inserts", "drawer organization", "accessories"]
@@ -56,7 +56,7 @@ Then the runners. On a side-mount slide, the mechanism sits inside the drawer bo
 
 Then depth, from the drawer floor to the lowest point of the front panel, which on a shaker style drawer is 6 to 10 mm lower than the sides. A 25 mm insert in a 22 mm opening will not let the drawer shut.
 
-And the corner radius. Most boxes leave a CNC with an 8 to 12 mm radius, and a square insert rests on that curve rather than on the floor. Trim the foam corners to match and the rocking stops.
+And the corner radius. Most boxes leave a CNC with an 8 to 12 mm radius, and a square insert rests on that curve rather than on the floor. Trim the foam corners to match and the rocking stops. The same fit check matters with [mesh wardrobe dividers](/blog/wardrobe-clothes-organizer-with-mesh-dividers/), where a warped panel lifts off the shelf instead of sitting flat.
 
 The symptom to watch for is a drawer front standing proud by a millimetre or two, which reads as a badly fitted drawer and is usually a tray sitting on its corners. Open the drawer, press the insert down at each corner, and whichever corner gives is the one whose radius is wrong.
 
@@ -66,7 +66,7 @@ Velvet is a pile fabric, so it has a nap, and the nap has a direction. Run a han
 
 Under one light source, panels cut in mixed directions read as two different colours, and no amount of arranging fixes it because the fault is the fabric. Lay every panel the same way before cutting. On a pre-assembled tray, hold it under the light and turn it 180 degrees, and the seam shows where the factory ran out of a roll.
 
-The nap also decides how the tray ages. A band pressed into the pile leaves a dent that lifts overnight, because the fibres are bent rather than crushed. A bracelet left in one cell for months leaves a line that stays, and the line is the first thing the eye finds when the drawer opens. Moving pieces between cells once a season costs two minutes and keeps the surface even.
+The nap also decides how the tray ages. A band pressed into the pile leaves a dent that lifts overnight, because the fibres are bent rather than crushed. A bracelet left in one cell for months leaves a line that stays, and the line is the first thing the eye finds when the drawer opens. Moving pieces between cells once a season costs two minutes and keeps the surface even. It is the same reason I move folded knits in the [cashmere storage guide](/blog/how-to-wash-and-store-cashmere-sweaters/), where a permanent crease starts as a resting fold.
 
 ## Velvet against silver is not neutral
 
@@ -86,7 +86,7 @@ Pile height, the second. 1.5 to 2.5 mm is the practical band. Shorter pile wipes
 
 Backing matters more than it gets credit for. A woven backing holds its shape when wrapped around a corner and stays flat after a season of use. A non-woven backing is cheaper and starts to pill and shed at the cut edges within months, which leaves fibres on the jewellery.
 
-Then the finish. Acid free and cotton velvets cost a few dollars more per metre and are the ones that will not tarnish silver. Standard upholstery velvet is usually viscose, and the section above explains why that matters in a closed drawer.
+Then the finish. Acid free and cotton velvets cost a few dollars more per metre and are the ones that will not tarnish silver. Standard upholstery velvet is usually viscose, and the section above explains why that matters in a closed drawer. It is the same closed-air logic I use with [cedar blocks](/blog/cedar-blocks-for-closet-moth-protection/): control the environment before you blame the fabric.
 
 A 150 cm roll width cuts two full drawer inserts and leaves scraps for dividers. One drawer of 40 by 50 cm takes 0.4 to 0.5 metres, so a single metre covers the whole vanity for less than a bought tray that fits badly.
 
@@ -108,7 +108,7 @@ Depth is the variable most often got wrong in both directions. Under 30 mm a nec
 
 ## Cutting and wrapping your own
 
-Ten millimetre EVA foam for the core, cut to the smallest width, corners trimmed to the radius. Velvet wrapped over the top and down the sides, all panels facing the same way, glued with a spray adhesive that stays flexible. Dividers are the same foam wrapped separately and pushed into slots cut halfway through the base, which is faster than building a grid and lets the layout change later.
+Ten millimetre EVA foam for the core, cut to the smallest width, corners trimmed to the radius. Velvet wrapped over the top and down the sides, all panels facing the same way, glued with a spray adhesive that stays flexible. Dividers are the same foam wrapped separately and pushed into slots cut halfway through the base, which is faster than building a grid and lets the layout change later. The [bathroom drawer divider guide](/blog/bathroom-drawer-dividers-for-makeup/) uses the same foam core idea, with cells sized to the object instead of the drawer.
 
 Seams want a 45 degree cut at the corners, because a straight overlap shows a ridge on the velvet and the ridge is what catches a chain the first time you drag it across. Fit the whole thing in cardboard first, shut the drawer, and listen for the scrape.
 

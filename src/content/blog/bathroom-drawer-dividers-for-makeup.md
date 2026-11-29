@@ -21,6 +21,19 @@ faq:
     answer: "They solve different problems. Spring-loaded bars adapt when your collection changes and work well in a wooden drawer, but they creep when humidity moves the timber and they slide on a slick metal base without a liner. A fixed moulded grid holds its shape and wipes clean, but a cell built for lipsticks will not take a 40 mm foundation bottle."
   - question: "How do I stop a makeup drawer getting dusty and greasy again?"
     answer: "Use removable, washable dividers and lift the whole set out once a month. Powder and foundation residue are oily, so a damp cloth just smears them; warm water and a little dish detergent on the tray, dried fully before it goes back, works. Keep nail-polish remover and perfume out of the drawer entirely, because solvent vapour is enough to fog clear plastic."
+howTo:
+  - name: "Time the drawer for a week"
+    text: "Keep a cheap stopwatch on the counter and record how long it takes to find one brow pencil each morning before changing anything."
+  - name: "Empty the drawer and inventory everything"
+    text: "Write down each item, its uses in the last seven days and the opened-jar symbol. Thirty-one objects with eleven uses and five expired products told me what to remove."
+  - name: "Measure the clear interior"
+    text: "Check width, depth and clear height at three points, leave about an eighth of an inch of tolerance, and keep divider tops below the drawer side."
+  - name: "Build a front lane and a back lane"
+    text: "Reserve a four-inch front strip for the six daily items in the order you use them, and group everything else in removable trays behind it."
+  - name: "Choose washable, non-absorbent dividers"
+    text: "Lift out PP or ABS trays once a month; skip felt and fabric in a humid bathroom and keep solvents out of the drawer."
+  - name: "Re-time after two weeks"
+    text: "Check the period-after-opening symbols while the trays are out. My average dropped from forty-one seconds to nineteen once there were fewer candidates."
 image: ./images/bathroom-drawer-dividers-for-makeup.jpg
 imageAlt: "Bathroom Drawer Dividers for Makeup: What Two Weeks of Timing Changed"
 featured: false
@@ -34,7 +47,7 @@ The drawer was organised. That was the problem. It was organised by category, an
 
 ## What was actually in there
 
-I emptied it onto a towel on the first Sunday and wrote down every item, how often I had reached for it in the previous seven days, and whether the little open-jar symbol on the packaging had expired.
+I emptied it onto a towel on the first Sunday and wrote down every item, how often I had reached for it in the previous seven days, and whether the little open-jar symbol on the packaging had expired. That inventory-first habit is the one I use for the [closet accessory tray](/blog/closet-accessory-tray-configuration/), where the cell count follows the objects.
 
 | Category | Items | Used in the week | Past its date |
 |---|---|---|---|
@@ -53,9 +66,9 @@ The [vanity drawer walkthrough](/blog/bathroom-vanity-drawer-organization-tips/)
 
 Retail displays are arranged by category because a shopper is browsing. A person at 7 a.m. is not browsing. The sequence is almost always the same: base, brows, eyes, lips, then something to set it. Each step wants two or three specific objects, in the same place every day. What I wanted to understand, after the sequence change failed to fix the timing, was why.
 
-There is a decent body of work on visual search behind this. When the target differs from its neighbours by one obvious feature, say a red tube among black ones, finding it is fast and almost independent of how many distractors there are. When the target shares features with everything around it, which is exactly the case with nine neutral lip products in one long row, the brain checks candidates one at a time and search time climbs roughly linearly with the number of items. Splitting those nine into three cells of three does not reduce the collection, but it converts a slow serial search into three quick ones.
+There is a decent body of work on visual search behind this. When the target differs from its neighbours by one obvious feature, say a red tube among black ones, finding it is fast and almost independent of how many distractors there are. When the target shares features with everything around it, which is exactly the case with nine neutral lip products in one long row, the brain checks candidates one at a time and search time climbs roughly linearly with the number of items. Splitting those nine into three cells of three does not reduce the collection, but it converts a slow serial search into three quick ones. That is the same move as the [counter tray](/blog/bathroom-counter-clutter-solutions/), which turns twelve small objects into one liftable unit.
 
-Fitts's law is the other half. Time to reach a target grows with distance and shrinks with target size. A thin pencil lying at the back of a 20-inch drawer is the worst possible combination: far away and narrow. Moving the six daily items into a wide front strip, at the near edge of the drawer where a hand lands naturally, removed more time than any other change I made. I stopped reaching past things.
+Fitts's law is the other half. Time to reach a target grows with distance and shrinks with target size. A thin pencil lying at the back of a 20-inch drawer is the worst possible combination: far away and narrow. Moving the six daily items into a wide front strip, at the near edge of the drawer where a hand lands naturally, removed more time than any other change I made. I stopped reaching past things. The [vanity top display](/blog/vanity-top-makeup-organizer-ideas/) keeps the same daily few at the front edge of the surface.
 
 So the layout I needed was not a better sequence. It was fewer candidates, placed closer. Two lanes: a front strip about 4 inches deep with the six things used every morning, left to right in the order I use them, and a back lane of removable trays holding everything else, grouped loosely by type. Anything I use less than once a fortnight went into a closed box under the sink. The sequence advice from the vanity guide still holds inside that front strip; it just needed a much smaller collection to work on.
 
@@ -63,7 +76,7 @@ So the layout I needed was not a better sequence. It was fewer candidates, place
 
 Vanity drawers in older UK and US furniture tend to come in a small set of widths: 12, 18, 24, 30 and 36 inches, with depths from 14 to 21 inches and clear heights between 2 and 5 inches. Mine is 24 by 16 with 3.5 inches of usable height. Those are outside numbers. Side panels are commonly 1/2 or 5/8 inch thick, the drawer bottom often sits in a groove a quarter inch above the floor, and an undermount runner can steal another half inch of width near the back.
 
-Measure the clear interior at three points along the depth. Drawer boxes are rarely perfectly square, especially in a flat-pack unit that has been through a few humid summers, and a divider system sized to the widest point will jam at the narrow one. Leave roughly an eighth of an inch of tolerance all round. Divider walls should finish a quarter to half an inch below the drawer side: tall ones scrape knuckles, catch on the cabinet frame above, and stop the drawer closing if anything is standing upright.
+Measure the clear interior at three points along the depth. Drawer boxes are rarely perfectly square, especially in a flat-pack unit that has been through a few humid summers, and a divider system sized to the widest point will jam at the narrow one. Leave roughly an eighth of an inch of tolerance all round. The [sunglasses drawer](/blog/how-to-organize-sunglasses-in-a-drawer/) uses the same tolerance when a rigid insert meets a wooden box. Divider walls should finish a quarter to half an inch below the drawer side: tall ones scrape knuckles, catch on the cabinet frame above, and stop the drawer closing if anything is standing upright.
 
 Height decides what can stand. Lipsticks are 75 to 85 mm tall, mascara tubes around 130 mm, a 30 ml foundation bottle 110 to 130 mm. In a 3.5-inch (89 mm) drawer, all of those have to lie down. That is fine, but it means the cell size is driven by length rather than diameter, and a grid built for upright lipsticks will be wrong. The [clear acrylic bin guide](/blog/clear-acrylic-bathroom-bins-with-dividers/) goes into the cell-width arithmetic, and its warning about polystyrene yellowing under a bathroom window applies just as much to a divider set bought for a third of the price.
 
@@ -71,7 +84,7 @@ Height decides what can stand. Lipsticks are 75 to 85 mm tall, mascara tubes aro
 
 A makeup drawer is a dirtier environment than a stationery drawer. Foundation and concealer contain silicone oils and film formers that leave a slightly greasy film on anything they touch. Loose powder and talc work into corners and into the grain of unfinished wood. Mascara and eyeliner shed pigment. None of it is dramatic, but over a few months it turns a pale divider set a dull grey at the points your fingers touch.
 
-Material choice follows from that. Injection-moulded PP or ABS trays lift out and go in the sink. Cast acrylic looks better and stays clear, though isopropyl alcohol, acetone and ethyl acetate can craze it, so a bottle of nail-polish remover with a loose cap has no business in the drawer. Even the vapour is enough to fog a polished surface. Unsealed bamboo and bare MDF take up oil and swell at the edges in a room that hits 80 percent relative humidity after a shower; sealed or painted timber is fine. I would skip fabric-lined and felt dividers altogether. They feel nice for a fortnight and then hold foundation powder in a way no amount of wiping fixes, which is the same objection I have to wicker baskets on [open bathroom shelves](/blog/diy-bathroom-shelf-organization/).
+Material choice follows from that. Injection-moulded PP or ABS trays lift out and go in the sink. Cast acrylic looks better and stays clear, though isopropyl alcohol, acetone and ethyl acetate can craze it, so a bottle of nail-polish remover with a loose cap has no business in the drawer. Even the vapour is enough to fog a polished surface. Unsealed bamboo and bare MDF take up oil and swell at the edges in a room that hits 80 percent relative humidity after a shower; sealed or painted timber is fine. I would skip fabric-lined and felt dividers altogether. They feel nice for a fortnight and then hold foundation powder in a way no amount of wiping fixes, which is the same objection I have to wicker baskets on [open bathroom shelves](/blog/diy-bathroom-shelf-organization/). The [under-sink material comparison](/blog/under-sink-storage-plumbing-friendly/) reaches the same verdict on wood in a humid room.
 
 Antimicrobial or silver-ion coatings come up in listings for makeup organisers. I am sceptical of the value here. The residue in a makeup drawer comes from the products, not from a sterile surface, and a coating does nothing about a mascara that should have been discarded three months ago. A removable tray you can actually wash beats a permanent treated one.
 
@@ -93,7 +106,7 @@ The front lane is 4 inches deep and holds six things in the order I use them: pr
 
 I timed another two weeks. The average dropped from 41 seconds to 19, with the slowest morning at 26 seconds when I was looking for something I had moved to the back lane on purpose. That is not a rigorous experiment, and I am not going to claim a percentage improvement for a sample of one person in one bathroom. But the change was big enough that I stopped noticing the drawer, which is the only outcome I actually wanted. The empty cell filled up in the third week with a new concealer, exactly as intended.
 
-Monthly maintenance is now one job rather than a schedule. On the first Saturday I lift out the trays, wash them in warm water with a little dish detergent, dry them completely, and check the period-after-opening symbols while everything is on the counter. Mascara is a three-month item, most liquid foundations six to twelve. A divider set exposes that information because you can see the whole collection at once, and that visibility is worth more than the tidiness.
+Monthly maintenance is now one job rather than a schedule. On the first Saturday I lift out the trays, wash them in warm water with a little dish detergent, dry them completely, and check the period-after-opening symbols while everything is on the counter. Mascara is a three-month item, most liquid foundations six to twelve. A divider set exposes that information because you can see the whole collection at once, and that visibility is worth more than the tidiness. The [minimalist vanity setup](/blog/modern-minimalist-bathroom-vanity-setup/) keeps fewer objects on the surface for the same reason.
 
 ## When dividers are the wrong purchase
 

@@ -21,6 +21,19 @@ faq:
     answer: "Mine cost about $115 total for drawer dividers, two trays, pump bottles, and a heat-safe bin for hair tools. The vanity itself stayed."
   - question: "How do you keep a vanity counter clutter-free?"
     answer: "A two-minute nightly reset plus a one-in-one-out rule. Everything must have an off-counter home, or it does not stay."
+howTo:
+  - name: "I cleared the counter to zero"
+    text: "I moved all 23 items into a shoebox on the bed, wiped the top, and decided each thing's home before anything came back."
+  - name: "I sorted by honest use"
+    text: "One question per item: every day or not. Twenty failed and moved to drawers or under the sink instead of the counter."
+  - name: "I gave the drawer three zones"
+    text: "I spent $18 on bamboo dividers and split the junk drawer into dental, skincare, and hair so each zone holds one row I can see."
+  - name: "I corralled the keepers in one tray"
+    text: "The $14 lidded tray holds the three daily items at arm's reach with the lid closed. I open it when I need them and close it when I leave."
+  - name: "I decanted what shows"
+    text: "Two $11 pump bottles for soap and lotion removed the label noise, and the originals stay under the sink for refills."
+  - name: "I kept the nightly reset"
+    text: "Two minutes before bed, everything goes back in its zone and the lid closes. Three missed nights and the counter creeps back to a dozen items."
 featured: false
 draft: false
 image: ./images/modern-minimalist-bathroom-vanity-setup.jpg
@@ -29,7 +42,7 @@ imageAlt: "Modern Minimalist Bathroom Vanity Setup"
 
 My vanity counter held 23 things in October. It holds three now. The whole thing cost about $115 in trays, dividers, and pump bottles, the vanity stayed, the countertop stayed, nothing got renovated.
 
-The look people call a "minimalist bathroom" is mostly a storage problem in disguise. You don't need a new vanity or a stone top. You need every product to have a home that isn't the counter, and the drawer half of that is <a href="/blog/bathroom-vanity-drawer-organization-tips/">how to organize your vanity drawers</a>. Here's what actually changed.
+The look people call a "minimalist bathroom" is mostly a storage problem in disguise. You don't need a new vanity or a stone top. You need every product to have a home that isn't the counter, and the drawer half of that is <a href="/blog/bathroom-vanity-drawer-organization-tips/">how to organize your vanity drawers</a>. Here's what actually changed. The same clear-the-surface first pass is the one I use on a [cluttered bathroom counter](/blog/bathroom-counter-clutter-solutions/).
 
 <img src="./images/bathroom-vanity.jpg" alt="Minimalist bathroom vanity with a nearly empty counter and a soap pump" width="701" height="661" loading="lazy" decoding="async" />
 
@@ -55,15 +68,15 @@ Cleared the counter completely. Everything into a shoebox on the bed. Empty coun
 
 Sorted by honest use. One question per item: every day, or not? Twenty failed. They didn't get thrown out. They got moved. The daily few: toothbrushes, toothpaste, face wash, deodorant, soap.
 
-Gave the drawer a job. $18 in bamboo dividers turned the junk drawer into three zones: dental, skincare, hair. The skincare tower now stands in one row in the middle zone so I see every bottle at once.
+Gave the drawer a job. $18 in bamboo dividers turned the junk drawer into three zones: dental, skincare, hair. The skincare tower now stands in one row in the middle zone so I see every bottle at once. The [makeup divider audit](/blog/bathroom-drawer-dividers-for-makeup/) is the sizing check I used before buying the bamboo set.
 
-Corralled the keepers in one tray. A lidded tray ($14) holds the three daily items I want at arm's reach but not on display. Lid closed, counter looks empty. Lid open. everything's right there. This one object did more for the clean look than anything else.
+Corralled the keepers in one tray. A lidded tray ($14) holds the three daily items I want at arm's reach but not on display. Lid closed, counter looks empty. Lid open. everything's right there. This one object did more for the clean look than anything else. The [vanity top guide](/blog/vanity-top-makeup-organizer-ideas/) makes the same one-tray argument for a small counter.
 
-Decanted what shows. Pump bottles ($11 for a pair) for hand soap and lotion. Uniform pumps kill the label noise. That alone reads as "minimalist" from the door. Originals stay under the sink for refills.
+Decanted what shows. Pump bottles ($11 for a pair) for hand soap and lotion. Uniform pumps kill the label noise. That alone reads as "minimalist" from the door. Originals stay under the sink for refills. That shelf follows the [plumbing-friendly layout](/blog/under-sink-storage-plumbing-friendly/), so the backup bottles sit clear of the trap.
 
-Gave hair tools a heat-safe home. A silicone-lined bin ($9) in the cabinet under the vanity. Flat iron goes in warm, cord wrapped. No more cord nest on the counter.
+Gave hair tools a heat-safe home. A silicone-lined bin ($9) in the cabinet under the vanity. Flat iron goes in warm, cord wrapped. No more cord nest on the counter. A heat-safe bin belongs with the rest of the [hidden vanity storage](/blog/hidden-storage-solutions-for-bathroom-vanity/).
 
-Cut decorations to one. The candle stayed. The plant moved to the windowsill where it stopped leaving dust rings on the counter. One object, one story.
+Cut decorations to one. The candle stayed. The plant moved to the windowsill where it stopped leaving dust rings on the counter. One object, one story. The [rustic vanity guide](/blog/rustic-bathroom-vanity-decor-ideas/) spends that single decoration budget in wood and matte black; I spent mine on a candle.
 
 Total: $18 + $14 + $11 + $9, plus a drawer organizer I already had. Call it $115 with the hand towel.
 
@@ -78,19 +91,19 @@ Toothbrushes live in the tray now, not in a cup on display. The counter wipes in
 
 What I skipped, and why
 
-A new vanity. The internet says the clean look needs a floating vanity with integrated storage. Mine's a builder-grade box from 2015. With the counter clear, nobody can tell. $800-plus saved.
+A new vanity. The internet says the clean look needs a floating vanity with integrated storage. Mine's a builder-grade box from 2015. With the counter clear, nobody can tell. $800-plus saved. The [floating vanity styling guide](/blog/how-to-style-a-floating-vanity/) gets the same counter down to three objects without buying a new box.
 
 Countertop organizer sets. The matching acrylic sets are pretty and solve nothing. They organize products that shouldn't be on the counter in the first place.
 
-A medicine-cabinet mirror upgrade. Tempting, unnecessary. Storage behind the mirror is nice; the drawers below already held everything.
+A medicine-cabinet mirror upgrade. Tempting, unnecessary. Storage behind the mirror is nice; the drawers below already held everything. The [mirror placement guide](/blog/double-vanity-mirror-placement-guide/) is where I would start if the mirror itself were the problem.
 
-A label printer. Masking tape on the inside of drawer zones. Invisible closed, obvious open, free.
+A label printer. Masking tape on the inside of drawer zones. Invisible closed, obvious open, free. I label the same way in the [magnetic cabinet organizer](/blog/magnetic-organizer-for-bathroom-cabinet/), where tiny tools need a visible home.
 
 Three months later
 
 The look survived, with two caveats. The lidded tray leaves water rings underneath (wipe under it weekly or the counter shows faint marks. I learned that at week five and keep a folded cloth in the cabinet for it. And the nightly reset matters: two minutes before bed. Everything back in its zone, lid closed. Miss three nights running) like the week I had a deadline, and the counter creeps back toward a dozen items. It recovers in one reset. That's the difference between a system and a binge.
 
-One honest failure: the "one row, see every bottle" skincare zone didn't last. Ten bottles don't fit one row in a shallow drawer. Six do; the other four live in a second-row bin. Fine.
+One honest failure: the "one row, see every bottle" skincare zone didn't last. Ten bottles don't fit one row in a shallow drawer. Six do; the other four live in a second-row bin. The [clear acrylic bins](/blog/clear-acrylic-bathroom-bins-with-dividers/) are the size I would buy next time instead of a deeper second row. Fine.
 
 If you want the same look
 
@@ -99,7 +112,7 @@ The rules that actually produced it:
 2. One tray, maximum. A lidded tray is the entire secret to an "empty counter" with real life happening on it.
 3. Decant what shows. Matching pumps for anything visible. Labels are the noise; remove them, remove the noise.
 4. Every product needs an off-counter home before it enters the bathroom. No home, no entry.
-5. Two-minute nightly reset. Cheaper than a bigger vanity.
+5. Two-minute nightly reset. Cheaper than a bigger vanity. The [rolling cart test](/blog/rolling-cart-organization-for-small-bathroom/) is worth reading before you add storage to a small bathroom floor.
 
 If the vanity drawers are full before you start, clear those first with the same method I use under the sink, my [step-by-step under-sink process](/blog/how-to-organize-under-bathroom-sink/) works one shelf over. And if the bathroom's small enough that the toilet area does storage duty too, my [over-the-toilet storage test](/blog/over-the-toilet-storage-ideas/) covers the only other vertical surface in the room.
 

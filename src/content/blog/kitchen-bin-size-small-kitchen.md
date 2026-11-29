@@ -1,7 +1,7 @@
 ---
 title: "What Size Kitchen Bin Do You Need in a Small Kitchen?"
 description: "Bin size in a small kitchen is a cabinet-width question first. Measure the opening, count your meals at home, then choose litres."
-pubDate: "2026-11-29T09:00:00-06:00"
+pubDate: "2026-11-24T09:00:00-06:00"
 category: "Kitchen"
 subcategory: "Cabinets"
 tags: ["kitchen-organization", "storage-solutions", "decluttering"]

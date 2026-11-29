@@ -51,9 +51,9 @@ Two fixes, and they cost almost nothing:
 - **Spread the load.** A felt pad, a rubber heel cup, or a small cork square under each heel gives the tip something softer to sit in. Felt is better than foam, which compresses and stays flat.
 - **Harden the surface.** A thin acrylic, glass, or metal liner over the shelf takes the point load without denting. It also wipes clean, which matters when road salt comes off a heel in March.
 
-Check the tips themselves before anything goes into long-term storage. Once the plastic cap wears through, the metal core underneath scratches both the shelf and the shoe next to it. A replacement pair is five to ten dollars and two minutes with a pair of pliers. It is the cheapest repair in the closet.
+Check the tips themselves before anything goes into long-term storage. Once the plastic cap wears through, the metal core underneath scratches both the shelf and the shoe next to it. A replacement pair is five to ten dollars and two minutes with a pair of pliers. It is the cheapest repair in the closet. I do the same check before [boots go into summer storage](/blog/how-to-store-leather-boots-in-closet/), because a worn heel or a creased shaft only gets worse in a box.
 
-Shelf spacing is the other half of this. A pump needs 6 to 7 inches of clear height, a 4 inch heel needs 7 to 8, and an ankle boot 8 to 10. A grid with fixed 12 inch gaps wastes half of every row, which is why I ended up with the [one-pair-per-cubby layout](/blog/shoe-cubby-organizer-for-walk-in-wardrobe/) rather than a run of open shelves.
+Shelf spacing is the other half of this. A pump needs 6 to 7 inches of clear height, a 4 inch heel needs 7 to 8, and an ankle boot 8 to 10. A grid with fixed 12 inch gaps wastes half of every row, which is why I ended up with the [one-pair-per-cubby layout](/blog/shoe-cubby-organizer-for-walk-in-wardrobe/) rather than a run of open shelves. The [small entryway shoe plan](/blog/how-to-organize-shoes-in-a-small-closet-entryway/) uses the same one-pair-per-opening rule when the shelf is only thirty inches wide.
 
 ## Contact point two: vamp against vamp
 
@@ -71,7 +71,7 @@ A stiletto is built to take weight straight down the shaft. It is not built to t
 
 This is where tension lines get interesting, and where most people use them wrong.
 
-A tension rod or a coated wire stretched across a closet bay works by hooking the heel over the line so the shoe hangs by its own heel. That is a clean, zero-contact way to store a pair, and it keeps the vamp completely untouched. It only works for shoes with something to grip: a slingback, an ankle strap, or a heel with a defined notch. A plain pump has nothing to hold the wire and slides off in a week.
+A tension rod or a coated wire stretched across a closet bay works by hooking the heel over the line so the shoe hangs by its own heel. That is a clean, zero-contact way to store a pair, and it keeps the vamp completely untouched. It only works for shoes with something to grip: a slingback, an ankle strap, or a heel with a defined notch. A plain pump has nothing to hold the wire and slides off in a week. I learned the load limit the hard way on a [closet rod extender](/blog/closet-rod-extender-for-short-hanging-clothes/), where a light rail worked until I hung real weight on it.
 
 Three limits matter. Use a coated or fabric wrapped wire, because bare metal marks pale leather at the contact point. Keep it to four to six light pairs, since a spring-loaded rod is usually rated around 5 to 15 pounds and a row of heeled shoes adds up faster than it looks. And hang only the pairs you wear, since dust settles on an exposed vamp in a month.
 
@@ -86,7 +86,7 @@ So before a pair goes away for a season:
 1. Wipe the vamp and the insole, then let the shoe air for a full day. Sweat and road salt both attack leather finishes over time, and the [cleaning routine for light coloured shoes](/blog/how-to-clean-white-sneakers-canvas-and-leather/) is the same one here.
 2. Stuff the toe loosely with acid-free tissue. A wooden shoe tree is for a flat or an oxford; forced into a pointed toe it stretches the box out of shape.
 3. Fasten straps on a loose notch, with a small fold of tissue under the buckle.
-4. Choose a box or a cotton bag, not a sealed plastic bin. Leather sits around 12 to 18 percent moisture and wants roughly 45 to 55 percent relative humidity. Too dry and it cracks, too damp and it mildews. A sealed container holds whatever humidity went in with the shoe, which is exactly the trap described in the [garage bin guide](/blog/best-plastic-storage-bins-for-garage-clothes-storage/).
+4. Choose a box or a cotton bag, not a sealed plastic bin. Leather sits around 12 to 18 percent moisture and wants roughly 45 to 55 percent relative humidity. Too dry and it cracks, too damp and it mildews. A sealed container holds whatever humidity went in with the shoe, which is exactly the trap described in the [garage bin guide](/blog/best-plastic-storage-bins-for-garage-clothes-storage/). The same humidity check belongs in [off-season coat storage](/blog/where-to-store-heavy-winter-coats-off-season/), where a sealed bag causes the same damage to a different material.
 5. Keep the box out of direct sun. UV fades dyed leather and yellows a patent finish, and a window is the one thing a clear box cannot protect against.
 
 Whatever holds the form has to be gentle, and whatever touches the finish has to be inert. That is the whole rule.
@@ -97,7 +97,7 @@ I stopped looking for one system. Three methods, assigned by what the shoe is ma
 
 - **Open shelf or cubby.** Weekly pairs, sturdy calfskin, standard pumps. Firm surface, felt pad under each heel, one to two inches between pairs, upright so the heel takes the weight.
 - **Tension line.** Slingbacks and strappy heels worn this month. Coated wire, four to six pairs maximum, nothing heavy, nothing stored past the season.
-- **Individual box.** Patent leather, suede, metallics, pale colours, embellished heels, and anything going away for more than a few months. Acid-free tissue, a loose strap notch, a label on the outside so the box never has to be opened to be identified.
+- **Individual box.** Patent leather, suede, metallics, pale colours, embellished heels, and anything going away for more than a few months. Acid-free tissue, a loose strap notch, a label on the outside so the box never has to be opened to be identified. I decide which pairs earn that box by the same count I use for a [capsule wardrobe](/blog/capsule-wardrobe-closet-layout-design/): if a pair cannot be named in the next month's outfits, it is a storage candidate, not a shelf pair.
 
 That last detail is worth more than it sounds. A box you have to open to identify is a box that gets opened, and every opening is another chance for a heel to scrape a vamp. A label and a photo taped inside the closet door mean the expensive pairs stay untouched until they are worn.
 

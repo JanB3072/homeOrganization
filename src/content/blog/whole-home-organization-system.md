@@ -221,7 +221,7 @@ Everything in the room chapters below is a variation on four rules. They are sho
 
 **2. Vertical volume before floor area.** Floor space carries traffic; wall and air space carries storage. In a small room, the sequence is: use the back of the door, then the wall above the existing furniture, then the space above the rod or shelf, and only then consider a floor unit. A 30-inch-wide wall with 4 feet of usable height offers roughly 10 square feet of storage and consumes zero walkway. The [wall-mounted vertical system](/blog/small-space-vertical-storage-solutions-wall-hangers/) is the long version of this rule, with the stud and weight limits that keep it from pulling out of drywall.
 
-**3. Common widths, environment-specific materials.** Standardize the geometry, not the material. A 12-inch width family means a bin that stops earning its place in the pantry can migrate to the closet. But the material follows the room: clear PET or glass where visibility matters (fridge, pantry), powder-coated steel where moisture and pipe leaks live (under sinks), breathable cotton where wool and leather need air, and wood or metal where a wall bracket has to hold real weight. The [material comparison for under-sink storage](/blog/under-sink-storage-plumbing-friendly/) exists because I bought melamine for that cabinet, watched it swell at the bottom edge after a slow trap leak, and replaced it with coated steel.
+**3. Common widths, environment-specific materials.** Standardize the geometry, not the material. A 12-inch width family means a bin that stops earning its place in the pantry can migrate to the closet. But the material follows the room: clear PET or glass where visibility matters (fridge, pantry), powder-coated steel where moisture and pipe leaks live (under sinks), breathable cotton where wool and leather need air, and wood or metal where a wall bracket has to hold real weight. The under-sink material comparison exists because I bought melamine for that cabinet, watched it swell at the bottom edge after a slow trap leak, and replaced it with coated steel.
 
 **4. One in, one out, decided at the door.** Capacity is a fixed number. Anything that enters without something leaving will end up on a pressure surface within a week. I keep a donate bag in the hall closet; when a new item comes home, something from its category leaves the same day. This is not minimalism, and my house is not sparse. It is arithmetic.
 
@@ -235,7 +235,7 @@ Each section gives the measurements that room usually needs, the failure bucket 
 
 Measurements that matter most: shelf depth and clear height in the upper cabinets, P-trap offset under the sink, pantry shelf depth, and fridge shelf depth and width. Most fridge shelves in both my places ran 13 to 15 inches deep and 18 to 24 inches wide, which is why 12-inch bins work almost everywhere.
 
-The usual buckets are visibility (deep cabinets hide the back half) and capacity (small appliances with no declared home). Traffic matters too: a pull-out that blocks the dishwasher door is a fix that creates a new problem.
+The usual buckets are visibility (deep cabinets hide the back half) and capacity (small appliances with no declared home). Traffic matters too: a pull-out that blocks the dishwasher door is a fix that creates a new problem. In a small kitchen where those jobs overlap on one counter, the [four-zone layout](/blog/lucie-kitchen/) gives food, prep, serving and storage one opening each before I buy a bin.
 
 **Install checklist**
 
@@ -245,7 +245,7 @@ The usual buckets are visibility (deep cabinets hide the back half) and capacity
 - [ ] Under sink: measure trap offset, use coated steel, open-top bins in one layer
 - [ ] Label stable categories only; check the 33 to 40°F safe band with a $5 thermometer
 
-The [walk-in pantry spacing blueprint](/blog/walk-in-pantry-layout-ideas-and-spacing-blueprint/) has the actual inch-by-inch shelf plan, including the 4 to 6 inch can spacing and the reach-band logic. For the fridge, the [clear bin design system](/blog/aesthetic-fridge-organization-tips/) deconstructs the look into four decisions and, more usefully, explains why milk belongs at the back of the middle shelf rather than in the photogenic door display. The [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/) and the [40-minute under-sink method](/blog/how-to-organize-under-bathroom-sink/) cover the two hardest surfaces in the room.
+The [walk-in pantry spacing blueprint](/blog/walk-in-pantry-layout-ideas-and-spacing-blueprint/) has the actual inch-by-inch shelf plan, including the 4 to 6 inch can spacing and the reach-band logic. For the fridge, the clear bin design system deconstructs the look into four decisions and, more usefully, explains why milk belongs at the back of the middle shelf rather than in the photogenic door display. The deep cabinet guide and the 40-minute under-sink method cover the two hardest surfaces in the room.
 
 One kitchen note from the field: I staged everything on the counter before loading new groceries or new bins. That single habit, borrowed from a pantry install. Is what keeps a stocked kitchen from turning into a layered archaeology dig. New in back, old in front, ten seconds per bin.
 
@@ -263,7 +263,7 @@ The usual buckets are boundaries (sweater stacks spreading) and capacity (a ward
 - [ ] Shoes: daily pairs on the rack, display pairs in stackable clear boxes
 - [ ] Off-season wool washed before storage, breathable cotton, never vacuum-bagged
 
-The [vertical closet system](/blog/vertical-closet-system-maximize-small-wardrobe/) is the full double-rod build with the measurements. For the folded shelf, [acrylic dividers](/blog/closet-shelf-dividers-for-folded-sweaters/) turn one long shelf into declared homes, and the [clear stackable shoe boxes](/blog/clear-plastic-shoe-boxes-stackable-design/) review covers the drop-front versus snap-lid trade and what a year of hinge wear looks like. Smaller categories get their own short answers: [belts](/blog/how-to-store-belts-in-closet/) rolled at 4 to 5 inches so the leather does not crease, and [winter clothes](/blog/how-to-store-winter-clothes-in-summer/) packed by fabric, since vacuum bags compress down and wool needs air.
+The [vertical closet system](/blog/vertical-closet-system-maximize-small-wardrobe/) is the full double-rod build with the measurements. For the folded shelf, acrylic dividers turn one long shelf into declared homes, and the [clear stackable shoe boxes](/blog/clear-plastic-shoe-boxes-stackable-design/) review covers the drop-front versus snap-lid trade and what a year of hinge wear looks like. Smaller categories get their own short answers: belts rolled at 4 to 5 inches so the leather does not crease, and [winter clothes](/blog/how-to-store-winter-clothes-in-summer/) packed by fabric, since vacuum bags compress down and wool needs air.
 
 The closet is also where the 12-month test earns its keep. I keep a donation bag on the closet floor year round. It removes the drama from seasonal edits.
 
@@ -279,7 +279,7 @@ Measurements: P-trap offset, cabinet depth, clear height above the toilet tank, 
 - [ ] Wall-mounted wood or metal only into studs or proper anchors
 - [ ] Monthly five-minute check for slow leaks and swollen board edges
 
-The [over-the-toilet comparison](/blog/over-the-toilet-storage-ideas/) is useful here mainly for the clearance numbers. The [modern vanity setup](/blog/modern-minimalist-bathroom-vanity-setup/) shows what a restrained daily surface looks like, and the [DIY wood wall organizer](/blog/diy-bathroom-wall-organizer-wood/) is the cheap build if you have studs and a free afternoon. Both under-sink articles apply: the [materials comparison](/blog/under-sink-storage-plumbing-friendly/) and the [step-by-step 40-minute reset](/blog/how-to-organize-under-bathroom-sink/).
+The [over-the-toilet comparison](/blog/over-the-toilet-storage-ideas/) is useful here mainly for the clearance numbers. The modern vanity setup shows what a restrained daily surface looks like, and the [DIY wood wall organizer](/blog/diy-bathroom-wall-organizer-wood/) is the cheap build if you have studs and a free afternoon. Both under-sink articles apply: the materials comparison and the step-by-step 40-minute reset.
 
 I learned the moisture rule the expensive way. A melamine organizer under a bathroom sink looked fine for four months, then the bottom edge swelled into a wave after a trap weep I did not notice. Now everything within a foot of a pipe is metal or plastic, and I check it monthly.
 
@@ -295,7 +295,7 @@ Measurements: door swing arc, window-to-far-wall light path, walkway widths (pro
 - [ ] Anchor anything over 4 feet tall, load heavy items low
 - [ ] Give each zone its own rug and its own light source
 
-The [studio divider guide](/blog/studio-apartment-room-divider-ideas-with-storage/) ranks eight setups by storage capacity, cost, and renter-friendliness, and it insists on the perpendicular placement that creates two honest rectangles instead of one thin corridor. Pair it with the [vertical wall storage guide](/blog/small-space-vertical-storage-solutions-wall-hangers/) for the surfaces above the furniture.
+The studio divider guide ranks eight setups by storage capacity, cost, and renter-friendliness, and it insists on the perpendicular placement that creates two honest rectangles instead of one thin corridor. Pair it with the vertical wall storage guide for the surfaces above the furniture.
 
 ### Paper, decluttering, and the invisible estate
 
@@ -359,7 +359,7 @@ Ninety minutes a week, one or two sessions. The plan is deliberately front-loade
 
 The settle weeks are not padding. A system needs one week of ordinary use before you can see its step count. In week 6 I found that the spice bin I had placed on the second shelf required two hands to lift down, so it moved to the counter tray and the tray lost three decorative jars to make room. No plan survives contact with an actual Tuesday, and the settle week is where you find out which part.
 
-If twelve weeks is too slow, compress the settle weeks, not the measure weeks. I have run a six-week version before a move, and the difference was that every decision felt rushed and two rooms needed redoing. The [moving countdown](/blog/how-to-declutter-before-moving-checklist/) is the compressed variant and it says so openly: speed is being bought with attention.
+If twelve weeks is too slow, compress the settle weeks, not the measure weeks. I have run a six-week version before a move, and the difference was that every decision felt rushed and two rooms needed redoing. The moving countdown is the compressed variant and it says so openly: speed is being bought with attention.
 
 ## Part 9: Maintenance, designed rather than willed
 
@@ -422,7 +422,7 @@ Twelve weeks later, the measurable bits: 2 pressure surfaces instead of 9, zero 
 
 The failures, because a field report without them is advertising. The magnetic strip by the door was mounted with adhesive instead of screws; it fell on day nine and I redid it into a stud. The wall rail's third hook carried a canvas tote that was too heavy for the anchor I used, and the whole rail needed re-mounting. The second closet rod is 19 inches above the main one, which is just barely enough for shirts and not enough for coats; I still keep coats on the main rod. And the hall closet now closes, but only because I stopped storing the vacuum in there.
 
-The thing that surprised me was the pile count. I expected the kitchen to be the worst room. On the diagnostic pass, the bedroom had four pressure surfaces to the kitchen's two, and all four were boundaries failures: a chair, two corners of the dresser, and the windowsill. Four dividers and one laundry hamper with a lid fixed three of them. I had spent two years assuming the bedroom needed more furniture. Where the machines themselves are the problem, the [laundry closet setup](/blog/laundry-room-organization-small-apartment-closet/) applies the same reach rules to a washer and dryer.
+The thing that surprised me was the pile count. I expected the kitchen to be the worst room. On the diagnostic pass, the bedroom had four pressure surfaces to the kitchen's two, and all four were boundaries failures: a chair, two corners of the dresser, and the windowsill. Four dividers and one laundry hamper with a lid fixed three of them. I had spent two years assuming the bedroom needed more furniture. Where the machines themselves are the problem, the laundry closet setup applies the same reach rules to a washer and dryer.
 
 Two years on, the system is still running with one change: the weekly reset moved from Sunday evening to Friday afternoon, because Sunday evenings kept getting eaten. That is the most realistic ending I can offer. Systems hold when you let them fit the week you actually have.
 

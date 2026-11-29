@@ -57,7 +57,7 @@ Most people treat the wall as a flat area to fill. It is a series of bands, and 
 | 62 to 72 in | Weekly items, spare blades, hole punches | Visible without blocking the work surface |
 | Above 72 in | Thread, ribbon, spare brushes, cloth | Light only, because a drop starts at head level |
 
-That last row is not decoration. A hook in an open hole is held by gravity and a shallow bend, not a latch. A door slam or a drill spinning up can lift it a fraction of a millimetre and let it creep, which is why heavy things end up on the floor at 2 a.m. The logic matches any [vertical wall storage](/blog/small-space-vertical-storage-solutions-wall-hangers/), with more sharp edges involved.
+That last row is not decoration. A hook in an open hole is held by gravity and a shallow bend, not a latch. A door slam or a drill spinning up can lift it a fraction of a millimetre and let it creep, which is why heavy things end up on the floor at 2 a.m. The logic matches any [vertical wall storage](/blog/small-space-vertical-storage-solutions-wall-hangers/), with more sharp edges involved. The [wall organizer build](/blog/diy-bathroom-wall-organizer-wood/) uses the same two-strip fastening in a different room.
 
 ## Three numbers decide whether the parts fit
 
@@ -67,7 +67,7 @@ Pegboard is not a universal standard, and the fittings are where people get stuc
 - Hole diameter: 1/4 inch takes the standard hook family. 3/16 and 1/8 inch boards take a separate set of pegs.
 - Thickness: 1/8 inch hardboard is what hardware stores cut. 1/4 inch holds more but needs longer hooks.
 
-The number people forget is the standoff. A hook has to pass through the hole and drop behind the panel, and that drop needs a cavity. A 1x2 furring strip measures three quarters of an inch in practice, which is the usual recommendation. Board screwed flat against plaster leaves no cavity, so half the fittings cannot seat and the rest sit at an angle.
+The number people forget is the standoff. A hook has to pass through the hole and drop behind the panel, and that drop needs a cavity. A 1x2 furring strip measures three quarters of an inch in practice, which is the usual recommendation. Board screwed flat against plaster leaves no cavity, so half the fittings cannot seat and the rest sit at an angle. The same cavity matters for any [small-space wall system](/small-space/storage/).
 
 ## The hook is the load path, not the board
 
@@ -86,7 +86,7 @@ My rule after a year: nothing over three pounds on one hole, nothing over ten wi
 
 The wall behind my panel is plaster over button board, common in older Chicago buildings and unfriendly to anchors. Two horizontal furring strips screwed into the studs solve it, with the board screwed to the strips. The assembly comes down to eight screw holes, which spackle and wall paint cover.
 
-Adhesive strips holding a loaded board are a product category that should not exist for anything with a blade on it. If the lease forbids holes entirely, a panel on a freestanding frame works, and the [double duty furniture logic](/blog/best-furniture-for-small-apartments-double-duty/) applies: build it as a divider and it earns floor space twice.
+Adhesive strips holding a loaded board are a product category that should not exist for anything with a blade on it. If the lease forbids holes entirely, a panel on a freestanding frame works, and the [double duty furniture logic](/blog/best-furniture-for-small-apartments-double-duty/) applies: build it as a divider and it earns floor space twice. The same logic runs through a [studio divider](/blog/studio-apartment-room-divider-ideas-with-storage/).
 
 ## The craft pieces that behave badly
 
@@ -94,7 +94,7 @@ Standard hooks are designed for garage tools. Craft supplies have their own habi
 
 Thread wants a 1/4 inch dowel through two holes, not a hook, because a spool on a single prong swings and unwinds itself. A cutting mat should hang from two clips along its top edge; one corner warps it into a curve within a season. A glue gun belongs in a wire cradle with the nozzle pointing down, never hanging by its cord.
 
-Brushes do best bristle up in a cup ring, because a brush on a hook flattens on one side. Scissors hang point down, always. Beads and eyelets are better in shallow containers than on hooks, which is where a [stackable clear box system](/blog/clear-plastic-shoe-boxes-stackable-design/) beside the board does more than another row of pegs.
+Brushes do best bristle up in a cup ring, because a brush on a hook flattens on one side. Anything that will not fit a hook belongs in the kind of bin the [small bedroom storage guide](/blog/small-bedroom-storage-ideas-without-closet-space/) uses. Scissors hang point down, always. Beads and eyelets are better in shallow containers than on hooks, which is where a [stackable clear box system](/blog/clear-plastic-shoe-boxes-stackable-design/) beside the board does more than another row of pegs.
 
 ## What fell off in the first year
 

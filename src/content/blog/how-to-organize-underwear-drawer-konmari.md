@@ -1,7 +1,7 @@
 ---
 title: "How to Organize an Underwear Drawer the KonMari Way: Where the Method Needs Adjusting"
 description: "Fold your intimates with the famous KonMari method. Step-by-step tutorial on how to organize underwear drawers for neat vertical storage."
-pubDate: "2026-12-03T09:30:00-06:00"
+pubDate: "2026-11-26T09:30:00-06:00"
 category: "Closet"
 subcategory: "Clothing"
 tags: ["closet", "underwear", "konmari", "drawer organization", "folding"]

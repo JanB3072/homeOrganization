@@ -21,6 +21,19 @@ faq:
     answer: "Four to six folded sweaters per slot keeps stacks stable. Beyond six, the bottom pieces get compressed and the stack becomes too tall to stand on its own."
   - question: "Do shelf dividers work on wire closet shelves?"
     answer: "Yes, look for dividers with hooks or brackets designed to snap onto the shelf's front and back wires instead of sliding over a flat board."
+howTo:
+  - name: "Fold sweaters into compact rectangles"
+    text: "Empty the shelf and fold each sweater into a compact rectangle roughly the width of your hand span, because skinny folds fit divider slots better than wide flat folds."
+  - name: "Measure shelf depth and stack height"
+    text: "Measure the shelf depth and fold one sweater to measure stack height, then pick dividers close to the shelf depth and about as tall as your folded stack."
+  - name: "Mark slot positions with a divider"
+    text: "Hold one divider up as a spacer to mark slot positions across the shelf, using its actual footprint rather than a tape measure."
+  - name: "Slide each divider on front edge first"
+    text: "Slide the acrylic divider onto the shelf front edge first, then the back, without forcing it, so the panel does not crack at the seam."
+  - name: "Load heavy knits at the bottom"
+    text: "Refill each slot with chunky wool and cable knits at the bottom and lighter merino and cashmere on top, so the weight gradient works for you."
+  - name: "Keep stacks at or below divider height"
+    text: "Keep each stack at or below the divider wall, splitting an over-tall stack across two slots or moving a piece to the donation pile."
 featured: false
 draft: false
 image: ./images/closet-shelf-dividers.png
@@ -41,7 +54,7 @@ It's physics, not sloppiness. A stack of five sweaters is a tall, soft, flexible
 - No lateral support. A stack surrounded by empty shelf space has nothing to lean on until it hits the next stack, and then they lean on each other like a line of falling books.
 - Pull-from-the-middle. You want the third sweater down, so you slide it out and the two above it settle, shift, and eventually slump.
 
-Folding tighter helps. Stacking lighter-on-top helps more. But neither fixes the root problem: a stack with no side walls is always one careless reach away from falling over. Dividers give it those walls.
+Folding tighter helps. Stacking lighter-on-top helps more. But neither fixes the root problem: a stack with no side walls is always one careless reach away from falling over. Dividers give it those walls, the same fixed-cell logic that makes [mesh divider shelves](/blog/wardrobe-clothes-organizer-with-mesh-dividers/) work.
 
 ## What shelf dividers actually do
 
@@ -64,7 +77,7 @@ I've used three kinds across two closets. Here's the honest breakdown:
 | Wire-shelf snap-on | $10▶8 | Builder-grade wire closet shelves | Must match your shelf's wire spacing; check before buying |
 | Screw-in / clamp wood | $15▶0 | Rental-proof permanence; very heavy knits | Overkill for most people; requires drilling |
 
-For sweaters specifically, I land on clear acrylic. Sweaters are exactly the category where snagging matters most, and the see-through panels mean you spot the gray sweater's edge instantly instead of pulling stacks to hunt. The premium over wire is a few dollars per shelf.
+For sweaters specifically, I land on clear acrylic. Sweaters are exactly the category where snagging matters most, and the see-through panels mean you spot the gray sweater's edge instantly instead of pulling stacks to hunt. It is the same reason I keep my [cashmere storage](/blog/how-to-wash-and-store-cashmere-sweaters/) away from rough surfaces. The premium over wire is a few dollars per shelf.
 
 ## Sizing: measure before you order
 
@@ -74,22 +87,22 @@ Shelf depth. Standard closet shelves are 12 to 16 inches deep. Your divider shou
 
 Divider height versus stack height. The divider only supports the stack if it's about as tall as the stack itself. Fold a typical sweater of yours and measure: most come out 6 to 8 inches tall folded. Dividers in the 8▶2 inch range handle that with margin. Taller dividers (14+) exist for linen closets and towels, but on a sweater shelf they block light and make the top shelf feel like a cage.
 
-One more number worth knowing: a 4-foot shelf divided into 10-inch slots gives you four to five slots per section. Four to six folded sweaters fit per slot, so one divided 4-foot shelf realistically holds 30 to 40 sweaters, more than the leaning-tower method, because nothing is wasted on lean-over territory.
+One more number worth knowing: a 4-foot shelf divided into 10-inch slots gives you four to five slots per section. Four to six folded sweaters fit per slot, so one divided 4-foot shelf realistically holds 30 to 40 sweaters, more than the leaning-tower method, because nothing is wasted on lean-over territory. I use the same known-number-per-cell math on my [jeans shelves](/blog/how-to-organize-jeans-on-closet-shelves/).
 
 ## How I set mine up (10 minutes)
 
-1. Empty the shelf and fold everything using a compact rectangle fold, roughly the same width as your hand span. This is the fold-from-the-vertical-closet method; it matters here too, because skinny folds fit slots better than wide flat folds.
+1. Empty the shelf and fold everything using a compact rectangle fold, roughly the same width as your hand span. This is the fold-from-the-vertical-closet method; it matters here too, because skinny folds fit slots better than wide flat folds, and it is the same compact fold that keeps [holiday sweaters](/blog/storing-holiday-sweaters-without-stretching/) from stretching.
 2. Mark slot positions with the divider's actual footprint: hold one up as a spacer rather than measuring with a tape. Consistency matters more than precision.
 3. Slide dividers on, front edge first, then back. Acrylic flexes just enough to hook over; don't force it or it'll crack at the seam.
-4. Refill heavy items at the bottom of each stack. Chunky wool and cable knits go in first, lighter merino and cashmere on top. Now the weight gradient works for you instead of against you.
-5. Keep stacks at or below divider height. If a stack pokes above the wall. It can still tip, so either split it into two slots or move a piece to the donation pile.
+4. Refill heavy items at the bottom of each stack. Chunky wool and cable knits go in first, lighter merino and cashmere on top. Now the weight gradient works for you instead of against you, and the wool pieces are the ones I also protect with [cedar blocks](/blog/cedar-blocks-for-closet-moth-protection/) when they go into longer storage.
+5. Keep stacks at or below divider height. If a stack pokes above the wall. It can still tip, so either split it into two slots or move a piece to the donation pile, where the [20-20 decluttering rule](/blog/20-20-decluttering-rule-explained/) is a fair test.
 
 ## Two mistakes I made so you don't have to
 
-I bought dividers before measuring stack height. My first set was 6 inches tall, shorter than my folded chunky knits, so the tall stacks still leaned right over the top of the "walls." Useless. Fold first, measure second, buy third.
+I bought dividers before measuring stack height. My first set was 6 inches tall, shorter than my folded chunky knits, so the tall stacks still leaned right over the top of the "walls." Useless. Fold first, measure second, buy third. That order is the one I use in the [linen closet](/blog/linen-closet-folding-and-organization-hacks/) too.
 
-I overloaded slots anyway. Eight sweaters in one slot compresses the bottom two into a wrinkled brick and makes the whole stack taller than the divider. Four to six is the honest ceiling. If everything doesn't fit. that's a volume problem, not a divider problem, because dividers just make the truth visible. And if the volume problem is happening because you're mid-move, the honest fix is upstream: the [declutter-before-moving checklist](/blog/how-to-declutter-before-moving-checklist/) clears the donation pile before it ever reaches a shelf.
+I overloaded slots anyway. Eight sweaters in one slot compresses the bottom two into a wrinkled brick and makes the whole stack taller than the divider. Four to six is the honest ceiling. If everything doesn't fit. that's a volume problem, not a divider problem, because dividers just make the truth visible. And if the volume problem is happening because you're mid-move, the honest fix is upstream: the [declutter-before-moving checklist](/blog/how-to-declutter-before-moving-checklist/) clears the donation pile before it ever reaches a shelf, and the [winter clothes storage guide](/blog/how-to-store-winter-clothes-in-summer/) handles what is genuinely off-season.
 
 ## The payoff
 
-Closet shelf dividers for folded sweaters are one of the few organization purchases where the cheap version and the expensive version do the same job. For under $25, clear acrylic dividers on one shelf eliminated the daily re-fold cycle, cut my getting-dressed time because I could actually see my options, and made the shelf look deliberately organized instead of accidentally collapsed. Measure your shelf depth and your folded stack height first, because those two numbers decide everything else.
+Closet shelf dividers for folded sweaters are one of the few organization purchases where the cheap version and the expensive version do the same job. For under $25, clear acrylic dividers on one shelf eliminated the daily re-fold cycle, cut my getting-dressed time because I could actually see my options, and made the shelf look deliberately organized instead of accidentally collapsed. Measure your shelf depth and your folded stack height first, because those two numbers decide everything else, the same way a [capsule wardrobe layout](/blog/capsule-wardrobe-closet-layout-design/) starts with rail length before colour.

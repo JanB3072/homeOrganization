@@ -70,7 +70,7 @@ With dishes and glasses on the wall, the base cabinets stopped being a warehouse
 
 ## The two builds behind the buys
 
-Only two of the nine setups came from a store. The corner unit is scrap scaffolding plank on pipe, cut to length at the hardware store, finished with mineral oil, the same cheap-wood-and-pipe recipe as my [DIY wall organizer](/blog/diy-bathroom-wall-organizer-wood/), and it outperforms the bought shelf because the depth was cut to fit the actual corner. On the main shelves, small strays like twist ties, bottle openers, and the thermometer collection live in two clear bins, the [stackable shoe box trick](/blog/clear-plastic-shoe-boxes-stackable-design/) pulled down from the closet and put to kitchen work. Everything else on the wall is a bracket, a board, and ten minutes.
+Only two of the nine setups came from a store. The corner unit is scrap scaffolding plank on pipe, cut to length at the hardware store, finished with mineral oil, the same cheap-wood-and-pipe recipe as my [DIY wall organizer](/blog/diy-bathroom-wall-organizer-wood/), and it outperforms the bought shelf because the depth was cut to fit the actual corner. On the main shelves, small strays like twist ties, bottle openers, and the thermometer collection live in two clear bins, the [stackable shoe box trick](/blog/clear-plastic-shoe-boxes-stackable-design/) pulled down from the closet and put to kitchen work. Everything else on the wall is a bracket, a board, and ten minutes. That is the same logic behind the [California kitchen look](/blog/california-kitchen/): one wooden element, pale containers, and a counter left clear.
 
 ## The monthly wall check
 

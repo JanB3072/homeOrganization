@@ -1,89 +1,107 @@
 ---
-title: "What Is Nana's Kitchen and What Recipes Does It Share?"
-description: "Nana's Kitchen is several independent food blogs built around grandmothers. Here is who writes them and which recipes appear on each."
-pubDate: "2026-12-09T09:00:00-06:00"
+title: "Family Recipe Storage That Survives Years of Cooking: Cards, Photos and Backups"
+description: "How I sort handwritten recipes, cards and photos, keep them dry in a small kitchen, label them clearly and find them again years later."
+pubDate: "2026-11-13T09:00:00-06:00"
 category: "Kitchen"
-subcategory: "Cabinets"
+subcategory: "Pantry"
 tags: ["kitchen-organization", "storage-solutions", "decluttering"]
-keywords: ["nana's kitchen", "what is nana's kitchen", "Nana's Kitchen recipes", "My Nana's Kitchen", "Inside Nana's Kitchen"]
+keywords: ["family recipe storage", "handwritten recipe cards", "recipe photo backup", "recipe box organization", "small kitchen recipe archive"]
 takeaways:
-  - "Nana's Kitchen is not one site. Several unrelated food blogs use the name."
-  - "My Nana's Kitchen is a Toronto blog by Sarah Rosen, written in memory of her grandmother Shilly Rosen."
-  - "Inside Nana's Kitchen is a family recipe archive with dishes such as Stuffed Artichokes and Spinach and Rice Balls."
-  - "Other sites with the name include a plant-based Jamaican blog and an Iraqi recipe channel."
+  - "A handwritten recipe needs a fixed home before it needs a pretty box."
+  - "I keep master cards in a 30 by 25 cm photo box and scan each one within a week of receiving it."
+  - "Kitchen humidity is the reason cards go wavy, so the box sits at the far end of an 11.25 inch shelf away from the kettle."
+  - "Labels name the dish and the year, not the person who gave it to me, because I cook by dish."
+  - "One recipe I can find in ten seconds beats ten recipes I can only remember."
 faq:
-  - question: "What is Nana's Kitchen?"
-    answer: "It is a name used by several independent food blogs, most of them built around a grandmother's cooking. My Nana's Kitchen is a Toronto blog by Sarah Rosen in memory of her grandmother. Inside Nana's Kitchen is a family recipe site. Others include a plant-based Jamaican blog and an Iraqi recipe channel. There is no single company behind the name."
-  - question: "What recipes does My Nana's Kitchen share?"
-    answer: "The About page describes a baking-led blog with 69 recipes in its categories, including 25 desserts, 35 snacks, 13 mains, 10 sides and 6 appetizers. Named examples on the site include Nana's Date Squares, Cream Cheese Cookies and Zebra Fudge Cookies. Tags include gluten-free, dairy-free, vegan and vegetarian."
-  - question: "What is Inside Nana's Kitchen known for?"
-    answer: "Search results from the site show family recipes with Italian roots, including Stuffed Artichokes, Spinach and Rice Balls, Shepard's Pie and twice-baked potatoes. The author writes that three grandchildren entered her life and that she became a Nana in the past five years. The site is a family archive rather than a professional test kitchen."
-  - question: "Are all Nana's Kitchen sites about grandmothers?"
-    answer: "Most are. My Nana's Kitchen is dedicated to a grandmother who died of cancer. Inside Nana's Kitchen centres on recipes from the author's grandmother. A Jamaican Nana's Kitchen is a plant-based blog founded by Marianna, and a Nana's Kitchen by Shima Ibrahim publishes Iraqi dishes. The grandmother theme is common but not universal."
-  - question: "Is Nana's Kitchen a restaurant?"
-    answer: "Not in the sources I could verify. The sites found under this name are blogs, recipe pages and cooking channels. There is also a North American catering brand called Nana's Kitchen offering ready-to-finish meals for food service, which is a separate business."
+  - question: "Where should I keep handwritten recipe cards in a small kitchen?"
+    answer: "Mine live in a 30 by 25 cm photo box on the far end of an upper shelf with 11.25 inches of spacing. The box is dry, reachable with one hand, and away from the kettle steam that made the first batch of cards curl."
+  - question: "Should I sort family recipes by person or by dish?"
+    answer: "By dish. My first index listed recipes by the family member who gave them to me, which was thoughtful and useless on a Wednesday when I was thinking about bean soup. The source now sits in a small note at the end of each entry."
+  - question: "How do I protect paper recipes from kitchen moisture?"
+    answer: "Use a lidded cardboard photo box on a dry shelf, not a sealed plastic tub that traps moisture inside. I add a thin silica packet and change it four times a year. Magazine pages go into slip-in sleeves in a 12 cm deep drawer."
+  - question: "Do I need to scan every recipe?"
+    answer: "Yes, once. I photograph each card on a plain background the week it arrives, name the file with the dish and year, and store it in one folder. After that I handle the original far less, which keeps the handwriting from fading."
+  - question: "How many copies of a digital recipe should I keep?"
+    answer: "Two. The folder on the phone is for looking, and a separate drive outside the kitchen is for keeping. I update the drive four times a year, on the same weekend I change the silica packet."
+  - question: "What do I do with recipes I am still testing?"
+    answer: "They stay out of the box. I keep two or three on the desk folder that doubles as our kitchen table, and they only enter the box after they have been cooked twice. This holds the collection at sixty-two cards."
 howTo:
-  - name: "Name the site before the recipe"
-    text: "My Nana's Kitchen, Inside Nana's Kitchen and Nana's Little Kitchen are different sites. Use the full name when searching."
-  - name: "Look for the family story"
-    text: "Most of these blogs explain who the Nana was. That context often tells you why the recipes are written the way they are."
-  - name: "Read the measurements with care"
-    text: "Family recipes are often written from memory, not developed in a test kitchen. Check the quantities and the cooking time before relying on them."
-  - name: "Start with one reliable dish"
-    text: "Pick a recipe from a category the site obviously knows well, such as desserts on My Nana's Kitchen."
-  - name: "Give the recipe a real home"
-    text: "Print it, save it or put it in a folder. A favourite recipe that lives in a browser tab is easy to lose."
+  - name: "Count what you actually have"
+    text: "My first count was sixty-two cards, twenty-four clippings and thirty-eight photographs. The number sets the box size, not the other way round."
+  - name: "Sort by format before buying anything"
+    text: "Handwritten cards, magazine pages, photographs and typed notes bend and fade differently, so each gets its own place and limit."
+  - name: "Index by dish name"
+    text: "One sheet inside the box lid lists dish, position in the box and year. The source goes in a small note, not in the main heading."
+  - name: "Move the box away from steam"
+    text: "My kettle sits two feet from the shelf, so the box moved to the far end of the 11.25 inch space with a silica packet inside."
+  - name: "Scan once within a week"
+    text: "Photograph the card on a plain background, name the file with dish and year, and put it in one folder."
+  - name: "Keep the digital folder small"
+    text: "No screenshots of recipe sites unless the ingredient list is typed into the note. A saved image is not a usable recipe."
+  - name: "Hold testing recipes outside the box"
+    text: "Two or three recipes live on the desk until cooked twice. This keeps the archive from growing without a decision."
 featured: false
+draft: false
 ---
 
-Nana's Kitchen sounds like one place. It is not. Search results show several independent food sites using the name, most of them built around a grandmother and her recipes. They have different authors, different cuisines and different reasons for existing.
+I'm Clara, and the recipe I cook most often came to me on the back of a shopping list. It is a stew, the handwriting is faded, and for years it lived in a drawer with takeout menus and spare batteries. When I finally counted what I had, there were sixty-two handwritten cards, twenty-four magazine clippings, and thirty-eight photographs of recipes written on scraps of paper. None of them had a home.
 
-That matters when you are looking for a recipe. A Cream Cheese Cookie from a Toronto baking blog and an Iraqi biryani from a YouTube channel are both "Nana's Kitchen" results, and they have nothing else in common. This piece maps the sites I could identify, with the source strength made clear, and then looks at what a home cook can take from them.
+We live in a 580-square-foot apartment, and the kitchen shelf above the counter sits 11.25 inches above the one below it. That shelf now holds a 30 by 25 cm photo box. It is not decorative. It is dry, reachable, and big enough that I can lift the lid with one hand while the other holds a wooden spoon.
 
-## The one I could verify from its own site
+## A family recipe needs a home before it needs a box
 
-My Nana's Kitchen is the clearest case. Its About page is signed by Sarah Rosen, who describes herself as a young marketing professional living in Toronto, Canada. The blog is dedicated to her grandmother, Shilly Rosen, who died of cancer a couple of years before the page was written. The tagline is about the love of baking and everything else grandmothers teach you.
+The first mistake I made was shopping for storage. I bought a pretty tin, put the cards in it, and put the tin on a high shelf. Within a month the tin held the cards plus receipts, and I was lifting it down to find nothing in particular. The habit came before the container.
 
-The blog is heavily weighted towards sweets. The About page shows 69 recipes in its categories: 25 desserts, 35 snacks, 13 mains, 10 sides and 6 appetizers. Tags include Baking, Bars, Brownies, Cake, Caramel, Chocolate, Coconut, Cream cheese, Dairy-free, Gluten-free, Lemon, Oatmeal, Vegan and Vegetarian. Named recipes visible on the site or in its links include Nana's Date Squares, Cream Cheese Cookies and Zebra Fudge Cookies.
+What fixed it was sorting by format. A handwritten card, a magazine page, a photograph, and a typed note are four different objects. They bend, tear, and fade in different ways, so they cannot share one pile. I gave each format a place and a limit, then chose containers that fit those limits.
 
-This is a memorial project as much as a recipe archive. Rosen writes that her grandmother was a best friend and role model, that she taught her baking, and that the blog records the interests, tips and recipes she picked up from her. That context explains the tone. These are not neutral recipes. They are a way of keeping someone present.
+| Format | Size I keep | Quantity limit | Storage location |
+|---|---|---|---|
+| Handwritten cards | 13 by 18 cm | 62, one box | 30 by 25 cm photo box on upper shelf |
+| Cut magazine pages | 10 by 14 cm in sleeves | 24, two per sleeve | Lower drawer, 12 cm deep |
+| Photos of handwritten notes | Phone image, dated by year | 38, then scanned | Digital folder, backed up monthly |
+| Index sheet | 21.5 by 28 cm | 1 | Inside the box lid |
+| Backup copy | Folder, no physical size | 1 | Separate drive, updated quarterly |
 
-## The family archive
+The 12 cm drawer holds the sleeves flat. Anything bigger has to fold, and a folded page opens at the wrong step. The [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/) explains what happened to the clippings before I moved them: they slid to the back of a cabinet and came out with the corners rounded off.
 
-Inside Nana's Kitchen is a different sort of site. The author writes that she had always loved cooking and that three grandchildren entered her life one at a time, which is when she began calling herself Nana. Search results from the site describe it as a family recipe collection.
+## Sort by dish, not by the person who gave it
 
-The dishes named in indexed pages give a clear picture. Stuffed Artichokes is described as one of her grandmother's specialties, with a recipe built around five artichokes, an onion, a whole head of garlic, celery and butter. Spinach and Rice Balls is introduced as a traditional Sicilian rice ball and a version the author found in Sicily, where spinach was the most popular filling. Blog listings also include Shepard's Pie, Thanksgiving Sliders, a Thanksgiving Wrap and Twice Baked Potatoes.
+My first index listed recipes by family member. It looked thoughtful and it was useless, because on a Wednesday I think bean soup, not who gave me bean soup. I rewrote the index by dish name, with the source in a small note at the end. That change alone made the collection usable.
 
-I could not open the site directly because it returned a Cloudflare block page. Those dish names come from search results showing indexed pages, not from a fresh read of the site. Treat them as a map of what is there, not as a verified current menu.
+I keep one sheet inside the box lid with three columns: dish, page number in the box, and year added. The box itself holds cards in simple paper dividers labelled Soups, Bakes, Vegetables, and Sweets. Four sections are enough for sixty-two cards. More sections meant more decisions about where a card belongs, and I stopped filing them.
 
-The site does have a Recipe Box organised by category, including Appetizers, Beef, Brunch, Chicken, Desserts, Eggplant, Holidays, Lamb, Pasta, Pizza, Salads, Sauces and Gravies, Seafood, Sides, Soups and Veal and Pork. That structure is old-fashioned in a useful way. It is a family filing system rather than a content strategy.
+The [pantry label guide](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) gave me the wording habit I use on the dividers. Short, plain names win. A label that says Saturday supper, the good one is a memory, not a filing system. The same rule applies to jars, where a dated label beats a clever name.
 
-## The other Nanas
+## Keep the paper dry and out of the steam
 
-Several other sites use the same name, and they pull the search results in different directions.
+Kitchen humidity is the reason old cards go wavy. The kettle sits two feet from the shelf, and for a year the steam reached the photo box. The cards closest to that side curled at the corners. I moved the box to the far end of the 11.25 inch shelf, added a thin silica packet, and the curling stopped.
 
-A Jamaican Nana's Kitchen is described in a community article as a plant-based vegan blog and recipe developer founded by Marianna. The same article quotes her talking about dehydration and the liver after carnival season, which tells you the site mixes recipes with general wellness advice.
+I do not seal the box. A sealed plastic tub holds moisture in, and paper needs to breathe. A lidded cardboard photo box on a dry shelf is enough. For the magazine pages in the lower drawer, I use sleeves, which protect the print without trapping water against it.
 
-Nana's Kitchen by Shima Ibrahim appears in a recipe aggregator with Iraqi dishes. The indexed entries include Iraqi-style biryani, described as a spiced rice dish with vegetables, shredded chicken and raisins, and Chefta, also called Kubba Halab, a stuffed rice dumpling with a spiced meat filling. That is a specific and useful body of work, and it has nothing to do with Toronto baking.
+The [airtight container test](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) is about food, but it taught me the same lesson about lids: a container only protects what is inside if the seal actually closes. I check the photo box lid the same way I check a flour tub, by feel, once a season.
 
-Nana's Little Kitchen is another distinct site, focused on converting Southern recipes to the Trim Healthy Mama plan. Its recipe page includes dishes such as roasted garlic green beans and tomatoes, spinach casserole and several homemade ranch dressing mixes, with low-carb and low-fat labels.
+## Scan once, then stop handling the original
 
-There is also a North American catering brand called Nana's Kitchen offering ready-to-finish meals for restaurants and cafés. That is food service, not a recipe blog, and it belongs in a different category entirely.
+Every recipe that enters the house gets photographed the same week. I take a picture of the card on the counter, with a plain background and no shadow over the writing, and save it to one folder named Family Recipes. The file name is the dish plus the year. That is the whole naming convention.
 
-## What these sites share
+After that I try not to handle the original again. The card stays in the box and the photo does the work. When I want to cook, I check the paper index, pull the card once, and return it. If a friend asks for the recipe, I send the scan. This has kept the handwriting from fading under repeated use, which matters more to me than the neatness of the box.
 
-The common thread is not a cuisine. It is a way of writing about food. The recipe is attached to a person, and the person is usually a grandmother or a grandmother figure. The instructions often carry a story: a dish she made without measuring spoons, a filling that reminded the author of Sicily, a cookie from a grandmother who has died.
+The scans also survive a move better than paper. When we packed for the apartment, the [whole-home organization system](/blog/whole-home-organization-system/) had us photographing important documents before boxes closed. I used the same step for the recipes, and it meant I could cook from the digital folder while the paper box was still in a carton.
 
-That style has a weakness. Family recipes are written from memory, and memory is generous with quantities and vague with timings. The Stuffed Artichokes entry gives a list of ingredients, but the prose around it admits that the exact version was never written down. A cook following it needs to use judgement.
+## Keep the digital side small
 
-This is where a small kitchen habit helps. Read the whole recipe before you start, then check that you have the pans and containers it needs. The [baking sheet organizer guide](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) and the [pan organizer guide](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) both deal with the tools these dishes assume are within reach. If the ingredients are buried, the recipe will remain a memory too. The [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) and the [clear bin guide](/blog/best-clear-plastic-bins-for-fridge-storage/) make them visible, and the [fridge zone guide](/kitchen/fridge/) sorts the cold shelf so a recipe's ingredients are not a search.
+The folder has one rule: no screenshots of recipe sites unless the ingredient list is typed into the note. A photograph of a webpage is a picture of a layout. If the site changes or the image is cropped, the quantities disappear. I have lost two that way, and I do not keep the third.
 
-## Why the name keeps multiplying
+I also keep a separate backup copy on a drive that lives outside the kitchen. The folder on the phone is for looking, the drive is for keeping. I update it four times a year, on the same weekend I change the silica packet. Two copies, two places, one routine. The [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) use the same logic for dry goods: a visible working supply and a protected reserve.
 
-Nana is a family word, not a brand. It is short, warm and available, so cooks around the world have used it for a blog. Search engines then gather all of them under one phrase, and the reader assumes there is one site to find.
+## Getting the cards back into the kitchen
 
-The practical fix is to search with the full name and a subject. My Nana's Kitchen plus Cream Cheese Cookies takes you to the Toronto blog. Nana's Kitchen plus Iraqi biryani takes you to Shima Ibrahim. Nana's Kitchen plus Stuffed Artichokes leads to the family archive. That is faster than trying to work out which site is the real one, because there is no single real one.
+Storage only works if the recipe reaches the counter. My card sleeve stands upright in a [pan organizer rack](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) that I use as a recipe rest while cooking, and the [baking sheet rack](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) keeps the tray for the baked dishes within reach. The [clear fridge bin](/blog/best-clear-plastic-bins-for-fridge-storage/) holds the vegetables a recipe assumes are fresh, and the [fridge zone guide](/kitchen/fridge/) tells me where the dairy goes.
 
-The same habit applies to tools and ingredients with generic names. A [label](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) settles the question in a drawer, and the [cabinet zone guide](/kitchen/cabinets/) gives each item a place based on what it does. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) then decides which saved recipes are worth keeping, and the [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/) shows where forgotten recipe printouts tend to end up. A recipe collection is clutter too if nothing in it ever gets cooked.
+For the recipes I am testing rather than keeping, I use the [small-apartment desk setup](/blog/desk-organization-small-apartment-kitchen-table/). They stay out of the box until they have been cooked twice. That rule keeps the box at sixty-two cards instead of growing to a hundred. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is what I use on the ones that never earn a second cook.
 
-For the cooking side, the [kitchen hub](/kitchen/) groups this site's practical material by zone, and the [whole-home organization system](/blog/whole-home-organization-system/) applies the same logic beyond the room. The most useful thing a Nana's Kitchen site can give you is not the nostalgia. It is the reminder that a recipe survives when someone writes it down and finds it again.
+## What two years did to the collection
+
+The box still holds sixty-two cards. Three left, two arrived, and the index now has a fourth column for the dish I actually made that week. The handwriting on the stew card is fainter, but the scan is sharp. I can find it in under ten seconds, which is the only test I care about.
+
+A family recipe survives when someone writes it down and finds it again. The [pantry hub](/kitchen/pantry/) and the [cabinet zone guide](/kitchen/cabinets/) organise the room around that same idea, and the [kitchen organization tag](/tags/kitchen-organization/) has the rest of the small fixes that came out of this drawer. None of them are about nostalgia. They are about being able to cook the thing on a Tuesday.

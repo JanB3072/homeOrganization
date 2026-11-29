@@ -106,7 +106,7 @@ That availability is worth more than a small difference in blade quality. Shears
 
 The honest answer depends on frequency, not on budget. Most kitchens need one good take-apart all-purpose pair. It handles the chicken once a month, the herbs every other day, and the packaging that no knife wants to touch. Buying three specialist tools at the start usually means three tools that are never quite where you need them.
 
-Add poultry shears when breaking down birds becomes routine. Add herb scissors when a multi-blade tool would genuinely be used weekly, not because the photograph is satisfying. A small kitchen has a fixed amount of drawer real estate, and every tool that earns a place has to displace something else. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is a fair way to decide what goes.
+Add poultry shears when breaking down birds becomes routine. Add herb scissors when a multi-blade tool would genuinely be used weekly, not because the photograph is satisfying. A small kitchen has a fixed amount of drawer real estate, and every tool that earns a place has to displace something else. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is a fair way to decide what goes. I counted mine as a single cell when I [sorted the gadgets by drawer space](/blog/what-is-zulay-kitchen/), and that is the price I weigh against every extra pair.
 
 There is also an argument for two all-purpose pairs in a household that cooks together. One lives near the prep zone and one near the stove. It sounds excessive until someone is holding a hot pan and asking the other person to pass the shears from three cupboards away. For that household, a second cheap take-apart pair is a better purchase than a premium single one.
 

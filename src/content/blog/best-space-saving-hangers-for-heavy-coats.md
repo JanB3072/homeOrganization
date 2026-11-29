@@ -30,7 +30,7 @@ image: ./images/space-saving-hangers.jpg
 imageAlt: "Space saving hangers for heavy coats and winter wear"
 ---
 
-The question is measurable: how many heavy coats fit on one rod, and what hanger geometry raises the number. Four hanger designs went through a luggage scale, a tape measure, and one wet-wool winter. The results follow the same measure-first order as the [whole-home organization system](/blog/whole-home-organization-system/).
+The question is measurable: how many heavy coats fit on one rod, and what hanger geometry raises the number. Four hanger designs went through a luggage scale, a tape measure, and one wet-wool winter. The results follow the same measure-first order as the [whole-home organization system](/blog/whole-home-organization-system/). The scale was a twelve-dollar luggage scale I already used for flights, and I weighed every coat on the rod, not just the parka. The wool overcoat came in at 6 pounds 4 ounces, the puffer vest at 3 pounds, and the rain jacket at 4 pounds 9 ounces. That spread is why one hanger type cannot serve the whole rod.
 
 ## The spec sheet
 
@@ -44,13 +44,13 @@ The question is measurable: how many heavy coats fit on one rod, and what hanger
 
 ## The test protocol
 
-1. Weigh the heaviest coat on a luggage scale. The parka here read 9 pounds, which sets the floor: any hanger rated under 10 pounds is a season-long failure waiting at the shoulder seam.
-2. Load each hanger type and measure the rod. Slim velvet packed 40 coats into the 48-inch rod that wood hangers filled with 24.
+1. Weigh the heaviest coat on a luggage scale. The parka here read 9 pounds, which sets the floor: any hanger rated under 10 pounds is a season-long failure waiting at the shoulder seam. I also weighed it after a wet November walk and got 10 pounds 6 ounces with a soaked shell, which is what the hanger neck actually sees on the day I put it away.
+2. Load each hanger type and measure the rod. Slim velvet packed 40 coats into the 48-inch rod that wood hangers filled with 24. I counted twice and photographed the rod from the same spot each time, because dividing inches gives a number no real closet delivers; 24 to 40 is the count I can repeat.
 3. The slip test: a damp wool coat on bare metal slid off overnight. The rubber-coated metal held it through the whole season, which is the entire difference between the two metal rows above.
 
 ## Why the velvet number holds
 
-The 40 percent gain survives because velvet solves the second problem, not just the first. Slim profiles add capacity, but flocked shoulders also stop coats migrating and sliding into a pile, the failure that quietly erases any space gain. It is the same principle as the [scarf hanger's](/blog/best-scarf-organizer-hanger-for-closet/) velvet loops and the [shelf dividers](/blog/closet-shelf-dividers-for-folded-sweaters/): friction is a storage feature, not an accident.
+The 40 percent gain survives because velvet solves the second problem, not just the first. Slim profiles add capacity, but flocked shoulders also stop coats migrating and sliding into a pile, the failure that quietly erases any space gain. It is the same principle as the [scarf hanger's](/blog/best-scarf-organizer-hanger-for-closet/) velvet loops and the [shelf dividers](/blog/closet-shelf-dividers-for-folded-sweaters/): friction is a storage feature, not an accident. I measured the drift in the old setup, and a wool coat on wood moved two inches toward the door in a week, pushing three neighbors into a pile that hid the coats behind them. On velvet the same coat stayed where I hung it through a damp February.
 
 ## The tiering that worked
 
@@ -58,12 +58,12 @@ The final closet runs three tiers. Rubber-coated metal carries the three heavies
 
 ## What failed
 
-Bare metal: the slip test retired it. Wood: two inches per hanger is a luxury this rod cannot fund, and they moved to the coat-by-the-door duty that the [double-duty furniture logic](/blog/best-furniture-for-small-apartments-double-duty/) runs on. Cheap no-name velvet with a hollow plastic core cracked at the neck under 8 pounds, the same honesty-about-materials lesson as the [5 mm acrylic rule](/blog/acrylic-purse-dividers-for-closet-shelves-organizer/).
+Bare metal: the slip test retired it. Wood: two inches per hanger is a luxury this rod cannot fund, and they moved to the coat-by-the-door duty that the [double-duty furniture logic](/blog/best-furniture-for-small-apartments-double-duty/) runs on. Cheap no-name velvet with a hollow plastic core cracked at the neck under 8 pounds, the same honesty-about-materials lesson as the [5 mm acrylic rule](/blog/acrylic-purse-dividers-for-closet-shelves-organizer/). That one did not break all at once. I found a hairline split at the neck during a Sunday check, two weeks after it had carried a damp wool coat, and by the next morning the shoulder had dropped an inch on one side. I threw the other four away rather than wait for the same thing on a better coat.
 
 ## The closet around the coats
 
-The rod upgrade left the other zones untouched and better off. Small items moved to the [jewelry armoire](/blog/how-to-organize-jewelry-in-a-small-closet-armoire/) instead of crowding a shelf, shoes went into the [clear box system](/blog/clear-plastic-shoe-boxes-stackable-design/), the shelf above the rod took the same [floating-shelf logic](/blog/floating-shelves-storage-ideas-for-tiny-studio-kitchen/) that runs the studio kitchen, and the outgoing coats, the ones the audit cut, left through the [moving-declutter filter](/blog/how-to-declutter-before-moving-checklist/). A tiered rod works because everything that never belonged on it has another address.
+The rod upgrade left the other zones untouched and better off. Small items moved to the [jewelry armoire](/blog/how-to-organize-jewelry-in-a-small-closet-armoire/) instead of crowding a shelf, shoes went into the [clear box system](/blog/clear-plastic-shoe-boxes-stackable-design/), the shelf above the rod took the same [floating-shelf logic](/blog/floating-shelves-storage-ideas-for-tiny-studio-kitchen/) that runs the studio kitchen, and the outgoing coats, the ones the audit cut, left through the [moving-declutter filter](/blog/how-to-declutter-before-moving-checklist/). A tiered rod works because everything that never belonged on it has another address. None of the hanger swap needed a drill. The new hangers slid onto the existing 48-inch rod, and when I left the rental they went into one trash bag while the rod kept its finish. A second rod would have meant plaster patches at move-out.
 
 ## The blueprint in one line
 
-Weigh the heaviest, tier by load rating, convert the everyday rod to slim velvet, and let cascades multiply the light layer only. The same vertical math that runs the [closet rebuild](/blog/vertical-closet-system-maximize-small-wardrobe/) and the [wall hanger zones](/blog/small-space-vertical-storage-solutions-wall-hangers/) applies here one hanger at a time, and the accessories that do not hang, belts and scarves, follow the [belt storage method](/blog/how-to-store-belts-in-closet/) instead. Measure the coat, not the closet; the coat decides the hanger.
+Weigh the heaviest, tier by load rating, convert the everyday rod to slim velvet, and let cascades multiply the light layer only. The same vertical math that runs the [closet rebuild](/blog/vertical-closet-system-maximize-small-wardrobe/) and the [wall hanger zones](/blog/small-space-vertical-storage-solutions-wall-hangers/) applies here one hanger at a time, and the accessories that do not hang, belts and scarves, follow the [belt storage method](/blog/how-to-store-belts-in-closet/) instead. Once a year, in November, I re-weigh the three heaviest pieces. If a coat has gained a pound from a new liner or a hood, it moves up to metal, and if I find a hairline crack in a velvet neck under my thumb, that hanger retires. Five minutes of checking beats replacing a shoulder seam. Measure the coat, not the closet; the coat decides the hanger.

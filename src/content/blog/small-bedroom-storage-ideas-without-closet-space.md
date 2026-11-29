@@ -1,7 +1,7 @@
 ---
 title: "Small Bedroom Storage Ideas Without Closet Space: Do the Volume Math First"
 description: "No built-in wardrobe? Discover innovative small bedroom storage ideas without closet space, including clothing racks and bed risers."
-pubDate: "2026-12-04T09:30:00-06:00"
+pubDate: "2026-11-22T09:30:00-06:00"
 category: "Small Space"
 subcategory: "Storage"
 tags: ["small bedroom storage", "no closet space", "clothing rack", "bed risers", "under bed storage"]

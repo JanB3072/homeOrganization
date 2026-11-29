@@ -86,7 +86,7 @@ The useful sizes fall out of that table. Width 7 inches for a nested pair, 9 inc
 
 Two details are easy to get wrong. Depth beyond 14 inches does not add capacity, it adds blind space and dust. And a cubby with no back panel lets a shoe get pushed straight through into the wall cavity, or into the bay behind it. A quarter inch back panel or a simple stop rail costs almost nothing.
 
-Tall boots are the honest exception. They need their own 12 to 16 inch bay or an upright rack, and the [boot storage guide](/blog/how-to-store-leather-boots-in-closet/) explains why folding a shaft for a season leaves a crease that will not come out. Do not shrink the whole grid to accommodate them. Give them one bay and let the rest of the wall be efficient.
+Tall boots are the honest exception. They need their own 12 to 16 inch bay or an upright rack, and the [boot storage guide](/blog/how-to-store-leather-boots-in-closet/) explains why folding a shaft for a season leaves a crease that will not come out. The [capsule count](/blog/capsule-wardrobe-closet-layout-design/) decides how many of those tall bays the wall actually needs. Do not shrink the whole grid to accommodate them. Give them one bay and let the rest of the wall be efficient.
 
 ## Horizontal or vertical: compare the reach, not the look
 
@@ -109,7 +109,7 @@ Vertical columns win on mixed heights. A 10 to 12 inch opening takes an ankle bo
 
 The reach band matters more than the style. Standing, most people scan comfortably between about 30 and 65 inches, tolerate 18 to 72 inches, and stop using anything outside that range. A grid that puts four good rows inside 18 to 72 beats a beautiful six-row tower whose top two rows are never opened.
 
-Aisle width decides whether the depth works at all. With a 14 inch deep cubby you need at least 36 inches of clear aisle to stand back and see the back of the opening. Below 30 inches the opposite wall feels close, and people start grabbing only the front pair. The [wall rack plans](/blog/diy-shoe-rack-for-walk-in-closet/) run into the same clearance rule.
+Aisle width decides whether the depth works at all. With a 14 inch deep cubby you need at least 36 inches of clear aisle to stand back and see the back of the opening. Below 30 inches the opposite wall feels close, and people start grabbing only the front pair. The [wall rack plans](/blog/diy-shoe-rack-for-walk-in-closet/) run into the same clearance rule. The [door-back shoe organizer](/blog/over-the-door-shoe-organizer-large-pockets/) is the fallback when the aisle cannot reach 36 inches.
 
 ## What I built, and why it is mostly vertical
 
@@ -132,7 +132,7 @@ If you are comparing this with ready-made options, the [stackable clear boxes](/
 
 A cubby wall is prime real estate. It should hold what you wear, not what you own.
 
-The current rotation lives in the 18 to 72 inch band. Off-season pairs go into a [wheeled under-bed box](/blog/under-bed-shoe-storage-organizer-with-wheels/) and come back at the [seasonal rotation](/blog/seasonal-closet-rotation-checklist-printable/). Anything that needs cleaning sits in a separate basket rather than going back into a clean opening, which is the habit from the [white sneaker cleaning guide](/blog/how-to-clean-white-sneakers-canvas-and-leather/).
+The current rotation lives in the 18 to 72 inch band. Off-season pairs go into a [wheeled under-bed box](/blog/under-bed-shoe-storage-organizer-with-wheels/) and come back at the [seasonal rotation](/blog/seasonal-closet-rotation-checklist-printable/). Anything that needs cleaning sits in a separate basket rather than going back into a clean opening, which is the habit from the [white sneaker cleaning guide](/blog/how-to-clean-white-sneakers-canvas-and-leather/). The [small-closet shoe plan](/blog/how-to-organize-shoes-in-a-small-closet-entryway/) makes the same case for one bounded home per pair.
 
 Dust is the one downside of open cubbies. A closed cabinet hides it, but a sealed box with a damp pair in it grows mildew, so open cells plus a monthly wipe is the better trade. Keep a small brush in the wardrobe and run it along the shelf lips when you do the monthly recount.
 

@@ -23,6 +23,17 @@ faq:
     answer: "Shallow etching often can, with a marble polishing powder and a damp cloth worked in with hand pressure, which re-burnishes the surface locally. Deep etch burns need honing and professional re-polishing. If the dull patch still feels smooth and just looks cloudy, polishing powder is worth the attempt; if it feels rough like fine sandpaper, call a pro."
   - question: "Is cultured marble cleaned the same way?"
     answer: "No. Cultured marble is crushed stone in a resin matrix with a gel-coat surface, so acids do not etch it and abrasive creams are the real danger, along with solvents that dull the gel coat. Warm water, pH-neutral soap and a non-abrasive sponge cover nearly everything, and body oil lifts with a dedicated gel-coat or fibreglass cleaner."
+howTo:
+  - name: "Run the fingertip test first"
+    text: "Compare the mark with clean stone: a rough or less glossy patch is an etch, while a colour change on identical-feeling stone is a stain."
+  - name: "Match the chemistry to the damage"
+    text: "Use a pH-neutral cleaner for the routine, polishing powder for shallow etches, and a poultice sized to the stain for pigment or oil."
+  - name: "Apply a poultice and wait"
+    text: "Spread the absorbent paste about half an inch thick, cover with film, tape the edges, wait 24 to 48 hours, then scrape and wipe rather than scrub."
+  - name: "Keep acids off the top"
+    text: "Put vinegar, citrus sprays, descalers and glass cleaner away from the counter, and wipe splashes from serums or exfoliants promptly."
+  - name: "Do the drop test once a year"
+    text: "Drip a teaspoon of water, check after 15 minutes, and re-seal if it darkens the stone instead of beading."
 image: ./images/how-to-clean-marble-vanity-top.jpg
 imageAlt: "How to Clean a Marble Vanity Top: Sort the Damage First, Then Choose the Chemistry"
 featured: false
@@ -32,7 +43,7 @@ draft: false
 
 Marble on a bathroom vanity is calcite wearing its best clothes. The stone that makes the tops in this room so pale and dramatic is calcium carbonate, the same mineral class as chalk and eggshell, and nearly every cleaning disaster on a marble vanity is one specific reaction: calcium carbonate meeting an acid and turning into a salt and a gas. Lemon juice, vinegar, most limescale removers, a great many "natural" cleaning recipes, all of them perform that reaction on contact, in about thirty seconds, permanently.
 
-That single fact explains most of what follows. But not everything wrong with a marble top is the same thing, and the single most useful skill in this whole subject is telling the four kinds of damage apart before choosing a product. The wrong diagnosis with the wrong chemical is how small marks become whole-surface refinishing jobs. I have done exactly that once, on a rental flat's Carrara vanity, by treating a general limescale film with a proper descaler, and the patch of etched stone that followed is why this guide is organised by diagnosis rather than by product.
+That single fact explains most of what follows. But not everything wrong with a marble top is the same thing, and the single most useful skill in this whole subject is telling the four kinds of damage apart before choosing a product. The wrong diagnosis with the wrong chemical is how small marks become whole-surface refinishing jobs. I have done exactly that once, on a rental flat's Carrara vanity, by treating a general limescale film with a proper descaler, the kind of bottle that waits [under the sink](/blog/how-to-organize-under-bathroom-sink/) until someone reaches for it, and the patch of etched stone that followed is why this guide is organised by diagnosis rather than by product.
 
 ## The four families, and the touch test
 
@@ -51,7 +62,7 @@ The reaction is worth knowing in one line, because it is why the treatment sound
 
 Shallow etches, the kind a splash leaves in a day, respond to hand work: sprinkle a marble polishing powder over the damp dull patch, work it with a damp microfibre cloth in small circles for a minute or two, wipe, and check the reflection at a low angle under the window light. Honest expectation: shallow and medium etches often improve to invisible; a deep burn, the kind toilet cleaner leaves in a ring, feels like sandpaper and needs mechanical honing by a stone professional, who will grind the whole surface down a layer and re-polish it.
 
-One housekeeping note that prevents most of this: the acids arrive by accident more than by cleaning schedule. A shaving-cream splash, a vitamin C serum drop, a cotton pad soaked in acid exfoliant laid down on bare stone, the everyday habits covered in the [vanity display guide](/blog/vanity-top-makeup-organizer-ideas/) matter here twice over, because on marble the actives are not just degrading themselves, they are degrading the counter under them. Actives on a glass dish, splash wiped promptly, always.
+One housekeeping note that prevents most of this: the acids arrive by accident more than by cleaning schedule. A shaving-cream splash, a vitamin C serum drop, a cotton pad soaked in acid exfoliant laid down on bare stone, the everyday habits covered in the [vanity display guide](/blog/vanity-top-makeup-organizer-ideas/) matter here twice over, because on marble the actives are not just degrading themselves, they are degrading the counter under them. Actives on a glass dish, splash wiped promptly, always, and the [vanity drawer method](/blog/bathroom-vanity-drawer-organization-tips/) is where those bottles belong between uses.
 
 ## Staining: pull it out, do not scrub it
 
@@ -64,7 +75,7 @@ The recipe changes with the stain, and this is the part worth copying down:
 - Ink or marker: peroxide for light stone, acetone for dark, tested small first.
 - Rust: this one is mineral, not pigment, and a poultice with a dedicated rust remover is the only home version; iron stains in the stone itself sometimes never come out.
 
-Rust marks under a metal canister, and the slow brown halo under a shaving-cream lid, are the bathroom's most common stains, and both trace to one habit: metal on damp stone. Coasters, or a plain ceramic dish under anything metal, ends the category. A stain that resists two rounds of poultice has usually oxidised deeper than capillary reach, and professional work is cheaper than a replacement top; the [small vanity guide](/blog/small-bathroom-vanity-with-built-in-storage/) lists material choices at purchase time, and this paragraph is the argument for choosing cultured or quartz there if stain anxiety is real.
+Rust marks under a metal canister, and the slow brown halo under a shaving-cream lid, are the bathroom's most common stains, and both trace to one habit: metal on damp stone. Coasters, or a plain ceramic dish under anything metal, ends the category, and a [clear divided tray](/blog/clear-acrylic-bathroom-bins-with-dividers/) keeps the metal off the stone without hiding a spill. A stain that resists two rounds of poultice has usually oxidised deeper than capillary reach, and professional work is cheaper than a replacement top; the [small vanity guide](/blog/small-bathroom-vanity-with-built-in-storage/) lists material choices at purchase time, and this paragraph is the argument for choosing cultured or quartz there if stain anxiety is real, and the [budget makeover guide](/blog/diy-bathroom-vanity-makeover-on-a-budget/) makes the same case from the other direction, that paint and film belong on laminate rather than on stone.
 
 ## The two mineral families: scum and scale
 
@@ -74,9 +85,9 @@ The marble-safe routine splits them instead. Scum lifts with alkalinity, a pH-ne
 
 ## The daily and weekly routine, sized to minutes
 
-Daily care on marble is smaller than the anxiety around it. A microfibre cloth, damp with water, over the working zone after the morning routine, takes off the toothpaste, the powder, the shaving flecks and the water spots before any of them does anything. Weekly, a pH-neutral stone cleaner or one drop of washing-up liquid in warm water, cloth wrung nearly dry, the whole top, then a second pass with clean water because soap film is what we were trying to avoid. Bleach, diluted, once in a while for disinfecting, rinsed after; it is the sealer it slowly degrades, not the stone, that limits its welcome.
+Daily care on marble is smaller than the anxiety around it. A microfibre cloth, damp with water, over the working zone after the morning routine, takes off the toothpaste, the powder, the shaving flecks and the water spots before any of them does anything, the same wipe-down the [shelf reset](/blog/diy-bathroom-shelf-organization/) ends with. Weekly, a pH-neutral stone cleaner or one drop of washing-up liquid in warm water, cloth wrung nearly dry, the whole top, then a second pass with clean water because soap film is what we were trying to avoid. Bleach, diluted, once in a while for disinfecting, rinsed after; it is the sealer it slowly degrades, not the stone, that limits its welcome.
 
-What never touches the top, in any form, at any dilution: vinegar, lemon juice, descaling sprays, most glass cleaners, abrasive creams and powders, magic-eraser style melamine sponges used dry, and bathroom sprays generally, because reading the label beats memorising lists, and the word to look for is acid, anywhere in it, including the citric that sounds so harmless.
+What never touches the top, in any form, at any dilution: vinegar, lemon juice, descaling sprays, most glass cleaners, abrasive creams and powders, magic-eraser style melamine sponges used dry, and bathroom sprays generally, because reading the label beats memorising lists, and the word to look for is acid, anywhere in it, including the citric that sounds so harmless; the [shower caddy guide](/blog/hanging-shower-caddy-storage-hacks/) repeats the acid-and-bleach warning for the tub.
 
 ## Heat, and the marks people misread
 
@@ -104,7 +115,7 @@ Ventilation matters more to marble than it gets credit for, since standing humid
 
 ## Knowing your marble, because they are not all the same
 
-The stone sold as marble spans a spectrum of acid tolerance, and the label helps predict it. White calcite marbles, Carrara, Calacatta and friends, are the acid-sensitive mainstream, and this whole guide is written for them. Darker green and black "marbles" are often serpentine or contain more silicate minerals, and tolerate acids noticeably better while bringing their own quirks with alkalis and oils. Engineered quartz and cultured marble swap the chemistry entirely, quartz being resin-bound and near-immune to acids but sensitive to solvents and heat, cultured marble being a gel-coat surface that fears abrasion rather than chemistry; their care lives in a different column of the material table in the [vanity selection guide](/blog/small-bathroom-vanity-with-built-in-storage/). If you are unsure what the top actually is, the drop test again, on an inconspicuous corner, with a drop of lemon juice left for five minutes and wiped: a dulled spot confirms calcite marble and settles every question in this article, at the cost of one tiny etch in a corner.
+The stone sold as marble spans a spectrum of acid tolerance, and the label helps predict it. White calcite marbles, Carrara, Calacatta and friends, are the acid-sensitive mainstream, and this whole guide is written for them. Darker green and black "marbles" are often serpentine or contain more silicate minerals, and tolerate acids noticeably better while bringing their own quirks with alkalis and oils. Engineered quartz and cultured marble swap the chemistry entirely, quartz being resin-bound and near-immune to acids but sensitive to solvents and heat, cultured marble being a gel-coat surface that fears abrasion rather than chemistry; their care lives in a different column of the material table in the [vanity selection guide](/blog/small-bathroom-vanity-with-built-in-storage/), and the [hidden storage ladder](/blog/hidden-storage-solutions-for-bathroom-vanity/) adds compartments underneath without ever touching the top. If you are unsure what the top actually is, the drop test again, on an inconspicuous corner, with a drop of lemon juice left for five minutes and wiped: a dulled spot confirms calcite marble and settles every question in this article, at the cost of one tiny etch in a corner.
 
 ## Where the professional line sits
 

@@ -43,7 +43,7 @@ imageAlt: "Swedish death cleaning method for minimalist living"
 
 A Swedish death cleaning checklist fits on an index card. The English name makes it sound like one grim weekend in a black sweater. Döstädning, as Margareta Magnusson wrote it in *The Gentle Art of Swedish Death Cleaning*, is a habit of editing what you own while you can still say what each thing is.
 
-I cleared about a third of a closet with the questions below before I bought a bin. The sections after the card are the same list, with the pacing and the paperwork filled in.
+I cleared about a third of a closet with the questions below before I bought a bin. The sections after the card are the same list, with the pacing and the paperwork filled in. It sits next to the [declutter methods page](/declutter/methods/) when I want the wider map first.
 
 ## The checklist, on one card
 
@@ -72,11 +72,11 @@ The word combines *dö* (death) and *städning* (cleaning), and the concept is o
 
 Three things distinguish it from every other decluttering method.
 
-It's recurring, not episodic. Not a weekend, not a January. A rhythm of small passes across months or years, designed so nobody burns out and nothing gets shredded in a regrettable sprint.
+It's recurring, not episodic. Not a weekend, not a January. A rhythm of small passes across months or years, designed so nobody burns out and nothing gets shredded in a regrettable sprint. That is the same refusal of a one-day purge I recommend in [how to start when overwhelmed](/blog/how-to-start-decluttering-when-overwhelmed/).
 
-It is built around the people who come after you. Marie Kondo asks whether an item sparks joy for you. Döstädning adds the second audience: will this item force my family to wonder what it meant, what it's worth, whether to keep it? You answer those questions now, on your own schedule, instead of leaving them to people who are grieving.
+It is built around the people who come after you. Marie Kondo asks whether an item sparks joy for you. Döstädning adds the second audience: will this item force my family to wonder what it meant, what it's worth, whether to keep it? You answer those questions now, on your own schedule, instead of leaving them to people who are grieving. The [underwear drawer method](/blog/how-to-organize-underwear-drawer-konmari/) is a useful contrast: joy answers the item, döstädning asks who decodes it later.
 
-It includes the invisible estate. Documents, accounts, passwords, wishes for specific objects. Regular decluttering stops at the closet; death cleaning continues into the filing cabinet and the password manager, because that's where survivors actually drown.
+It includes the invisible estate. Documents, accounts, passwords, wishes for specific objects. Regular decluttering stops at the closet; death cleaning continues into the filing cabinet and the password manager, because that's where survivors actually drown. Paperwork is the first category in the [moving declutter sequence](/blog/moving-packing-tips-and-tricks-organization/) too, for the same reason.
 
 ## The philosophy, in three ideas
 
@@ -104,7 +104,7 @@ The method's pacing rule protects you from the failure mode of all decluttering:
 - Monthly minimum, weekly if it's clicking. Six categories, below, in order; a full pass through all of them takes most people 3 to 6 months at this pace.
 - One annual "big" pass in whatever month suits you, the review where you revisit last year's keeps, update the paperwork, and re-run the conversations.
 
-This is the opposite of the pre-move purge, where the calendar forces speed. Here the calendar is yours, and [moving decluttering](/blog/how-to-declutter-before-moving-checklist/) compresses these same decisions into six weeks while death cleaning lets them breathe.
+This is the opposite of the pre-move purge, where the calendar forces speed. Here the calendar is yours, and [moving decluttering](/blog/how-to-declutter-before-moving-checklist/) compresses these same decisions into six weeks while death cleaning lets them breathe. The timer trick is borrowed from the [20/20 rule](/blog/20-20-decluttering-rule-explained/), which also stops a session from turning into a weekend.
 
 ## Death cleaning vs every other method
 
@@ -128,7 +128,7 @@ The method needs almost no shopping, which is part of its Nordic charm:
 - A cross-cut shredder (or a shred day at the office supply store). Paper is category one, and a shredder removes the friction that lets it pile.
 - A 30-minute timer. The pacing rule is only real if it's enforced by something louder than willpower.
 
-Everything else, fancy organizers, archival boxes, scanning rigs, can wait until the practice proves it needs them, which it usually doesn't.
+Everything else, fancy organizers, archival boxes, scanning rigs, can wait until the practice proves it needs them, which it usually doesn't. What leaves goes through the same sort as [things to throw before a move](/blog/what-to-throw-away-when-moving-house/), minus the deadline.
 
 ## Category 1: Papers (start here, always)
 
@@ -140,25 +140,25 @@ Papers are the training category: high volume, low sentiment, immediate payoff.
 - [ ] One "vital documents" folder: will, deed, insurance, IDs, birth and marriage certificates, and tell someone where it lives
 - [ ] The instruction note: a one-page "if something happens to me", accounts, contacts, the location of the vital folder. This page is the single highest-value output of the entire method.
 
-The keep-forever pile is short and worth memorizing: will and estate papers, property records, insurance policies in force, birth/marriage/divorce certificates, citizenship papers, and the last seven years of tax returns (or your jurisdiction's equivalent). Everything else in a filing cabinet is either "keep while current" or "shred." The test that untangles the middle: if a document's only future use is proving something, keep it; if its only past is explaining something, shred it.
+The keep-forever pile is short and worth memorizing: will and estate papers, property records, insurance policies in force, birth/marriage/divorce certificates, citizenship papers, and the last seven years of tax returns (or your jurisdiction's equivalent). Everything else in a filing cabinet is either "keep while current" or "shred." The test that untangles the middle: if a document's only future use is proving something, keep it; if its only past is explaining something, shred it. For labels on the keep pile, the [pantry label method](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) works just as well on a document folder.
 
 ## Category 2: Wardrobe
 
 - [ ] The fit-and-stage test: does it fit the body and the life you have now?
 - [ ] Anything worn-out exits to textile recycling; anything unworn a year exits to donation
-- [ ] Seasonal gear gets evaluated in its off-season. You know a coat's true place in your life in July
+- [ ] Seasonal gear gets evaluated in its off-season. You know a coat's true place in your life in July. I check the [winter storage guide](/blog/how-to-store-winter-clothes-in-summer/) before I bag anything
 - [ ] The "special occasion" drawer: keep the genuine occasions, retire the fantasy ones
 - [ ] One-in-one-out going forward, so the wardrobe never refills
 
 ## Category 3: Kitchen and household
 
-- [ ] Duplicates: the second peeler, the fourth colander, the gadget drawer
+- [ ] Duplicates: the second peeler, the fourth colander, the gadget drawer. The [airtight container review](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) makes the back row visible so duplicates stop hiding
 - [ ] Expired pantry, cosmetics, and medicine (per pharmacy disposal guidance)
 - [ ] Unitaskers and gift-kitchenware you never used, guilt is not a storage strategy
 - [ ] Linens and towels past their life: donate or recycle, replace with fewer
 - [ ] The china and crystal question, see the conversations section; this is the classic "they'll wonder about this" item
 
-The wardrobe's hard case is the memory clothes: the wedding dress, the team jersey, the jacket that belonged to a thinner decade. The method's split: occasion clothes that will genuinely recur stay (they have a future, not just a past); artifacts move to category 6 and compete in the memory box like everything else; the thinner-decade wardrobe gets the kindest possible exit. It was a hostage situation, and the ransom was your closet.
+The wardrobe's hard case is the memory clothes: the wedding dress, the team jersey, the jacket that belonged to a thinner decade. The method's split: occasion clothes that will genuinely recur stay (they have a future, not just a past); artifacts move to category 6 and compete in the memory box like everything else; the thinner-decade wardrobe gets the kindest possible exit. It was a hostage situation, and the ransom was your closet. The [wedding dress storage guide](/blog/breathable-garment-bags-for-wedding-dress-storage/) handles the one item in this category I never rush.
 
 ## Category 4: Books and media
 
@@ -209,7 +209,7 @@ The first emotionally real category. Rules that keep it moving:
 Everything above was training for this. The method's guidance:
 
 - [ ] Sort the sentimental collection into tiers: the irreplaceable (a few items), the representative (one item per memory), the bulk (the rest)
-- [ ] One memory box per person, one box, sized before sorting. The quota forces ranking, which is the entire skill.
+- [ ] One memory box per person, one box, sized before sorting. The quota forces ranking, which is the entire skill. For metal pieces, the [jewelry box guide](/blog/closet-jewelry-organizer-box-with-drawers/) explains the tarnish test I use first
 - [ ] Gift the living inheritance now: the watch to the nephew who admired it, the tool chest to the friend starting out. Objects given with warm hands do the work objects in an attic never will.
 - [ ] Write the one-line story on an index card for anything you keep, "Father's watch, worn daily, 1962▶998." Now it's decidable, forever.
 

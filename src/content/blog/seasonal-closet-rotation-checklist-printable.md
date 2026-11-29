@@ -1,7 +1,7 @@
 ---
 title: "Seasonal Closet Rotation Checklist Printable: A Sheet That Survives the Second Year"
 description: "Download our free seasonal closet rotation checklist printable so switching a wardrobe from summer to winter takes one afternoon and holds up next October."
-pubDate: "2026-12-01T09:30:00-06:00"
+pubDate: "2026-11-23T09:30:00-06:00"
 category: "Closet"
 subcategory: "Seasonal"
 tags: ["closet", "seasonal-rotation", "checklist", "printable", "wardrobe"]
@@ -69,7 +69,7 @@ Every rotation stalls at the same place: a garment you are not ready to decide a
 
 A hold column gives that garment somewhere to go. You write it down, write the date sixty days out, and put it in a labelled bin. The job continues.
 
-Labelling matters more than it sounds. The bin needs the date on the outside, not just on the sheet, because by the time it matters the sheet is in a drawer and the bin is in front of you. A strip of masking tape with the month written on it does the work, and peeling the tape off when the bin is emptied is the reminder that the sixty days passed. I have missed that reminder twice, found the tape still on the bin in March, and each time the honest move was to keep the contents, because a deadline nobody tracked is not a deadline.
+Labelling matters more than it sounds. The bin needs the date on the outside, not just on the sheet, because by the time it matters the sheet is in a drawer and the bin is in front of you. A strip of masking tape with the month written on it does the work, and peeling the tape off when the bin is emptied is the reminder that the sixty days passed. I have missed that reminder twice, found the tape still on the bin in March, and each time the honest move was to keep the contents, because a deadline nobody tracked is not a deadline. The [bulky storage bag guide](/blog/space-saving-storage-bags-for-blankets-bulky-clothes/) is what I use for the hold bin when the shelf runs out.
 
 Sixty days later, one of two things has happened. You went and got it, which means it earned its place, or you did not, which is the answer the argument was never going to produce. Working through the whole closet this way, roughly a fifth of what I owned went into hold bins in year one, and about four fifths of that fifth left.
 
@@ -79,11 +79,11 @@ The date is what makes it work. Without one, a hold bin is just the place clothe
 
 October 1 is the date most guides suggest, and it is wrong most years, in both directions. The year I switched early, the last warm fortnight arrived with the coats already binned. The year I switched late, I wore the same thin jacket for three weeks and never quite caught up.
 
-Three consecutive nights below 10°C is the trigger out. Three consecutive days above 15°C is the trigger back in spring. Both are visible in a ten day forecast, and both are more reliable than a date chosen in a magazine.
+Three consecutive nights below 10°C is the trigger out. Three consecutive days above 15°C is the trigger back in spring. Both are visible in a ten day forecast, and both are more reliable than a date chosen in a magazine. The [heavy coat off-season guide](/blog/where-to-store-heavy-winter-coats-off-season/) waits for the same temperature signal.
 
 The practical version is to work the evening before the third cold night, so the coats are on the rail the morning they are needed. Doing it after the cold arrives means a week of wearing a summer jacket in bad weather, and that week is where most people decide rotation is a chore rather than a fix. The same logic runs in reverse in spring: a warm fortnight in March is not the signal, a warm fortnight in April usually is.
 
-The related mistake is treating this as two events. Transitional weather means two wardrobe states that do not fit either season, so the honest version is four small passes: early autumn, late autumn, early spring, late spring. Each pass moves a dozen garments rather than the whole rail, and each one takes under an hour.
+The related mistake is treating this as two events. Transitional weather means two wardrobe states that do not fit either season, so the honest version is four small passes: early autumn, late autumn, early spring, late spring. Each pass moves a dozen garments rather than the whole rail, and each one takes under an hour. It is the same bounded-rail idea the [vertical closet system](/blog/vertical-closet-system-maximize-small-wardrobe/) uses.
 
 Splitting the big switch into a take-out day and a put-in day is worth the extra scheduling. The take-out half is fast, because you are only removing. The put-in half is where decision fatigue sets in, and it goes noticeably better on a fresh morning.
 
@@ -125,8 +125,8 @@ What replaced all three was space. The blank bottom third of the sheet holds the
 
 Twelve rows, four columns, one date at the top. Half a page of tasks at the bottom, most of which I ignore.
 
-The rotation itself is unchanged from what the [winter storage method](/blog/how-to-store-winter-clothes-in-summer/) describes: clean, dry, cedar for wool, no sealed plastic on anything that might still be damp. The containers are the [fabric bins that breathe](/blog/collapsible-storage-bins-with-lids-fabric-stackable/) for knitwear and the [flat under-bed boxes](/blog/under-bed-winter-clothes-storage-boxes/) for blankets, and the list records which bin number each went into.
+The rotation itself is unchanged from what the [winter storage method](/blog/how-to-store-winter-clothes-in-summer/) describes: clean, dry, cedar for wool, no sealed plastic on anything that might still be damp. The containers are the [fabric bins that breathe](/blog/collapsible-storage-bins-with-lids-fabric-stackable/) for knitwear and the [flat under-bed boxes](/blog/under-bed-winter-clothes-storage-boxes/) for blankets, and the list records which bin number each went into. The [cedar blocks guide](/blog/cedar-blocks-for-closet-moth-protection/) is the sanding schedule I follow there. The [holiday sweater method](/blog/storing-holiday-sweaters-without-stretching/) uses the same tissue-in-the-fold rule in those boxes.
 
-Coming back in spring, the rail gets rebuilt in the [colour order](/blog/hanging-clothes-organization-by-color-guide/) that survives a rushed morning, which is faster to restore than to invent. The [capsule count](/blog/capsule-wardrobe-closet-layout-design/) caps how much returns at all: if a season's worth of clothes does not fit the rail, the surplus is a storage question, not a folding one.
+Coming back in spring, the rail gets rebuilt in the [colour order](/blog/hanging-clothes-organization-by-color-guide/) that survives a rushed morning, which is faster to restore than to invent. The [capsule count](/blog/capsule-wardrobe-closet-layout-design/) caps how much returns at all: if a season's worth of clothes does not fit the rail, the surplus is a storage question, not a folding one. The [folded sweater dividers](/blog/closet-shelf-dividers-for-folded-sweaters/) keep what comes back in bounded rows.
 
 The one line I added last year and would not remove is a count. Forty-two garments went out, thirty-one came back. The gap is the [decluttering pass](/blog/how-to-declutter-before-moving-checklist/) that happens on its own if you let the sheet ask the question, and it is why the [larger system](/blog/whole-home-organization-system/) starts with a list rather than a shelf.

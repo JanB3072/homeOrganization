@@ -40,7 +40,7 @@ imageAlt: "Woman placing cedar blocks between wooden hangers in a closet full of
 
 The sweater smelled like a cedar chest and still had three holes under the arm. It had lived a full year between two cedar blocks, and the blocks had done exactly what cedar does: they made the closet smell like a forest and did nothing about the larvae already in the wool.
 
-That is the gap between the marketing and the biology. Cedar is a decent deterrent and a poor treatment, and the difference matters because most moth damage happens in a stage you never see. If you understand which stage eats, you can use cedar where it works and stop expecting it to do a job it was never able to do.
+That is the gap between the marketing and the biology. Cedar is a decent deterrent and a poor treatment, and the difference matters because most moth damage happens in a stage you never see. If you understand which stage eats, you can use cedar where it works and stop expecting it to do a job it was never able to do. It belongs with the [seasonal closet guides](/closet/seasonal/), which treat protection as a calendar job rather than a product.
 
 ## The moth only damages in one stage
 
@@ -62,7 +62,7 @@ Cedar contains aromatic oils, mainly thujaplicin and cedrol, that repel adult mo
 - It fades. The oil is volatile, and the surface dries out over months.
 - It works better in dry air. A humid closet cuts the effect.
 
-A cedar block is a fence, not an exterminator. It keeps new moths out and does little for the ones already in.
+A cedar block is a fence, not an exterminator. It keeps new moths out and does little for the ones already in. A fence works best on clean shelves, the same premise as the [Swedish death cleaning pass](/blog/swedish-death-cleaning-method-checklist/).
 
 ## The stage-by-stage ledger
 
@@ -84,7 +84,7 @@ Where they go matters more than the count.
 - One near the rod, every 10 to 12 inches, so the vapor sits where the shoulders of the clothes are.
 - One on each shelf, at the back, behind the folded stack rather than on top of it.
 - One per drawer, in a cloth pouch.
-- One in each storage box of off-season wool, which is where the damage usually happens.
+- One in each storage box of off-season wool, which is where the damage usually happens. The [under-bed winter boxes](/blog/under-bed-winter-clothes-storage-boxes/) need the same one-block-per-bin rule.
 
 Keep the block out of direct contact with light fabric. The vapor is what works; the oil can leave a mark on a white blouse or an untreated silk scarf. A small cotton pouch solves it.
 
@@ -106,7 +106,7 @@ Cedar will not fix this, and neither will a stronger-smelling block. The order i
 4. Vacuum the closet, including the rod, the shelf edges, the corners, and the floor seam. Eggs sit in lint, not only in fabric.
 5. Put the cedar in after the cleanout, as a barrier against the next generation.
 
-If you find live larvae or repeated holes after that, add pheromone traps to monitor and consider a professional treatment. Cedar is not the tool for an active infestation.
+If you find live larvae or repeated holes after that, add pheromone traps to monitor and consider a professional treatment. Cedar is not the tool for an active infestation. If the wool itself is past saving, the [20-20 rule](/blog/20-20-decluttering-rule-explained/) prices the replacement before you buy more blocks.
 
 ## The smell is not the proof
 

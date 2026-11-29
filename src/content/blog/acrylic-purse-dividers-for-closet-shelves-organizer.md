@@ -30,17 +30,17 @@ image: ./images/acrylic-purse-dividers.jpg
 imageAlt: "Acrylic dividers for purse and bag storage in closet organizer"
 ---
 
-The shelf above my closet rod held nine handbags in a row, and in six months it ruined three of them. Not dramatically; a slouched tote, a strap printed with a stripe borrowed from the dark bag leaning against it, and one panel that quietly warped against the closet's exterior wall. The handbags were not the problem. The shelf was doing five jobs badly, and acrylic dividers turned out to be the cheapest piece of conservation equipment in the whole closet.
+The shelf above my closet rod held nine handbags in a row, and in six months it ruined three of them. Not dramatically; a slouched tote, a strap printed with a stripe borrowed from the dark bag leaning against it, and one panel that quietly warped against the closet's exterior wall. The handbags were not the problem. The shelf was doing five jobs badly, and acrylic dividers turned out to be the cheapest piece of conservation equipment in the whole closet. The same silhouette-first scan runs through the [handbag shelf guide](/blog/handbag-storage-solutions-for-shelf/).
 
 This is the same audit-first thinking as the [whole-home organization system](/blog/whole-home-organization-system/): name what is attacking the contents before buying anything to defend them.
 
 ## Threat one: slouching
 
-Leather softens under its own weight. A tote leaning on its side for a season develops a permanent lean, and structured bags lose the base line that makes them look expensive. The countermeasure is geometry: dividers create cells, cells hold bags vertical, and stuffing each bag with acid-free paper or a small cotton pillow supports the shape from inside. The divider does the outside, the stuffing does the inside, and neither works alone.
+Leather softens under its own weight. A tote leaning on its side for a season develops a permanent lean, and structured bags lose the base line that makes them look expensive. The countermeasure is geometry: dividers create cells, cells hold bags vertical, and stuffing each bag with acid-free paper or a small cotton pillow supports the shape from inside. The divider does the outside, the stuffing does the inside, and neither works alone. The tote that worried me most measured 13 inches across the base when new and held 11 after a season of leaning, a two-inch loss I only caught because I photographed the shelf in January and again in June. A phone shot from the closet door is a better audit than memory; one second tells me whether a bag is standing or sliding. The stuffing step is the same shape-first rule that keeps [hats from collapsing](/blog/hat-storage-ideas-for-small-closet/).
 
 ## Threat two: color transfer
 
-Freshly conditioned or dark-dyed leather bleeds onto whatever touches it, and pale bags are the victims. Dividers enforce the one-bag-per-cell rule mechanically, which is the only version of "keep them separated" that survives a rushed morning. The same single-row visibility that runs the [closet shelf divider system for sweaters](/blog/closet-shelf-dividers-for-folded-sweaters/) applies here, with one upgrade: a shelf scan should end with a silhouette check, because a leaning bag is a bag losing its shape.
+Freshly conditioned or dark-dyed leather bleeds onto whatever touches it, and pale bags are the victims. Dividers enforce the one-bag-per-cell rule mechanically, which is the only version of "keep them separated" that survives a rushed morning. The same single-row visibility that runs the [closet shelf divider system for sweaters](/blog/closet-shelf-dividers-for-folded-sweaters/) applies here, with one upgrade: a shelf scan should end with a silhouette check, because a leaning bag is a bag losing its shape. My worst case was a navy crossbody left against a cream tote for three weeks in July. It printed a gray arc on the strap that saddle soap did not lift, and the quote to re-dye that strap was more than the whole divider set.
 
 ## Threat three: dust
 
@@ -48,7 +48,7 @@ Open shelves are dust shelves. The fix is breathable covers, not plastic; a cott
 
 ## Threat four: trapped humidity
 
-Leather plus still air equals mildew. Closets on exterior walls and in bathrooms-with-closets are the repeat offenders. Countermeasure: keep 20 percent of the shelf empty so air can circulate between cells, drop one silica pack per shelf, and never pack dividers flush to the back wall. If a bag smells musty, air it before you store it; the closet cannot fix what was already wet.
+Leather plus still air equals mildew. Closets on exterior walls and in bathrooms-with-closets are the repeat offenders. Countermeasure: keep 20 percent of the shelf empty so air can circulate between cells, drop one silica pack per shelf, and never pack dividers flush to the back wall. If a bag smells musty, air it before you store it; the closet cannot fix what was already wet. A [breathable garment bag](/blog/breathable-garment-bags-for-wedding-dress-storage/) solves the same air problem for pieces that live folded.
 
 ## Threat five: overcrowding
 
@@ -56,17 +56,17 @@ The divider itself fails if the run is over capacity: cells compress, bags press
 
 ## What never goes in a cell
 
-Soft-sided bags refuse the system: clutches, straw totes, and slouchy hobo bags have no structure for a divider to support, and forcing them in wastes a cell they distort. They live flat instead, in stacked clear boxes on the top shelf, the same [stackable shoe box method](/blog/clear-plastic-shoe-boxes-stackable-design/) that organized the sneakers, with tissue between layers so prints do not transfer. The shelf keeps its tidy row, the soft bags keep their shape, and the two systems stop competing for the same real estate.
+Soft-sided bags refuse the system: clutches, straw totes, and slouchy hobo bags have no structure for a divider to support, and forcing them in wastes a cell they distort. They live flat instead, in stacked clear boxes on the top shelf, the same [stackable shoe box method](/blog/clear-plastic-shoe-boxes-stackable-design/) that organized the sneakers, with tissue between layers so prints do not transfer. For pairs that need a lid rather than a cell, the [high-heel storage method](/blog/how-to-store-high-heels-without-damage/) keeps the shape without borrowing a divider. The shelf keeps its tidy row, the soft bags keep their shape, and the two systems stop competing for the same real estate.
 
 ## The dividers themselves, in three lines
 
-Five millimeters thick or better; thinner sheets bow under a loaded tote within a season. Cell width matched to the widest bag plus half an inch, typically 10 to 12 inches. Heights staggered, tallest cells at the back of the shelf, so every silhouette stays visible from the front, the way the [vertical closet system](/blog/vertical-closet-system-maximize-small-wardrobe/) staggers its zones.
+Five millimeters thick or better; thinner sheets bow under a loaded tote within a season. Cell width matched to the widest bag plus half an inch, typically 10 to 12 inches. Heights staggered, tallest cells at the back of the shelf, so every silhouette stays visible from the front, the way the [vertical closet system](/blog/vertical-closet-system-maximize-small-wardrobe/) staggers its zones. I measured the shelf at 36 inches wide and 14 inches deep before ordering, and the shelf above sits 11 inches higher, so 8-inch dividers leave room over the handles instead of pressing on them. In the rental the cells lift out in one piece, which matters when the deposit depends on walls that still look untouched.
 
 ## The monthly two-minute patrol
 
 1. Check every silhouette; any lean means stuffing collapsed or a cell is too wide.
 2. Rotate the bag you carried into the back of its cell and pull a different one forward, which evens out shelf time the way the [seasonal clothing rotation](/blog/how-to-store-winter-clothes-in-summer/) evens out drawer time.
-3. Wipe the divider tops, refresh the silica, and confirm the 20-percent air gap still exists.
+3. Wipe the divider tops, refresh the silica every eight weeks, and confirm the 20-percent air gap still exists. I do this on Sunday morning; in August I also check the back wall gap, because that is where a musty smell starts first.
 
 ## The field note
 

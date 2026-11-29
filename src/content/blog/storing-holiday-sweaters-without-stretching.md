@@ -38,7 +38,7 @@ image: ./images/storing-holiday-sweaters-without-stretching.png
 imageAlt: "Woman holding a patterned holiday sweater on a padded hanger beside a stack of folded winter sweaters"
 ---
 
-The sweater had been on a wire hanger since December, and by the following November the shoulders had two peaks that would not iron out. It was a heavy Fair Isle knit, the kind that weighs close to a pound, and the hanger was sixteen inches wide against a nineteen inch shoulder. Gravity did the rest.
+The sweater had been on a wire hanger since December, and by the following November the shoulders had two peaks that would not iron out. It was a heavy Fair Isle knit, the kind that weighs close to a pound, and the hanger was sixteen inches wide against a nineteen inch shoulder. Gravity did the rest. The [colour-order rail](/blog/hanging-clothes-organization-by-color-guide/) made the wire hanger problem harder to miss.
 
 Holiday sweaters are the worst case for this because of the calendar. Most sweaters get worn and rewashed within a season. A snowflake pullover gets worn for six weeks and then sits for ten months, which means the storage decision is a long-term decision, not a temporary one. Fold or hang is not a style question. It is a question about what a knit does under its own weight for three hundred days.
 
@@ -77,7 +77,7 @@ The trade is clear. Hanging wins on access and creasing, and loses on the two th
 
 ## When hanging is the better call
 
-There are real cases. A thin cashmere or merino cardigan with a structured shoulder can hang for a week without harm. A sweater you are airing after wear should hang, because a folded damp knit grows mildew in the fold. And if the closet has no shelf at all, a padded hanger is better than a pile on a chair.
+There are real cases. A thin cashmere or merino cardigan with a structured shoulder can hang for a week without harm. A sweater you are airing after wear should hang, because a folded damp knit grows mildew in the fold. And if the closet has no shelf at all, a padded hanger is better than a pile on a chair. The [hoodie folding guide](/blog/how-to-fold-hoodies-to-save-space/) uses the same no-hanger argument for heavy knits.
 
 If you do hang, use a padded hanger that matches the shoulder width, and never hang a wet knit. The [heavy-coat hanger](/blog/best-space-saving-hangers-for-heavy-coats/) logic applies to the width, but a coat hanger is too rigid for a knit. The padded version distributes weight instead of concentrating it.
 
@@ -91,15 +91,15 @@ The standard fold works for a solid color and fails for intarsia. A Fair Isle or
 4. Slide a sheet of acid-free tissue into each fold.
 5. Stack no more than four high, and put the heaviest at the bottom.
 
-For beaded or sequined holiday sweaters, skip the fold entirely. Roll the sweater around a tissue core, or store it flat in a single layer with tissue between it and anything hard. The [shelf divider approach](/blog/closet-shelf-dividers-for-folded-sweaters/) keeps a short stack from collapsing into a pile, and a [mesh divider box](/blog/wardrobe-clothes-organizer-with-mesh-dividers/) keeps the stack upright on a high shelf.
+For beaded or sequined holiday sweaters, skip the fold entirely. Roll the sweater around a tissue core, or store it flat in a single layer with tissue between it and anything hard. The [shelf divider approach](/blog/closet-shelf-dividers-for-folded-sweaters/) keeps a short stack from collapsing into a pile, and a [mesh divider box](/blog/wardrobe-clothes-organizer-with-mesh-dividers/) keeps the stack upright on a high shelf. The [linen closet method](/blog/linen-closet-folding-and-organization-hacks/) uses the same short-stack rule for soft goods.
 
 ## Ten months is the real problem
 
-The stretch is visible. The moth damage is not, until you pull the sweater out in November and find three holes under the arm.
+The stretch is visible. The moth damage is not, until you pull the sweater out in November and find three holes under the arm. The [scarves and hats guide](/blog/best-scarf-organizer-hanger-for-closet/) keeps other wool in the same breathable zone.
 
-Holiday sweaters are usually wool or a wool blend, and wool is protein. Moths eat protein, and they prefer the collar, cuffs, and underarms where body oil collects. Wash before storage, dry fully, then freeze for 48 hours if you have seen a moth anywhere in the closet. Cedar repels adults but does not kill larvae, which is the same limit the [cashmere care routine](/blog/how-to-wash-and-store-cashmere-sweaters/) runs into.
+Holiday sweaters are usually wool or a wool blend, and wool is protein. Moths eat protein, and they prefer the collar, cuffs, and underarms where body oil collects. Wash before storage, dry fully, then freeze for 48 hours if you have seen a moth anywhere in the closet. Cedar repels adults but does not kill larvae, which is the same limit the [cashmere care routine](/blog/how-to-wash-and-store-cashmere-sweaters/) runs into. The [cedar block guide](/blog/cedar-blocks-for-closet-moth-protection/) explains the sanding schedule that keeps the scent layer alive.
 
-Store in a breathable box, not a vacuum bag. Compression crushes the loft and the pattern, and a sealed bag holds any moisture in. Label the box, put it high, and set a reminder to check it in March, which is the same rhythm as the [seasonal rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/) and the [winter-to-summer swap](/blog/how-to-store-winter-clothes-in-summer/).
+Store in a breathable box, not a vacuum bag. Compression crushes the loft and the pattern, and a sealed bag holds any moisture in. Label the box, put it high, and set a reminder to check it in March, which is the same rhythm as the [seasonal rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/) and the [winter-to-summer swap](/blog/how-to-store-winter-clothes-in-summer/). The [breathable fabric bins](/blog/collapsible-storage-bins-with-lids-fabric-stackable/) are what the box becomes in my closet, and the [flat under-bed boxes](/blog/under-bed-winter-clothes-storage-boxes/) take the same stack when the shelf runs out.
 
 ## What I do now
 

@@ -1,109 +1,118 @@
 ---
-title: "Zulay Kitchen: The Name, the Family and the Products"
-description: "Zulay Kitchen is a family-owned US brand named after a mother. Here is what the company says about itself and which product groups it actually sells."
-pubDate: "2026-11-30T09:00:00-06:00"
+title: "One-In, One-Out Rules for Small Kitchen Gadgets"
+description: "A measured one-in, one-out system for a small kitchen: a gadget counter, drawer capacity, release criteria and a three-month review that holds."
+pubDate: "2026-11-10T09:00:00-06:00"
 category: "Kitchen"
-subcategory: "Cabinets"
+subcategory: "Pantry"
 tags: ["kitchen-organization", "storage-solutions", "decluttering"]
-keywords: ["zulay kitchen", "what is zulay kitchen", "what products does zulay kitchen sell", "Zulay Kitchen milk frother", "Zulay Kitchen brand"]
+keywords: ["one in one out kitchen gadgets", "small kitchen gadget declutter", "gadget counter", "drawer capacity limit", "three month review"]
 takeaways:
-  - "Zulay Kitchen is named after the co-founder's mother, who grew up in poverty in Venezuela."
-  - "The company describes itself as a family-owned business selling practical, affordable kitchen gadgets."
-  - "Its catalogue centres on milk frothers, coffee tools, citrus juicers, utensils and small baking supplies."
-  - "The site states that it currently ships only within the United States."
+  - "One-in, one-out works only when capacity is a number. Two 20 cell drawers hold 40 cells, and I stop at 32 filled."
+  - "The counter lives on the inside of the 20.5 inch cabinet door and records item, cell cost and in date."
+  - "A new six cell tool must release six cells, not just one object, or the drawer grows."
+  - "Release criteria are decided before the next purchase: duplicate, 90 days unused, replaced, or no home at the height where you cook."
+  - "A three month review on the first Saturday of the quarter catches what daily tidying hides."
 faq:
-  - question: "What is Zulay Kitchen?"
-    answer: "Zulay Kitchen is a family-owned American brand of kitchen gadgets and small tools. Its About Us page says it is named after Zulay, the mother of co-founder Aaron Cordovez, who grew up in poverty in Venezuela and later brought her children to the United States. The brand sells affordable, practical tools aimed at everyday home cooking rather than professional kitchens."
-  - question: "What products does Zulay Kitchen sell?"
-    answer: "The catalogue is built around milk frothers and coffee tools, citrus juicers and lemon squeezers, general kitchen utensils, cold brew makers, cake decorating supplies and a range of small gadgets. Its site navigation groups products under Kitchenware, Milk Frothers, Gadgets and Coffee Appliances. The exact assortment changes, so the live site is the source of truth."
-  - question: "Who founded Zulay Kitchen?"
-    answer: "The About Us page is signed by Aaron Cordovez, co-founder, who writes that he and his wife created the company. The wife's name is not given on that page. The brand name honours his mother, Zulay, a single mother who worked long hours and still cooked healthy meals for her children."
-  - question: "Where does Zulay Kitchen ship?"
-    answer: "The company's own FAQ states that at the time of writing it only ships within the United States. Overseas delivery times are mentioned on the page, but the current shipping statement restricts orders to the US. Check the site before ordering if you live elsewhere."
-  - question: "Is Zulay Kitchen a physical store?"
-    answer: "It is an online brand. The website is a Shopify storefront with product categories, recipes and kitchen tips. I could not verify any permanent retail location from the official pages, so treat it as an online-only purchase unless the site says otherwise."
+  - question: "Does one-in, one-out work for kitchen gadgets?"
+    answer: "Yes, but by cell count rather than by item count. Trading one gadget for one gadget lets a large item crowd out several small ones. I require the incoming tool to release the same number of 5 by 5 cm cells it occupies."
+  - question: "What should a kitchen gadget counter record?"
+    answer: "Three fields: the name of the tool, how many 5 by 5 cm cells it takes, and the date it came in. Mine is a sheet taped inside a cabinet door that has 20.5 inches of clear width. It takes ten seconds to update and removes any argument about what is in the drawer."
+  - question: "How do I decide which gadgets to release?"
+    answer: "Apply four tests in order: is it a duplicate, has it gone 90 days untouched, has another tool taken over its job, and does it have a home at the height where you actually cook. A yes on any test sends it to the pantry trial bin or out."
+  - question: "How often should I review small kitchen tools?"
+    answer: "Every three months, on the first Saturday of the quarter. I set a 20 minute timer and check the counter dates against the drawer. A quarterly review is short enough to happen and long enough to show a habit."
+  - question: "What about tools I use only for guests or holidays?"
+    answer: "They get one labelled bin on the pantry shelf with a note on the counter. They are exempt from the weekly drawer check but not from the three month review, since a bin that never opens is a drawer in disguise."
+  - question: "Should I count tools that live on the counter?"
+    answer: "Yes. A tool without a drawer cell still takes space and attention. If the counter is full, the one-in, one-out rule applies there too, and the released cell has to be counter space rather than drawer space."
 howTo:
-  - name: "Read the brand story for what it tells you"
-    text: "The family origin explains the product tone: simple tools at low prices, not professional equipment. That context helps you judge whether a listing is aimed at your kitchen."
-  - name: "Check the category, not the pattern"
-    text: "Browse by the job you need done. The brand is strongest in frothing, juicing and small prep tools, so start there rather than in a mixed gadgets page."
-  - name: "Compare the price with the size"
-    text: "A low price is attractive only if the tool earns drawer space. Check dimensions and whether the item replaces something you already own."
-  - name: "Confirm shipping to your address"
-    text: "The site says it ships within the United States only. Verify before building a basket."
-  - name: "Give the new tool one home before it arrives"
-    text: "Decide where it will live. A small gadget without a slot becomes drawer clutter within a fortnight."
+  - name: "Measure and record drawer capacity"
+    text: "Measure the clear interior width and the height from base to rim. My drawers are 52 cm by 12 cm, which is twenty 5 by 5 cm cells each, or forty cells total."
+  - name: "Set the 80 percent ceiling"
+    text: "Stop at 32 filled cells across both drawers. The remaining eight cells absorb purchases and tools returning from the pantry."
+  - name: "Tape the counter inside a cabinet door"
+    text: "Use the 20.5 inch clear door as a clipboard. Write item, cell cost and in date, and update it the same day a tool arrives or leaves."
+  - name: "Charge the incoming tool by cells"
+    text: "A two cell frother releases two cells. A six cell jar releases six. Object for object is not enough in a small kitchen."
+  - name: "Apply the four release tests"
+    text: "Duplicate, 90 days unused, replaced by another tool, or no home at the height where I cook. Any yes means the pantry trial bin or donation."
+  - name: "Hold a three month review"
+    text: "On the first Saturday of the quarter, set 20 minutes, compare the counter with the drawer, and move anything untouched back to the trial bin."
+  - name: "Keep one labelled exception bin"
+    text: "Guest and holiday tools live in a single pantry bin with a label. One bin is a system, three bins are a second drawer."
 featured: false
+draft: false
 ---
 
-The name sounds like an invented brand word until you read the About Us page. Zulay was a person. The company is named after the mother of its co-founder, and the story she is part of explains more about the products than a feature list would.
+By the time I noticed, the two gadget drawers in my 580 square foot apartment held forty one objects in forty cells. It still closed, but only with a nudge at the front, and the nudge had become part of the routine. I am Clara. I had been telling myself that one-in, one-out was a rule I followed, when what I actually followed was a rule about buying: one in, nothing out.
 
-This is a piece about what Zulay Kitchen actually is and what it sells, built from the company's own pages and from what those pages leave out. I am not reviewing individual products or repeating affiliate rankings. I am describing the shop, then asking the question that matters in a small kitchen: does any of this earn a place in the drawer?
+The saying fails in a small kitchen for one reason. It counts objects, and drawer space is measured in area. Trading a two cell whisk for a six cell cold brew jar leaves you three cells over, and you will not notice until the drawer sticks. Here is the version that has held for two years in this kitchen, with a counter, a capacity number, release criteria and a three month review.
 
-## The name belongs to a person
+## Write the capacity number down first
 
-The About Us page opens with a sentence that settles the question. The company is named after Zulay, described there as a dedicated mother who inspired the mission of bringing practical, durable and stylish kitchen gadgets into every home. Further down, the story is signed by Aaron Cordovez, co-founder, who writes that Zulay Kitchen is named after his extraordinary mother.
+The cabinet door next to the stove has a clear opening of 20.5 inches. Inside it, each drawer measures 52 cm across, 12 cm from base to rim and 46 cm front to back. A 5 by 5 cm grid gives ten columns and two rows, or twenty cells per drawer. Two drawers give forty cells.
 
-He says she was raised in poverty in Venezuela and, against the odds, brought her children to live in the United States. As a single mother she worked long hours and still found time to cook healthy meals. He writes that he did not understand the scale of that effort until he had children of his own.
+| Drawer | Clear width | Base to rim | Front to back | Grid | Capacity | Ceiling at 80 percent |
+|---|---|---|---|---|---|---|
+| Top, beside the stove | 52 cm | 12 cm | 46 cm | 10 by 2 cells | 20 cells | 16 filled |
+| Second, under the knife block | 52 cm | 12 cm | 46 cm | 10 by 2 cells | 20 cells | 16 filled |
+| Both together | 104 cm of width | 12 cm each | 46 cm each | 20 by 2 cells | 40 cells | 32 filled |
 
-That origin is not decoration. It tells you what kind of company this is and what it is trying to sell. The tools are framed around family meals, busy weeks and cooking with children, not around restaurant technique. The stated belief is that cooking should be simple, fun and fast so there is more time for the people at the table. If you came looking for a serious brand with an engineering story, this is a different thing.
+I do not fill all forty. The ceiling is thirty two, which is 80 percent. Eight empty cells are the buffer that makes the rule survivable. When a new tool arrives, those cells absorb it while its predecessor leaves, and the drawer never reaches the point where it refuses to shut.
 
-One detail the page does not give is a founding year. It does not name the co-founder's wife, though Aaron writes that the two of them created the business together. I mention those gaps because it is easy to fill them with guesses, and guessing is how a short brand article turns into fiction.
+A full drawer is not a tidy drawer. It is a drawer where the top layer hides the bottom layer and you own things you cannot find. The [pan organizer rack](/blog/best-pan-organizer-rack-for-kitchen-cabinet/) makes the same argument in a cupboard: the organizer is useful because it shows you what you have, not because it adds room.
 
-## What kind of company it is
+## Build a counter that takes ten seconds
 
-The company describes itself as family-owned. It sells through a Shopify storefront, with product pages, recipe posts and a section called Kitchen Tips. The price positioning is clear from the catalogue: inexpensive, everyday tools rather than premium equipment. One of its own blog posts lists a mini milk frother at under six dollars, powered by two AA batteries and made with a stainless steel whisk. That figure may have changed since the post was written, but it gives a fair picture of the range.
+The counter is a sheet of paper taped to the inside of that 20.5 inch cabinet door. It has three columns: item, cell cost, in date. That is all. When a tool comes in, I write it down the same day. When one leaves, I cross it out and write the date beside the line.
 
-A third-party review describes the same positioning, noting that most products sit at an affordable entry level while some higher-end items reach around ninety dollars. That is an outside observation rather than a company claim, and I would treat the live store as the only reliable price source.
+I tried a spreadsheet first and gave up after a month, because opening a laptop to record a spatula is not a habit that survives a Tuesday evening. Paper on the door is in the same place every time I open the drawer, and the drawer is the only place the rule needs to be remembered.
 
-The shipping statement is worth knowing. The site's own FAQ says it currently ships only within the United States. Overseas delivery windows appear elsewhere on the same page, which is a little confusing, but the direct answer restricts orders to the US. If you live elsewhere, check before you spend time on the catalogue.
+The cell cost is the number of 5 by 5 cm squares the tool covers when stored the way I actually store it. The [kitchen shears](/blog/kitchen-shears/) cost one cell. A hand frother costs two. A cold brew jar costs six. The [airtight flour and sugar containers](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) live in the pantry and do not count against these drawers, but they use the same cell arithmetic on their shelf.
 
-## A product map, grouped by the job
+## The release criteria are decided before the next purchase
 
-The catalogue makes more sense when sorted by what you are trying to do, rather than by the order the site displays. These groups come from the store's navigation, homepage text and product listings.
+This is the part people skip. If you wait until a drawer is full to decide what leaves, you will keep the thing you just bought and remove something you forgot you owned. I wrote the tests on the back of the counter sheet:
 
-**Coffee and drinks.** Milk frothers are the flagship category. The site sells handheld battery models and rechargeable versions, and a separate coffee appliances section covers related tools. Cold brew makers appear too, usually as a jar with a lid and a spout. This is where the brand is most recognisable, and many people first encounter Zulay through a frother.
+| Test | Question | Action if yes |
+|---|---|---|
+| Duplicate | Do I own another tool that does this job? | Keep the better one, release the other |
+| 90 day gap | Has it gone 90 days untouched? | Move to the pantry trial bin |
+| Replaced | Has a newer tool taken over completely? | Release the older item |
+| No home | Is there no spot at the height where I cook? | Pantry bin or donation |
 
-**Juicing and citrus.** Manual juicers and lemon squeezers are a visible group. The storefront shows a citrus juicer with a handle, and the homepage names lemon squeezers among its core products. These are simple hand tools, and they suit the brand's low-price, high-use idea better than almost anything else it sells.
+The order matters. Duplicate first, because duplicates are the largest source of waste in a small kitchen. I had three spatulas and four measuring spoons, and no amount of tidying changed the fact that they were doing one job each in several places.
 
-**Everyday prep.** General kitchen utensils form a broad category: spoons, spatulas, whisks, tongs and the teak wood utensil sets that appear on the homepage. Heavy-duty kitchen scissors are listed among the gadgets. These are the items most likely to be bought as a set, and also the most likely to duplicate what is already in a drawer.
+A yes on the 90 day test does not mean the bin. It means the pantry trial bin, which is one labelled box on a shelf. The [small pantry cabinet ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) show how much a single bin can change in an apartment kitchen, and a [printed label](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/) means the person looking for the citrus juicer knows to look there.
 
-**Baking.** Cake decorating supplies, including pastry bags and piping tips, have their own product pages. This fits the family story, since baking with children is one of the scenes the brand uses to describe itself.
+## One in, one out is charged by cells
 
-**Small gadgets and home.** The wider catalogue includes items such as grill thermometers and plates, which sit under home and dining rather than pure prep. The store also publishes recipes, so the site is part shop and part content library.
+When a new tool comes home, I work out its cell cost first. Then I find releases of the same total. A two cell frother means two one cell tools leave, or one two cell tool. A six cell jar means six cells come out, which in my drawer usually means the jar replaces an old jug and three duplicates.
 
-A useful caution: category sizes vary. One third-party review notes that some product groups contain only four or five items. That is not a criticism, but it means the brand is a set of focused ranges rather than a full kitchen supplier. You will not find every tool there.
+Object for object looks fair and is not. This is why the rule fails so often in practice. The [kitchen bin guide](/blog/kitchen-bin-size-small-kitchen/) explains the same mismatch with containers: a bin that looks similar on the shelf can hold twice as much, and the label on the outside does not tell you.
 
-## What the low prices do and do not tell you
+The replacement still has to earn its place. I give a new tool and the item it replaces two weeks side by side. If I keep reaching for the old one, the new one is not a replacement and both cannot stay. The [20/20 rule](/blog/20-20-decluttering-rule-explained/) is a good second opinion on those awkward cases, because the question it asks is about use rather than about potential.
 
-A six-dollar frother is a tempting object. It is also a useful reminder that price and frequency are different questions. A cheap tool used every morning is a good purchase. A cheap tool used twice and then pushed to the back of a drawer is the most expensive thing in the kitchen, because it cost money and space.
+## The three month review catches what tidying hides
 
-The brand's own language leans on durability and thoughtful design. I cannot verify those claims from the pages alone, and I would not repeat them as facts. What can be said is that the catalogue is positioned as affordable and practical, and that the company ties its products to ordinary family cooking. Whether a specific item lasts depends on the item, and reviews of individual products should be read with the usual care about who wrote them and why.
+On the first Saturday of March, June, September and December, I set a 20 minute timer and go through the counter line by line. I check each in date against the drawer. Anything older than 90 days that has not moved goes back to the trial bin. Anything in the trial bin that has not been opened in another three months leaves for donation.
 
-There is a second issue with inexpensive tools in a small room. They are easy to acquire and hard to remove. A set of twelve utensils costs little, but it occupies the same drawer as the six you already own. The [twenty-minute rule](/blog/20-20-decluttering-rule-explained/) is a reasonable filter here: if a new tool does not replace or clearly outperform something in the drawer, it does not come in.
+The review is quarterly because monthly is too often to see a pattern and yearly is too late to stop one. I have caught a bread machine attachment I had not used in a year, a second set of measuring cups and a citrus juicer that only appeared when people came over. None of them were dramatic decisions. All of them were taking cells.
 
-## Who should shop here, and who should not
+If the drawer is over the thirty two cell ceiling at review time, I remove the difference before doing anything else. It is easier to decide what leaves when the counter shows a date next to every object. The [decluttering guide for overwhelmed days](/blog/how-to-start-decluttering-when-overwhelmed/) is useful if the pile feels bigger than it is, since it starts with one object at a time rather than a whole room.
 
-This brand makes sense for someone setting up a first kitchen on a tight budget, for a household that wants a few simple tools without a premium price, and for anyone who needs a specific small item such as a handheld frother or a lemon squeezer and does not want to hunt through a large retailer.
+## Where released tools actually go
 
-It makes less sense for a serious cook who already owns good tools, for someone outside the United States given the current shipping limit, and for anyone trying to buy a complete kitchen from one brand. The catalogue is a collection of useful small things, not a full system. The [kitchen hub](/kitchen/) takes the opposite approach, sorting a room by zone rather than by product type, and that is often the more useful way to decide what is missing.
+Most go to a donation box in the hall, which leaves the flat on the next trip past the collection point. Broken tools are recycled if the material allows it. Nothing goes back into a different kitchen cupboard, because a tool moved to the [deep cabinet](/blog/how-to-organize-deep-kitchen-cabinets/) is a tool you will never see again. That is not storage, it is postponement.
 
-If your actual problem is that the counter is full, no gadget will help. The [small pantry ideas](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) and the [cabinet zone guide](/kitchen/cabinets/) deal with that problem at the level it belongs. A new tool added to a disorganised room simply gives the clutter another shape.
+Bulky items that stay get a vertical home. Baking sheets stand in a [rack](/blog/kitchen-baking-sheet-organizer-rack-vertical-cabinet/) rather than lying flat, because flat sheets took the whole base of a cupboard. The corner cupboard holds one labelled bin of reserve items, and the [lazy Susan guide](/blog/corner-kitchen-cabinet-storage-ideas-lazy-susan/) explains why that spot is better for a reserve than for anything you need while cooking.
 
-## The drawer test before you buy
+Guests and holidays get one exception. A single bin on the pantry shelf holds the good serving spoon and the cake nozzle, with a note on the counter. The bin is exempt from the weekly check but not from the three month review, because a box that never opens is only a drawer with a lid. If the only home available is a lower cupboard, a [pull out shelf](/blog/diy-pull-out-shelves-for-kitchen-cabinets/) makes the contents visible without kneeling, which is the whole point of a home.
 
-Here is the habit I use with any small gadget, regardless of brand. Before ordering, name the exact place it will live. If you cannot name a slot, shelf or bin, you are not buying a tool. You are buying a future clearing-up session.
+## Why the rule is worth the paper
 
-Then ask what it replaces. A milk frother might replace a whisk and a jar, or it might sit beside them, which is the same mistake I made with a gadget that ended up in the [deep cabinet](/blog/how-to-organize-deep-kitchen-cabinets/) instead of on the counter. A citrus juicer might replace the habit of squeezing lemons by hand, which is a real gain if you make dressings constantly. A utensil set rarely replaces anything, because you already own utensils. This is why the sets look so good in a basket and so annoying six months later. The [cabinet zone guide](/kitchen/cabinets/) is a better way to work out what the drawer actually lacks before a shopping trip.
+One-in, one-out is not about owning less. It is about making every object justify the space it occupies, and doing that when it arrives rather than six months later. In a 580 square foot apartment, the space is the scarce resource, not the money.
 
-Size matters in a way that product photographs hide. A frother with a stand needs counter space. A cold brew jar needs a shelf at the right height. A pastry bag set needs somewhere that will not crush the tips. The [pull-out shelf guide](/blog/diy-pull-out-shelves-for-kitchen-cabinets/) is useful if the only home is a deep lower cupboard, and the [clear container guide](/blog/best-clear-plastic-bins-for-fridge-storage/) makes the same argument about visibility in the fridge.
+The [cabinet zone page](/kitchen/cabinets/) is where I decided which tools belong at the stove and which belong near the sink, and the [whole home system](/blog/whole-home-organization-system/) applies the same capacity number to the rest of the flat. The [storage solutions tag](/tags/storage-solutions/) has the inserts that keep a grid in shape, and the [kitchen organization tag](/tags/kitchen-organization/) has the smaller decisions behind this one.
 
-If you are buying for someone else, the drawer test becomes harder. A gift can be wonderful and still be a burden. The [decluttering guide for overwhelmed days](/blog/how-to-start-decluttering-when-overwhelmed/) starts from the idea that every object asks for attention. A small kitchen asks for more attention than most.
-
-## Why this brand gets searched
-
-People search for Zulay Kitchen because a frother appeared in a video or a kitchen tool turned up in a recommendation list, and they want to know whether the name stands for a real company. It does. The About Us page gives a clear family story, the store has real product categories, and the brand has been around long enough for the story to be repeated in other places. The [whole-home organization guide](/blog/whole-home-organization-system/) is a reminder that a brand story and a useful purchase are not the same thing.
-
-The useful part of that story is the intent behind the products: tools for ordinary cooking, at prices that do not make people hesitate. The part to ignore is any assumption that a warm origin automatically means a good product. The name explains why the company exists. It does not tell you whether the one item you want is worth the space.
-
-So the practical answer to "what does it sell" is a short list: frothers and coffee tools, citrus juicers, utensils, small baking supplies and a handful of gadgets. The practical answer to "should I buy" is a question about your own kitchen. Name the slot first. Then order. The [kitchen organization tag](/tags/kitchen-organization/) gathers the storage side of that decision if the drawer is already full.
+The drawer closed on the day I finished the first sort. It has closed every day since, with no nudge at the front, and the counter on the door is the only reason.

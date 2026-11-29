@@ -21,13 +21,28 @@ faq:
     answer: "At the back of the coldest shelf, around 37掳F, not in the door. The door is the warmest zone of the fridge and swings toward 40掳F or higher every time it opens, no matter how good the milk looks displayed there."
   - question: "How do I keep an aesthetic fridge organized long-term?"
     answer: "A 15-minute weekly reset before the grocery run: check bins, pull anything dying, wipe one shelf, and restock the drink station. The look survives on rhythm, not on perpetual perfection."
+howTo:
+  - name: "Measure shelf depth and width"
+    text: "Measure back to front and left to right, subtract about an inch for a working gap, and photograph the tape in frame before you shop."
+  - name: "Audit what actually accumulates"
+    text: "For one week note what rolls, hides, leaks and lives in the door, then size the bin order to those counts rather than a symmetric set."
+  - name: "Buy bins in two sizes, not two dozen"
+    text: "Choose the 12 by 6 workhorse and the 12 by 9 deep bin in one design language, checking any shelf divider before ordering."
+  - name: "Set the drink station and the labels"
+    text: "Put one pitcher on the top shelf with a bin of drink-adjacent items, and label bin fronts with stable categories only."
+  - name: "Respect the temperature zones"
+    text: "Keep dairy and raw meat at the back of the cold shelves and condiments in the door, then check with a five-dollar thermometer that the back reads under 40."
+  - name: "Load the groceries in ten minutes"
+    text: "Counter first, new behind old, broken packaging into a bin immediately, and everything else lands in the gap you left on the middle shelf."
+  - name: "Run the fifteen-minute weekly reset"
+    text: "Before the grocery run, pull dying food, wipe the worst shelf, refill the pitcher, re-rank heights and plan what gets eaten first."
 featured: false
 draft: false
 image: ./images/aesthetic-fridge-organization.jpg
 imageAlt: "Organized refrigerator with clear bins and aesthetic organization"
 ---
 
-The viral fridge video is a very specific genre: shelves of clear bins in ranked heights, a glass pitcher of citrus water glowing under the LED, labels in a single tasteful font, and here's the part the video doesn't show you, the two hours it took to stage. The good news is that the look is cheap and sturdy: a system you can run every day instead of staging once for the camera.
+The viral fridge video is a very specific genre: shelves of clear bins in ranked heights, a glass pitcher of citrus water glowing under the LED, labels in a single tasteful font, and here's the part the video doesn't show you, the two hours it took to stage. The good news is that the look is cheap and sturdy: a system you can run every day instead of staging once for the camera. The [fridge section](/kitchen/fridge/) collects the room-level version of these rules; this post stays with the shelves.
 
 I rebuilt my fridge this way two years ago and it has survived weeknight cooking, a household that loses track of leftovers, and one legendary berry season. Here's the system, layer by layer, including the places where the aesthetic and the actual food disagree, and which one wins. If you want the rules that connect this room to the rest of the house, the [whole-home organization system](/blog/whole-home-organization-system/) starts with the same measurements and ends with a maintenance rhythm.
 
@@ -50,9 +65,9 @@ The bins are the foundation, so buy them against your shelves, not against the v
 - Deep bin: 12 ▶9 ▶5 inches. Same 12-inch width, taller for yogurt tubs, sauce jars, meal-prep boxes.
 - Long bin: 12 ▶15 ▶3 inches. One per shelf for the full-length runs, condiment packets, herbs, flat items.
 
-That's it. Six to ten bins total, two or three sizes, one brand or one clear design language. The 12-inch width is the trick: it means every bin in the fridge fits every shelf the same way, and no bin ever hides the one behind it.
+That's it. Six to ten bins total, two or three sizes, one brand or one clear design language. The [clear fridge bin review](/blog/best-clear-plastic-bins-for-fridge-storage/) argues the same depth-first case with a different set of bins. The 12-inch width is the trick: it means every bin in the fridge fits every shelf the same way, and no bin ever hides the one behind it.
 
-What goes in them, honestly: things that roll, things that hide, and things that leak. Loose fruit, snack packets, cheese wedges, and anything bagged. What stays out of bins, and this matters. Is anything with its own expiration clock that you need to see face-out: leftovers, dairy, raw meat on its own shelf.
+What goes in them, honestly: things that roll, things that hide, and things that leak. Loose fruit, snack packets, cheese wedges, and anything bagged. What stays out of bins, and this matters. Is anything with its own expiration clock that you need to see face-out: leftovers, dairy, raw meat on its own shelf. The [milk placement rule](/blog/where-to-store-milk-in-refrigerator-for-freshness/) explains why the door loses that argument.
 
 The waste argument is real, by the way. Food gets thrown out because it's invisible; the bin system makes every category visible from three feet away. My berry casualty rate dropped from "mystery liquid every two weeks" to roughly one pack per season, purely because the berries are now standing at attention instead of hiding behind the celery.
 
@@ -75,7 +90,7 @@ Bins should be sized to categories, not the other way around. One week before bu
 - Leakers: defrosting meat, cut fruit, the sauce that always weeps. Deep bins plus a one-shelf quarantine zone.
 - Floaters: condiments and drinks. These live on the door and never needed a bin at all.
 
-Count roughly how many items live in each category and size the bin order to that. My audit found I needed six workhorse bins and one deep bin, not the symmetric ten-bin set the videos suggested. The audit saved about $25 and a return trip.
+Count roughly how many items live in each category and size the bin order to that. My audit found I needed six workhorse bins and one deep bin, not the symmetric ten-bin set the videos suggested. The audit saved about $25 and a return trip. The [small pantry caddy method](/blog/small-pantry-cabinet-organization-hacks-for-apartment/) sorts by behavior before bins too.
 
 ## Layer 2: the drink station
 
@@ -91,7 +106,7 @@ Fill recipes that earn their pitcher space, roughly in order of how often they g
 
 Labels are the layer that separates "organized" from "aesthetic," and the layer most likely to be overdone.
 
-The system that works: one label style, applied to bin fronts only, naming categories not contents. "Snacks," "Cheese," "Breakfast," "Veggies," categories survive rotation; "Strawberries 6/2" does not. A $10 label maker in one font beats a sheet of forty decorative stickers, because the uniformity principle applies to text too.
+The system that works: one label style, applied to bin fronts only, naming categories not contents. "Snacks," "Cheese," "Breakfast," "Veggies," categories survive rotation; "Strawberries 6/2" does not. A $10 label maker in one font beats a sheet of forty decorative stickers, because the uniformity principle applies to text too, the same rule behind the [pantry jar labels](/blog/how-to-label-pantry-jars-custom-vinyl-stickers/).
 
 Where I skip labels: the fridge door (condiments are self-identifying), the pitcher (it's obviously water), and anything in the freezer. Freezer labels go on tape so they survive the frost cycle, and the aesthetic ends at the freezer door, because pretending otherwise costs you relabeling every three months.
 
@@ -139,7 +154,7 @@ Once the system exists, these are the details that push it from "tidy" to "that 
 
 Everything in the zones section is verifiable for the price of a $5 fridge thermometer, and ten minutes of checking will tell you more about your food's lifespan than any bin ever will.
 
-Place the thermometer on the back of the middle shelf, close the door, and check after two hours. The safe band is 33 to 40掳F, and the food-danger zone starts at 40. The USDA's guidance is blunt about perishables spending more than two cumulative hours up there. If your back-shelf reading is above 40, adjust the dial one setting colder and re-check the next day, because the dial numbers are not temperatures. they're vibes, and the thermometer is the translator.
+Place the thermometer on the back of the middle shelf, close the door, and check after two hours. The safe band is 33 to 40掳F, and the food-danger zone starts at 40. The USDA's guidance is blunt about perishables spending more than two cumulative hours up there. If your back-shelf reading is above 40, adjust the dial one setting colder and re-check the next day, because the dial numbers are not temperatures. they're vibes, and the thermometer is the translator, the same measurement-first move as the [coil cleaning checklist](/blog/how-to-clean-refrigerator-coils-step-by-step/).
 
 Then audit the other zones: the door will typically read 4 to 8 degrees warmer than the back wall, and the top shelf a couple of degrees warmer than the bottom. Those two numbers confirm the zone map, and they're the honest justification for why the milk lives at the back while the aesthetic display lives in the door.
 
@@ -152,7 +167,7 @@ The viral fridge is always in late spring, somehow. A real fridge changes with t
 - Berry season (May to July): the workhorse bins multiply, one per berry type, washed and dried before loading, and the weekly reset grows a ten-minute berry triage. This is the season that proves the transparency thesis: visible berries get eaten; hidden berries become science.
 - Summer: the drink station doubles, two pitchers, one citrus one herbal, and the door gives its top row entirely to drinks. Guests think you hired someone.
 - Holiday leftovers (November to December): the leftovers bin overflows by design, so promote the bottom shelf to a second leftovers zone and stack by meal. The label says "Eat first" and means it.
-- January: the great bin purge. Wipe every bin, declutter one category, and the system resets to baseline in under an hour.
+- January: the great bin purge. Wipe every bin, declutter one category, and the system resets to baseline in under an hour. The [20-20 decluttering rule](/blog/20-20-decluttering-rule-explained/) is the shorter version of that purge.
 
 The aesthetic holds through all four seasons precisely because it's built on categories and gaps rather than a fixed inventory, and the shelves change tenants while the architecture doesn't move.
 
@@ -160,7 +175,7 @@ The aesthetic holds through all four seasons precisely because it's built on cat
 
 The system extends past the fridge door, with two modifications and one boundary. Use stackable clear bins per category, frozen fruit, proteins, bread, the ice-pop graveyard, but label in permanent marker on tape, because frost eats adhesive labels in a season. The boundary: the freezer is a mineshaft, not a display. Chest-deep stacking and opacity are fine, because nobody photographs a freezer, and pretending it needs the same negative space costs you capacity you'll actually use.
 
-One bin rule does carry over: categories, not contents. "Proteins" survives rotation; "Chicken thighs 3/14" becomes a lie within the week.
+One bin rule does carry over: categories, not contents. "Proteins" survives rotation; "Chicken thighs 3/14" becomes a lie within the week. The [airtight container comparison](/blog/best-airtight-food-storage-containers-for-flour-and-sugar/) draws the same line between sealing for freshness and sealing for display.
 
 ## The household reality: kids, roommates, and the snack question
 
@@ -208,7 +223,7 @@ The videos imply a $300 haul. The real numbers for a standard 24-inch-wide fridg
 | Shelf liner (optional) | 1 roll | $4▶ |
 | Total | | $40▶0 |
 
-Start with four workhorse bins and the pitcher, about $30, and live with it for two weeks before buying anything else. You'll discover your fridge's actual habits (what rolls, what leaks, what disappears) and buy the second round against reality instead of against the video.
+Start with four workhorse bins and the pitcher, about $30, and live with it for two weeks before buying anything else. The [small-kitchen bin sizing guide](/blog/kitchen-bin-size-small-kitchen/) makes the same buy-less-first argument. You'll discover your fridge's actual habits (what rolls, what leaks, what disappears) and buy the second round against reality instead of against the video.
 
 ## What I deliberately skipped buying
 

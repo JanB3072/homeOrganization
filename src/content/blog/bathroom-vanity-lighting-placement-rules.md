@@ -22,6 +22,19 @@ faq:
     answer: "It is a compromise, not a disaster. It illuminates from above at a grazing angle, which deepens eye-socket and chin shadows and puts less light on the face per lumen. If wiring exists only above the mirror, pick a bar that throws light downward and forward at a steep angle, or supplement with a plug-in pair of side lights before re-plastering."
   - question: "What rating do bathroom light fittings need?"
     answer: "Anything the shower splash can reach needs a wet-rated fitting; the wider bathroom needs at least damp-rated. Every receptacle near the basin sits on a GFCI-protected circuit, which is a code fact as much as a safety one, and the fan belongs on a switch or timer so it actually runs after the light goes off."
+howTo:
+  - name: "Measure the face-to-glass distance"
+    text: "Stand where you actually wash and note the 20 to 24 inches between your face and the mirror. The face is the target, not the vanity."
+  - name: "Set sconce height and spacing"
+    text: "Mount sources at 60 to 66 inches flanking the glass so the light crosses the face near square-on instead of grazing from overhead."
+  - name: "Do the lux arithmetic before buying"
+    text: "Two 800-lumen bulbs at 50 centimetres, after shade and angle losses, land around 400 lux on the face. Budget the shade before you count the bulbs."
+  - name: "Build three layers"
+    text: "Aim for 400 to 500 lux at the face for tasks, 150 to 200 for the room, and a 20 to 50 lux warm strip or a dimmer that reaches low enough."
+  - name: "Check the reflected field with a phone"
+    text: "Photograph your face under task light alone from where you stand. Deep sockets mean the sources drifted too high or sit where the mirror can see them."
+  - name: "Match the dimmer, ratings and upkeep"
+    text: "Pair the dimmer with the LED, use damp-rated fittings and GFCI near the basin, and wipe the shades quarterly as output drifts downward."
 image: ./images/bathroom-vanity-lighting-placement-rules.jpg
 imageAlt: "Bathroom Vanity Lighting Placement Rules, Worked Out From the Light That Reaches Your Face"
 featured: false
@@ -29,7 +42,7 @@ draft: false
 ---
 
 
-Lighting guides for vanities all converge on the same conclusions: sconces beside the mirror at around eye height, 3000 K, CRI 90 and up, a dimmer if you can. All true, all repeated, and almost none of them show the working. The conclusions come from photometry, the arithmetic of how light actually travels, and once that arithmetic is on the table, the rules stop being taste and become consequences. They also start bending usefully for rooms that do not match the assumed layout, which is where most real bathrooms live.
+Lighting guides for vanities all converge on the same conclusions: sconces beside the mirror at around eye height, 3000 K, CRI 90 and up, a dimmer if you can. All true, all repeated, and almost none of them show the working. The conclusions come from photometry, the arithmetic of how light actually travels, and once that arithmetic is on the table, the rules stop being taste and become consequences. They also start bending usefully for rooms that do not match the assumed layout, which is where most real bathrooms live. The [minimalist vanity setup](/blog/modern-minimalist-bathroom-vanity-setup/) shows how much surface a good light lets you leave empty.
 
 ## Two laws and a face
 
@@ -43,7 +56,7 @@ Run one concrete number to show the difference. An 800-lumen LED bulb radiating 
 
 ## The three layers, with their numbers
 
-Because the face's job changes across the day, one light level serves all of them badly, and the fix is layers, each with its own target.
+Because the face's job changes across the day, one light level serves all of them badly, and the fix is layers, each with its own target. The [makeup drawer timing notes](/blog/bathroom-drawer-dividers-for-makeup/) are a reminder that the face work starts at 7 a.m., not in a showroom.
 
 | Layer | Target at the face | Source | Job |
 |---|---|---|---|
@@ -51,11 +64,11 @@ Because the face's job changes across the day, one light level serves all of the
 | Ambient | 150-200 lux | Ceiling or wall washers | Moving around, cleaning, general use |
 | Night | 20-50 lux, warm or amber | Low strip, nightlight, dimmed sconces | Not waking fully at 3 a.m. |
 
-The task number is the one the arithmetic above produces. Ambient sits lower than instinct suggests; a bathroom bright enough to feel cheery at 9 a.m. is glare territory at 6 a.m., and 150 to 200 lux keeps the room navigable without weaponising the mirror. The night layer is the one most renovations skip and the one people miss most: at 3 a.m., the choice is not between darkness and 2,000 lumens, it is a 20-lux warm strip near the floor or the wall base that gets a body in and out without the full wake-up that bright overhead light guarantees. On a dimmer, the task layer can double as the night layer if the dimmer actually reaches low enough, which leads to the electrical half of this subject.
+The task number is the one the arithmetic above produces. Ambient sits lower than instinct suggests; a bathroom bright enough to feel cheery at 9 a.m. is glare territory at 6 a.m., and 150 to 200 lux keeps the room navigable without weaponising the mirror. The night layer is the one most renovations skip and the one people miss most: at 3 a.m., the choice is not between darkness and 2,000 lumens, it is a 20-lux warm strip near the floor or the wall base that gets a body in and out without the full wake-up that bright overhead light guarantees. On a dimmer, the task layer can double as the night layer if the dimmer actually reaches low enough, which leads to the electrical half of this subject. Small vanities with [built-in storage](/blog/small-bathroom-vanity-with-built-in-storage/) have the same constraint: a night strip has to fit where the bottles do not.
 
 ## Where the light hardware actually goes
 
-With the physics set, the mounting questions become short. Sconce centres at 60 to 66 inches, flanking the mirror with the glass edge a few inches away so the source is visible to the face but not glaring down the sightline. If the room takes one light instead of two, a single sconce on the side of the dominant user, wall side usually, beats any overhead option. Vertical LED strips or edge-lit mirrors integrate the same geometry into the glass, and a well-made one measures its output in the task band; the selection criteria for those, CRI and colour, are worked through in the [vanity table guide](/blog/best-makeup-vanity-table-with-lights-storage/), so here it is enough to say that the geometry of an edge-lit mirror is the geometry of two sconces flattened into the glass, and the same 400-lux target applies.
+With the physics set, the mounting questions become short. Sconce centres at 60 to 66 inches, flanking the mirror with the glass edge a few inches away so the source is visible to the face but not glaring down the sightline. If the room takes one light instead of two, a single sconce on the side of the dominant user, wall side usually, beats any overhead option. Vertical LED strips or edge-lit mirrors integrate the same geometry into the glass, and a well-made one measures its output in the task band; the selection criteria for those, CRI and colour, are worked through in the [vanity table guide](/blog/best-makeup-vanity-table-with-lights-storage/), so here it is enough to say that the geometry of an edge-lit mirror is the geometry of two sconces flattened into the glass, and the same 400-lux target applies. The [wood wall organizer](/blog/diy-bathroom-wall-organizer-wood/) belongs on the opposite wall, so it never sits in the reflected field.
 
 A light bar above the mirror is the layout most houses arrive with, because the builder put one electrical box up there and everything followed. It fails the incidence test but not hopelessly: bars that angle their output downward and forward, rather than spraying the wall, put meaningfully more light on the face, and the shadow penalty shrinks as the bar moves closer to the glass and lower toward the top of it. Before re-plastering walls to move boxes, a plug-in pair of uplights or side lamps on the counter edges, or a mirror with integrated side light, recovers most of the benefit for the cost of an outlet, which the [counter guide](/blog/bathroom-counter-clutter-solutions/) already covers from the receptacle side.
 
@@ -75,7 +88,7 @@ The same method, run on a real layout, shows where the standard advice bends. Ta
 
 The textbook answer, four sconces flanking both mirrors, needs two new boxes per side, which on a tiled wall is a re-tiling conversation. The honest compromise that the arithmetic supports: two sconces at the outer edges of the pair, at 60 to 66 inches and about 26 to 30 inches from each basin's centre, plus one shared light between the mirrors, which the box behind the glass line can feed without new circuits. Each user then has a near-square side source on the wall side, the centre light fills the inner side's shadow at a slightly steeper but workable angle, and the facial illuminance lands in the mid-300s of lux, short of textbook but comfortably usable. What does not work in this layout, and the calculation is what shows it rather than taste, is keeping the original single bar above the mirrors and hoping: grazing incidence plus distance puts both users under 100 effective lux no matter how bright the bar.
 
-The remaining gap closes with the cheapest move in the whole subject, which is letting each user's side source do double duty and adding an edge-lit mirror later if the makeup standard is strict. Lighting admits incremental fixes in a way that tiling never does, which is a decent argument for solving the geometry first and the fixture budget second.
+The remaining gap closes with the cheapest move in the whole subject, which is letting each user's side source do double duty and adding an edge-lit mirror later if the makeup standard is strict. Lighting admits incremental fixes in a way that tiling never does, which is a decent argument for solving the geometry first and the fixture budget second. A [vanity makeover on a budget](/blog/diy-bathroom-vanity-makeover-on-a-budget/) can add the plug-in pair without touching the boxes.
 
 The layout also deserves one check that costs a phone: after the fixtures go in, photograph the face in the mirror under task light alone, from where you actually stand. Shadows read in a photo more honestly than they do live, because the eye adapts and forgives in a way the sensor does not. Deep sockets or a dark jaw in the picture mean the sources drifted too high or too far back, and nudging the bulbs an inch down the wall, or switching a flat-glass shade for one that throws forward, moves more light onto the face than any bulb swap will.
 
@@ -85,13 +98,13 @@ Placement rules get all the attention, and half the real-world failures are elec
 
 Switch placement is a layout decision that outlives every fixture. The switch belongs inside the door, reachable without stepping into the splash zone, and where a room serves two users, splitting the mirror task circuit from the ambient circuit is the cheapest upgrade that survives every argument about brightness. The fan deserves its own switch or a timer, because a fan wired to the light goes off the moment the light does, and the humidity control that protects the cabinets, the mirrors and the stone runs on a 20-minute tail, as the [floating vanity guide](/blog/how-to-style-a-floating-vanity/) argues from the cabinetry side.
 
-Ratings close the loop: damp-rated fittings anywhere the general bathroom humidity lives, wet-rated only where spray lands directly. And the whole room's circuits sit behind GFCI protection as a matter of both code and the arithmetic of wet hands and metal taps, which the counter post covers from the outlet side.
+Ratings close the loop: damp-rated fittings anywhere the general bathroom humidity lives, wet-rated only where spray lands directly. And the whole room's circuits sit behind GFCI protection as a matter of both code and the arithmetic of wet hands and metal taps, which the counter post covers from the outlet side. The [under-sink plan](/blog/how-to-organize-under-bathroom-sink/) treats that same zone as humid territory.
 
 One last electrical fact that placement guides skip: the 400-lux plan has a half-life. LEDs fade before they die, drifting down toward 70 percent of their initial output over the years the box calls their lifetime, and in a bathroom the diffusers collect a film of dust and soap mist that another 10 to 20 percent quietly absorbs. The mirror task that measured 450 lux on install day can be at 300 within three or four years with nothing broken, which explains the slow feeling that the bathroom "seems darker than it used to be". A quarterly wipe of the shades, and a note of the install date on the inside of the cabinet, turn that drift from a mystery into a schedule.
 
 ## Renters, and the no-wiring versions
 
-Nothing above requires an electrician in a rental. Plug-in sconces hung on the wall beside the mirror, battery strip lights with adhesive mounts, and rechargeable bar lights inside a mirror cabinet reproduce the side-light geometry with an outlet and a hook. The honest limits: battery strips dim fast near end of charge, adhesive mounts in a steamy room share the fate of every suction cup, and a plug hanging beside a basin wants a drip loop so water runs off the cord, not into the socket. Imperfect, reversible, and geometrically correct beats a perfect install in a house you do not own.
+Nothing above requires an electrician in a rental. Plug-in sconces hung on the wall beside the mirror, battery strip lights with adhesive mounts, and rechargeable bar lights inside a mirror cabinet reproduce the side-light geometry with an outlet and a hook. The honest limits: battery strips dim fast near end of charge, adhesive mounts in a steamy room share the fate of every suction cup, and a plug hanging beside a basin wants a drip loop so water runs off the cord, not into the socket. Imperfect, reversible, and geometrically correct beats a perfect install in a house you do not own. The [over-the-toilet storage](/blog/over-the-toilet-storage-ideas/) leaves the wall beside the mirror free for a hook and a plug-in sconce.
 
 The light is also the last consumer of the [counter's display logic](/blog/vanity-top-makeup-organizer-ideas/): whatever sits in the back row lives under the heat of the nearest source, which is one more argument for sconces on the wall instead of lamps among the bottles.
 

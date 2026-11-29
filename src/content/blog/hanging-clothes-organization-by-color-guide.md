@@ -1,7 +1,7 @@
 ---
 title: "Hanging Clothes Organization by Color Guide: Where the Wheel Breaks"
 description: "Create a visually stunning wardrobe with our hanging clothes organization by color guide. Tips from professional organizers."
-pubDate: "2026-11-29T09:30:00-06:00"
+pubDate: "2026-11-27T09:30:00-06:00"
 category: "Closet"
 subcategory: "Clothing"
 tags: ["closet", "color-organization", "hanging-clothes", "wardrobe", "small-space"]
@@ -92,7 +92,7 @@ A colour block reads as a block because the shoulders line up. Mixed hangers bre
 | Plastic tube | 35 mm | about 32 |
 | Wooden, wide shoulder | 40 mm | about 30 |
 
-The difference is not only capacity. A 40 mm wooden hanger pushes the garment behind it back by 28 mm relative to a flocked one, so shoulders stagger, and a staggered shoulder line erases the gradient at a glance. The [hanger question for heavy coats](/blog/best-space-saving-hangers-for-heavy-coats/) is the same arithmetic at a different load, and the answer there is also to standardise depth rather than to buy more rail.
+The difference is not only capacity. A 40 mm wooden hanger pushes the garment behind it back by 28 mm relative to a flocked one, so shoulders stagger, and a staggered shoulder line erases the gradient at a glance. The [hanger question for heavy coats](/blog/best-space-saving-hangers-for-heavy-coats/) is the same arithmetic at a different load, and the answer there is also to standardise depth rather than to buy more rail, which a [rod extender](/blog/closet-rod-extender-for-short-hanging-clothes/) only appears to solve.
 
 ## The insertion cost is what kills the system
 
@@ -113,12 +113,12 @@ Type has to win over colour, which is the part the [capsule layout](/blog/capsul
 
 The order that held for me: coats, dresses, shirts, trousers, each block running light to dark, neutrals at the start of each block. It costs four blocks of colour order instead of one continuous gradient, and it survives a rushed morning.
 
-The non-hanging items follow the same logic. Jeans folded by wash and weight rather than shade, per the [jeans shelf method](/blog/how-to-organize-jeans-on-closet-shelves/), belts on the door rail behind the [tie rack](/blog/hanging-tie-rack-for-closet-door/), bags upright on the shelf above in [acrylic cells](/blog/handbag-storage-solutions-for-shelf/). The [vertical closet layout](/blog/vertical-closet-system-maximize-small-wardrobe/) decides how much rail you actually get, which decides whether colour blocks are possible at all.
+The non-hanging items follow the same logic. Jeans folded by wash and weight rather than shade, per the [jeans shelf method](/blog/how-to-organize-jeans-on-closet-shelves/), cashmere folded the way the [cashmere care guide](/blog/how-to-wash-and-store-cashmere-sweaters/) recommends, scarves on a [scarf hanger](/blog/best-scarf-organizer-hanger-for-closet/), belts on the door rail behind the [tie rack](/blog/hanging-tie-rack-for-closet-door/), bags upright on the shelf above in [acrylic cells](/blog/handbag-storage-solutions-for-shelf/). The [vertical closet layout](/blog/vertical-closet-system-maximize-small-wardrobe/) decides how much rail you actually get, which decides whether colour blocks are possible at all.
 
 ## What survived, one year on
 
 The rainbow rail did not survive. The four block version did, with two adjustments.
 
-Neutrals moved to the front of each block, not the front of the rail, because that is where the eye starts. And the light-to-dark direction flipped after I moved the dresser, because the door now opens the other way and the reaching hand enters from the other side. When the [winter rotation](/blog/how-to-store-winter-clothes-in-summer/) swaps the rail twice a year, the blocks come back in the same order, which is the only reason it still works.
+Neutrals moved to the front of each block, not the front of the rail, because that is where the eye starts. And the light-to-dark direction flipped after I moved the dresser, because the door now opens the other way and the reaching hand enters from the other side. When the [winter rotation](/blog/how-to-store-winter-clothes-in-summer/) swaps the rail twice a year, following the [seasonal rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/), the blocks come back in the same order, which is the only reason it still works.
 
 The rail is not photograph-perfect. There is a thumb width of empty space at the end of the shirt block, and two garments waiting there for the weekly pass. That slack is the difference between a system still running and one abandoned in March, and it is the only part of this guide I would defend in an argument. The [larger closet plan](/blog/whole-home-organization-system/) makes the same point at house scale: a system needs empty space or it is just a tidier pile.

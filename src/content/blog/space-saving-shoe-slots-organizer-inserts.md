@@ -56,7 +56,7 @@ The honest number is roughly double for flat shoes, and about one and a half tim
 - Low sneakers, 4 to 5 inches tall: one pair per slot, two tiers, so a 36 inch shelf goes from four pairs to eight or nine.
 - Running shoes, 5 to 6 inches: one pair per slot if the shelf is 13 inches or taller, otherwise the top tier scrapes.
 
-If you already use a [clear shoe box wall](/blog/clear-plastic-shoe-boxes-stackable-design/), an insert is the cheaper version of the same idea. If you have a door, the [large-pocket door organizer](/blog/over-the-door-shoe-organizer-large-pockets/) does a similar job without touching the shelf. If you have a walk-in, a [DIY shoe rack](/blog/diy-shoe-rack-for-walk-in-closet/) adds upright tiers that fit taller shoes.
+If you already use a [clear shoe box wall](/blog/clear-plastic-shoe-boxes-stackable-design/), an insert is the cheaper version of the same idea. If you have a door, the [large-pocket door organizer](/blog/over-the-door-shoe-organizer-large-pockets/) does a similar job without touching the shelf. If you have a walk-in, a [DIY shoe rack](/blog/diy-shoe-rack-for-walk-in-closet/) adds upright tiers that fit taller shoes. The [cubby grid](/blog/shoe-cubby-organizer-for-walk-in-wardrobe/) is the built version of the same one-pair-per-opening rule.
 
 ## The measurement that decides it
 
@@ -86,7 +86,7 @@ The rule: insert height plus shoe height plus one inch must be less than the cle
 | 24 in wide, 10 in high | 2 to 3 pairs | 4 to 5 pairs | 2 inserts, one tier |
 | Wire shelf, any width | 3 to 4 pairs | 6 to 8 pairs | 4 inserts plus a liner |
 
-Wire shelves need a solid liner first, or the insert feet slip between the wires. That is the same reason [shelf dividers for folded sweaters](/blog/closet-shelf-dividers-for-folded-sweaters/) work better on a flat surface than on bare wire.
+Wire shelves need a solid liner first, or the insert feet slip between the wires. That is the same reason [shelf dividers for folded sweaters](/blog/closet-shelf-dividers-for-folded-sweaters/) work better on a flat surface than on bare wire. The [small-closet shoe plan](/blog/how-to-organize-shoes-in-a-small-closet-entryway/) starts from the same count before it buys anything.
 
 ## Where the inserts fail
 
@@ -95,7 +95,7 @@ The doubling claim has four leaks.
 - **Heels slide.** A heeled shoe sits at an angle and creeps forward every time you pull it. A strip of non-slip mat under the insert fixes it, but it is not included.
 - **Boots do not fit.** Anything over 6 inches tall turns the slot into a tripod and topples. Boots belong upright, which the [leather boot storage guide](/blog/how-to-store-leather-boots-in-closet/) handles.
 - **Wide sneakers jam.** A chunky sole at 4.5 inches wide will not slide into a 4 inch slot. Measure the widest part, not the length.
-- **Dust lands on the exposed shoe.** The top tier is open to the air, and under a shelf it collects a visible film in a month. A closed box avoids this, and the [wheeled under-bed box](/blog/under-bed-shoe-storage-organizer-with-wheels/) is the alternative for overflow pairs.
+- **Dust lands on the exposed shoe.** The top tier is open to the air, and under a shelf it collects a visible film in a month. A closed box avoids this, and the [wheeled under-bed box](/blog/under-bed-shoe-storage-organizer-with-wheels/) is the alternative for overflow pairs. A [hidden shoe bench](/blog/hidden-shoe-storage-bench-for-mudroom/) serves the same overflow job by the door.
 
 ## Install in the right order
 
@@ -106,7 +106,7 @@ The doubling claim has four leaks.
 5. Put the flats and sandals on top, since they are the lightest and the easiest to grab.
 6. Leave one slot empty per tier so the row can breathe and you can pull without a domino.
 
-Then sort the rest by season, the same swap the [rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/) makes quick, and move anything off-season out of the closet entirely. Fewer pairs in, more pairs visible.
+Then sort the rest by season, the same swap the [rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/) makes quick, and move anything off-season out of the closet entirely. The [capsule count](/blog/capsule-wardrobe-closet-layout-design/) sets how many pairs earn a slot at all. Fewer pairs in, more pairs visible.
 
 ## Six months later
 

@@ -1,7 +1,7 @@
 ---
 title: "How to Hang Dresses in a Short Closet"
 description: "How to hang dresses in a short closet is a double-hanger drape, so a 58-inch gown clears a 45-inch rail instead of dragging the floor."
-pubDate: "2026-11-30T09:30:00-06:00"
+pubDate: "2026-11-25T09:30:00-06:00"
 category: "Closet"
 subcategory: "Clothing"
 tags: ["closet", "long-dresses", "formal-storage", "hanging-clothes", "small-space"]

@@ -39,9 +39,9 @@ image: ./images/declutter-move.jpg
 imageAlt: "Decluttering and packing before moving house"
 ---
 
-How to declutter before moving is a freight bill, and it is the whole of moving organization before a single box is taped. Long-distance movers charge roughly $0.50 to $1.00 per pound, and local crews charge by the hour. Expired pantry goods, dead cables, and clothes kept "just in case" all ride along. An unplanned household can move 500 to 1,000 pounds it never needed to box. At those rates that is $250 to $1,000 spent moving decisions that were already made.
+How to declutter before moving is a freight bill, and it is the whole of moving organization before a single box is taped. Long-distance movers charge roughly $0.50 to $1.00 per pound, and local crews charge by the hour. Expired pantry goods, dead cables, and clothes kept "just in case" all ride along. An unplanned household can move 500 to 1,000 pounds it never needed to box. At those rates that is $250 to $1,000 spent moving decisions that were already made, which is the whole argument of the [what-to-throw-away guide](/blog/what-to-throw-away-when-moving-house/).
 
-This countdown is from three moves of my own and two I did with friends: six weeks, four boxes, and a sell-versus-donate line so a $12 lamp does not eat a Saturday. The same habit with no truck date is the [Swedish death cleaning method](/blog/swedish-death-cleaning-method-checklist/). The [whole-home organization system](/blog/whole-home-organization-system/) puts this phase at weeks 3 and 4 of a 12-week plan.
+This countdown is from three moves of my own and two I did with friends: six weeks, four boxes, and a sell-versus-donate line so a $12 lamp does not eat a Saturday. The same habit with no truck date is the [Swedish death cleaning method](/blog/swedish-death-cleaning-method-checklist/), and the [start-decluttering guide](/blog/how-to-start-decluttering-when-overwhelmed/) is for when the pile feels too big to touch. The [whole-home organization system](/blog/whole-home-organization-system/) puts this phase at weeks 3 and 4 of a 12-week plan.
 
 ## The 6-week countdown checklist
 
@@ -65,12 +65,12 @@ Work the phases in order. Each phase is a checklist you can finish in one or two
 
 - [ ] Hard exit date. Whatever hasn't sold by today drops to Donate. A lingering Sell box converts to a Move box by inertia, and inertia is what you're paying to ship.
 - [ ] Drop the Donate load this week, on a route you already drive. Repeat trips beat one heroic car-overloading session.
-- [ ] Start the packing order with what you won't need for three weeks: books, off-season clothes, decor.
+- [ ] Start the packing order with what you won't need for three weeks: books, off-season clothes, decor, the same pile the [winter storage guide](/blog/how-to-store-winter-clothes-in-summer/) handles at home.
 
 ### One week out, kitchen, bathroom, and the survival kit
 
-- [ ] Kitchen purge. Expired pantry (check the dates you've never checked), duplicate utensils, the takeout-condiment drawer, unitaskers. Freeze what you'll eat this week; the rest of the pantry travels open-box or not at all.
-- [ ] Bathroom purge. Opened toiletries (they leak and they're cheap to replace), expired sunscreen and medications per your pharmacy's disposal guidance, the third hairbrush.
+- [ ] Kitchen purge. Expired pantry (check the dates you've never checked), duplicate utensils, the takeout-condiment drawer, unitaskers, most of which I first found via the [deep cabinet guide](/blog/how-to-organize-deep-kitchen-cabinets/). Freeze what you'll eat this week; the rest of the pantry travels open-box or not at all.
+- [ ] Bathroom purge. Opened toiletries (they leak and they're cheap to replace), expired sunscreen and medications per your pharmacy's disposal guidance, the third hairbrush, the same first step as the [under-sink reset](/blog/how-to-organize-under-bathroom-sink/).
 - [ ] Pack the "open me first" box per person: toilet paper, phone chargers, a towel, sheets, coffee setup, two days of clothes. Label it like your sanity depends on it, because on night one it does.
 - [ ] Eyes-level sweep of daily zones. Everything visible in the bathroom, kitchen, and bedroom gets a four-box decision, and this is where the last 100 pounds hide.
 
@@ -110,13 +110,13 @@ And one boundary: no holds, no deliveries, no "I'll come Saturday" without a pho
 
 The countdown covers when; these are the per-room what that eats the most weight:
 
-Bedroom/closet. The one-year test on clothes, then the fit test. If it didn't fit at your current weight. It won't fit after the move either. Shoes by wear, not by hope. Old towels and linens are pure dead freight; donate the lot and buy two fresh sets at the new place.
+Bedroom/closet. The one-year test on clothes, then the fit test, with the [20-20 rule](/blog/20-20-decluttering-rule-explained/) as a faster version when the closet is the bottleneck. If it didn't fit at your current weight. It won't fit after the move either. Shoes by wear, not by hope, and the [hoodie folding method](/blog/how-to-fold-hoodies-to-save-space/) is worth using on anything bulky that survives the cut. Old towels and linens are pure dead freight; donate the lot and buy two fresh sets at the new place.
 
 Home office. Shred stack, dead cables and chargers (keep a small labeled bag of genuinely current ones), pens that died in the drawer, and every manual for an appliance you no longer own. Paper and cables weigh more than they look, and one office drawer system typically yields 20 to 40 pounds.
 
 Kitchen. Unitaskers (the avocado slicer, the panini press), duplicates, expired pantry, the mystery Tupperware without a lid. Keep the daily rotation; box the Thanksgiving-only gear into clearly labeled bins.
 
-Garage. The tool double-list (everything you own twice), dried-up paint and chemicals via local disposal, sports equipment past its season of relevance, and the "project car parts" that have outlived the project.
+Garage. The tool double-list (everything you own twice), dried-up paint and chemicals via local disposal, sports equipment past its season of relevance, and the "project car parts" that have outlived the project; the [garage bin guide](/blog/best-plastic-storage-bins-for-garage-clothes-storage/) covers what survives a season out there.
 
 Living room. Media you no longer play (DVDs, old consoles), books you won't reread (the one-in-one-out rule applies per shelf), and decor that belongs to the old apartment's wall colors, not to you.
 
@@ -153,7 +153,7 @@ Track the countdown on one note, and it turns an emotional project into a paid o
 - Sale proceeds: $340 from furniture and gear that cleared the hourly line, minus one weekend of marketplace logistics.
 - Donation receipt: documented at fair-market value for tax season.
 
-Total: the declutter weeks paid for about a third of the entire move, and the unpack at the new place took two days instead of five, because nothing arrived that needed a decision. No packing hack comes close to that return.
+Total: the declutter weeks paid for about a third of the entire move, and the unpack at the new place took two days instead of five, because nothing arrived that needed a decision. No packing hack comes close to that return, which is why the [packing tips guide](/blog/moving-packing-tips-and-tricks-organization/) starts with the purge.
 
 ## Worked example, the two-bedroom, six-week run
 
@@ -165,7 +165,7 @@ To make the countdown concrete, here's the actual calendar from my last move:
 - Final week: kitchen and bathroom purges, open-me-first boxes built, daily-zone sweep.
 - Moving day: 40-minute final sweep found one trash bag and two donate items; paperwork box rode in the car.
 
-Six sessions total. Most of them 90 minutes. That's the real shape of the work, not a heroic weekend, just the countdown executed on schedule.
+Six sessions total. Most of them 90 minutes, the same block size the [seasonal rotation checklist](/blog/seasonal-closet-rotation-checklist-printable/) uses. That's the real shape of the work, not a heroic weekend, just the countdown executed on schedule.
 
 ## Let the countdown decide
 
