@@ -101,6 +101,16 @@ sitemap 只给 `/blog/<slug>/` 写 `lastmod`，取 `updatedDate || pubDate`，�
 
 Cloudflare Workers Static Assets 同时托管 `dist/` 和 `worker.js`：构建命令 `npm run build`，部署命令 `npx wrangler deploy`。`SiteStatsStore` Durable Object 首次部署时由 Cloudflare 自动创建，无需手工建 KV/D1；统计页在 `/stats/`，将访问分为家庭网络、代理/VPN、其他网络访客、搜索蜘蛛和其他疑似蜘蛛五类，接口为 `/api/track` 与 `/api/stats`。`public/_headers` 提供 HSTS、CSP 等响应头，`public/robots.txt` 指向 `/sitemap.xml`。若仓库仍通过 Cloudflare Pages Git 集成部署，需要改用 Workers Builds，否则新增的统计接口不会生效。
 
+## 统计分类密钥
+
+代理/VPN 分类使用 proxycheck.io 免费额度。建议注册免费 key 后配置 Worker secret：
+
+```bash
+npx wrangler secret put PROXYCHECK_KEY
+```
+
+免费 key 为 1000 次/天，未配置 key 为 100 次/天。分类结果按 IP 哈希缓存在 Durable Object 中，代理/VPN 缓存 1 小时，其他结果缓存 6 小时，缓存命中不消耗额度。接口失败时回退本地 ASN 规则。
+
 ## 联系
 
 hello@organizingsmall.com

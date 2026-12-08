@@ -107,11 +107,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2>统计口径说明</h2>
       <ul>
         <li>访问被分为家庭网络、代理/VPN、其他网络访客、搜索蜘蛛和其他疑似蜘蛛五类，分开统计。</li>
-        <li>家庭网络根据 Cloudflare 返回的 ASN 与运营商信息推测；VPN 和代理单独归入代理/VPN，云服务器归入其他网络访客。</li>
+        <li>家庭网络、代理/VPN 和其他网络访客根据 IP 情报服务和 Cloudflare ASN 信息判断。</li>
+        <li>代理/VPN 使用 proxycheck.io 免费额度，结果按 IP 哈希缓存；接口失败时回退本地 ASN 规则。</li>
         <li>搜索蜘蛛按已知搜索引擎 User-Agent 识别；其他爬虫、抓取工具和预取请求归入其他疑似蜘蛛。</li>
         <li>PV 统计每次页面加载。</li>
         <li>UV 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
         <li>独立 IP 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
+        <li>免费额度为有 key 每天 1000 次、无 key 每天 100 次，缓存命中不消耗额度。</li>
         <li>数据从统计功能部署当天开始累计；早期数据统一归为家庭网络，早期其他网络数据无法回溯拆分代理。</li>
       </ul>
     </section>

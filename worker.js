@@ -67,12 +67,7 @@ function classifyRequest(request) {
   const userAgent = request.headers.get('user-agent') || '';
   if (SPIDER_PATTERN.test(userAgent)) return 'spider';
   if (SUSPECT_PATTERN.test(userAgent)) return 'suspect';
-
-  const organization = String(request.cf?.asOrganization || '');
-  const asn = request.cf?.asn ? String(request.cf.asn) : '';
-  const network = `${organization} ${asn}`;
-  if (asn === '13335' || PROXY_PATTERN.test(network)) return 'proxy';
-  return NON_HOME_PATTERN.test(network) ? 'other' : 'home';
+  return 'home';
 }
 
 async function hashIp(salt, ip) {
@@ -91,6 +86,7 @@ async function hashIp(salt, ip) {
 export class SiteStatsStore extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
+    this.env = env;
     this.sql = ctx.storage.sql;
     this.ready = null;
   }
@@ -149,6 +145,11 @@ export class SiteStatsStore extends DurableObject {
             ip TEXT NOT NULL,
             PRIMARY KEY (day, ip)
           );
+          CREATE TABLE IF NOT EXISTS stats_ip_classes (
+            ip_hash TEXT PRIMARY KEY,
+            category TEXT NOT NULL,
+            expires_at INTEGER NOT NULL
+          );
         `);
 
         const dailyColumns = this.columns('stats_daily');
@@ -201,6 +202,58 @@ export class SiteStatsStore extends DurableObject {
       });
     }
     return this.ready;
+  }
+
+  async classifyNetwork(ip, organization, asn) {
+    await this.ensureReady();
+
+    const heuristic = () => {
+      const network = `${organization || ''} ${asn || ''}`;
+      if (asn === '13335' || PROXY_PATTERN.test(network)) return 'proxy';
+      return NON_HOME_PATTERN.test(network) ? 'other' : 'home';
+    };
+
+    if (!ip) return heuristic();
+
+    const salt = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'ip_salt'").one().value;
+    const ipHash = await hashIp(salt, ip);
+    const now = Date.now();
+    const cached = this.sql
+      .exec('SELECT category, expires_at FROM stats_ip_classes WHERE ip_hash = ?', ipHash)
+      .toArray()[0];
+    if (cached && cached.expires_at > now) return cached.category;
+
+    try {
+      const key = this.env.PROXYCHECK_KEY ? `?key=${encodeURIComponent(this.env.PROXYCHECK_KEY)}` : '';
+      const response = await fetch(`https://proxycheck.io/v3/${encodeURIComponent(ip)}${key}`, {
+        headers: { Accept: 'application/json' },
+      });
+      if (!response.ok) return heuristic();
+
+      const payload = await response.json();
+      if (payload.status !== 'ok') return heuristic();
+
+      const entry = payload[ip] || Object.values(payload).find((item) => item && typeof item === 'object' && item.detections);
+      const detections = entry?.detections || {};
+      const networkType = entry?.network?.type || '';
+
+      let category = 'home';
+      if (detections.vpn || detections.proxy || detections.tor || detections.anonymous) category = 'proxy';
+      else if (detections.scraper) category = 'suspect';
+      else if (detections.hosting || /hosting|data center|datacenter/i.test(networkType)) category = 'other';
+
+      const ttl = category === 'proxy' || category === 'suspect' ? 60 * 60 * 1000 : 6 * 60 * 60 * 1000;
+      this.sql.exec(
+        `INSERT INTO stats_ip_classes (ip_hash, category, expires_at) VALUES (?, ?, ?)
+         ON CONFLICT(ip_hash) DO UPDATE SET category = excluded.category, expires_at = excluded.expires_at`,
+        ipHash,
+        category,
+        now + ttl
+      );
+      return category;
+    } catch {
+      return heuristic();
+    }
   }
 
   async record({ day, path, visitorId, ip, category }) {
@@ -416,7 +469,7 @@ export default {
         return json({ ok: false }, 400);
       }
 
-      const category = classifyRequest(request);
+      const uaCategory = classifyRequest(request);
       const cookies = parseCookies(request.headers.get('cookie'));
       let visitorId = cookies[VISITOR_COOKIE];
       if (!isValidVisitorId(visitorId)) visitorId = crypto.randomUUID();
@@ -427,6 +480,15 @@ export default {
         '';
 
       const stub = env.SITE_STATS.getByName('global');
+      let category = uaCategory;
+      if (category === 'home' || category === 'other' || category === 'proxy') {
+        category = await stub.classifyNetwork(
+          ip,
+          request.cf?.asOrganization || '',
+          request.cf?.asn ? String(request.cf.asn) : ''
+        );
+      }
+
       await stub.record({
         day: utcDay(),
         path,
