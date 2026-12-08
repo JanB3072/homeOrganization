@@ -1,20 +1,23 @@
 import { DurableObject } from 'cloudflare:workers';
 
 const VISITOR_COOKIE = 'os_vid';
-const CATEGORIES = ['home', 'other', 'spider', 'suspect'];
+const CATEGORIES = ['home', 'proxy', 'other', 'spider', 'suspect'];
 const CATEGORY_PV_COLUMN = {
   home: 'home_pv',
+  proxy: 'proxy_pv',
   other: 'other_pv',
   spider: 'spider_pv',
   suspect: 'suspect_pv',
 };
-const ALL_PV_COLUMNS = ['normal_pv', 'home_pv', 'other_pv', 'spider_pv', 'suspect_pv'];
+const ALL_PV_COLUMNS = ['normal_pv', 'home_pv', 'proxy_pv', 'other_pv', 'spider_pv', 'suspect_pv'];
 const SPIDER_PATTERN =
   /(googlebot|bingbot|baiduspider|360spider|sogou|yandexbot|duckduckbot|applebot|slurp|petalbot|bytespider|seznam|naverbot)/i;
 const SUSPECT_PATTERN =
   /(ahrefsbot|semrushbot|mj12bot|dotbot|gptbot|ccbot|claudebot|pinterestbot|facebookexternalhit|twitterbot|linkedinbot|bot|crawler|spider|slurp|preview|monitor|python-requests|curl|wget|headless|lighthouse|fetch)/i;
+const PROXY_PATTERN =
+  /(vpn|proxy|warp|tor network|nordvpn|expressvpn|surfshark|private internet access|cyberghost|protonvpn|tunnelbear|windscribe|mullvad|hide\.me|purevpn|ipvanish|strongvpn|openvpn|ultrasurf|psiphon|v2ray|shadowsocks|anonymiz)/i;
 const NON_HOME_PATTERN =
-  /(amazon|aws|google cloud|microsoft|azure|digitalocean|ovh|hetzner|linode|vultr|cloudflare|oracle|ibm|alibaba|alicloud|tencent|baidu|meta platforms|facebook|fastly|akamai|leaseweb|contabo|scaleway|hostinger|namecheap|dreamhost|hostgator|bluehost|siteground|hosting|datacenter|data center|vps|vpn|proxy|colocation|cdn|server farm)/i;
+  /(amazon|aws|google cloud|microsoft|azure|digitalocean|ovh|hetzner|linode|vultr|cloudflare|oracle|ibm|alibaba|alicloud|tencent|baidu|meta platforms|facebook|fastly|akamai|leaseweb|contabo|scaleway|hostinger|namecheap|dreamhost|hostgator|bluehost|siteground|hosting|datacenter|data center|vps|colocation|cdn|server farm)/i;
 
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
@@ -67,7 +70,9 @@ function classifyRequest(request) {
 
   const organization = String(request.cf?.asOrganization || '');
   const asn = request.cf?.asn ? String(request.cf.asn) : '';
-  return NON_HOME_PATTERN.test(`${organization} ${asn}`) ? 'other' : 'home';
+  const network = `${organization} ${asn}`;
+  if (asn === '13335' || PROXY_PATTERN.test(network)) return 'proxy';
+  return NON_HOME_PATTERN.test(network) ? 'other' : 'home';
 }
 
 async function hashIp(salt, ip) {
@@ -343,7 +348,7 @@ export class SiteStatsStore extends DurableObject {
     const foundDays = new Map(
       this.sql
         .exec(
-          `SELECT day, pv, home_pv, other_pv, spider_pv, suspect_pv, uv, ips
+          `SELECT day, pv, home_pv, proxy_pv, other_pv, spider_pv, suspect_pv, uv, ips
            FROM stats_daily WHERE day BETWEEN ? AND ? ORDER BY day`,
           start30,
           today
@@ -358,6 +363,7 @@ export class SiteStatsStore extends DurableObject {
       daily.push({
         day,
         pv: row.home_pv ?? 0,
+        proxyPv: row.proxy_pv ?? 0,
         otherPv: row.other_pv ?? 0,
         spiderPv: row.spider_pv ?? 0,
         suspectPv: row.suspect_pv ?? 0,
@@ -430,7 +436,7 @@ export default {
       });
 
       const headers =
-        category === 'home' || category === 'other'
+        category === 'home' || category === 'proxy' || category === 'other'
           ? { 'Set-Cookie': `${VISITOR_COOKIE}=${visitorId}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax` }
           : {};
       return json({ ok: true, category }, 200, headers);

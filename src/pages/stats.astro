@@ -66,6 +66,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </thead>
           <tbody id="stats-category-body">
             <tr data-category-row="home"><td>家庭网络（推测）</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr data-category-row="proxy"><td>代理/VPN</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
             <tr data-category-row="other"><td>其他网络访客</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
             <tr data-category-row="spider"><td>搜索蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
             <tr data-category-row="suspect"><td>其他疑似蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
@@ -78,6 +79,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2>近 30 天浏览量</h2>
       <div class="chart-legend" aria-hidden="true">
         <span><i class="legend-dot legend-home"></i>家庭网络（推测）</span>
+        <span><i class="legend-dot legend-proxy"></i>代理/VPN</span>
         <span><i class="legend-dot legend-other"></i>其他网络访客</span>
         <span><i class="legend-dot legend-spider"></i>搜索蜘蛛</span>
         <span><i class="legend-dot legend-suspect"></i>其他疑似蜘蛛</span>
@@ -104,13 +106,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <section class="stats-panel stats-notes">
       <h2>统计口径说明</h2>
       <ul>
-        <li>访问被分为家庭网络、其他网络访客、搜索蜘蛛和其他疑似蜘蛛四类，分开统计。</li>
-        <li>家庭网络根据 Cloudflare 返回的 ASN 与运营商信息推测；VPN、代理和云服务器会归入其他网络访客。</li>
+        <li>访问被分为家庭网络、代理/VPN、其他网络访客、搜索蜘蛛和其他疑似蜘蛛五类，分开统计。</li>
+        <li>家庭网络根据 Cloudflare 返回的 ASN 与运营商信息推测；VPN 和代理单独归入代理/VPN，云服务器归入其他网络访客。</li>
         <li>搜索蜘蛛按已知搜索引擎 User-Agent 识别；其他爬虫、抓取工具和预取请求归入其他疑似蜘蛛。</li>
         <li>PV 统计每次页面加载。</li>
         <li>UV 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
         <li>独立 IP 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
-        <li>数据从统计功能部署当天开始累计；早期数据统一归为家庭网络。</li>
+        <li>数据从统计功能部署当天开始累计；早期数据统一归为家庭网络，早期其他网络数据无法回溯拆分代理。</li>
       </ul>
     </section>
   </section>
@@ -136,7 +138,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   function renderCategories(categories) {
     if (!categories) return;
-    for (const key of ['home', 'other', 'spider', 'suspect']) {
+    for (const key of ['home', 'proxy', 'other', 'spider', 'suspect']) {
       const row = document.querySelector(`[data-category-row="${key}"]`);
       const group = categories[key];
       if (!row) continue;
@@ -153,22 +155,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     if (!chartEl || !Array.isArray(daily)) return;
     const max = Math.max(
       1,
-      ...daily.map((item) => (item.pv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0))
+      ...daily.map((item) => (item.pv || 0) + (item.proxyPv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0))
     );
     const fragment = document.createDocumentFragment();
 
     daily.forEach((item, index) => {
       const column = document.createElement('div');
       column.className = 'chart-column';
-      column.title = `${item.day}：家庭 ${formatter.format(item.pv || 0)} 次，其他网络 ${formatter.format(item.otherPv || 0)} 次，搜索蜘蛛 ${formatter.format(item.spiderPv || 0)} 次，其他疑似蜘蛛 ${formatter.format(item.suspectPv || 0)} 次`;
+      column.title = `${item.day}：家庭 ${formatter.format(item.pv || 0)} 次，代理/VPN ${formatter.format(item.proxyPv || 0)} 次，其他网络 ${formatter.format(item.otherPv || 0)} 次，搜索蜘蛛 ${formatter.format(item.spiderPv || 0)} 次，其他疑似蜘蛛 ${formatter.format(item.suspectPv || 0)} 次`;
 
       const stack = document.createElement('div');
       stack.className = 'chart-bar-stack';
-      const total = (item.pv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0);
+      const total = (item.pv || 0) + (item.proxyPv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0);
       stack.style.height = `${Math.max(2, (total / max) * 100)}%`;
 
       for (const [key, className] of [
         ['pv', 'seg-home'],
+        ['proxyPv', 'seg-proxy'],
         ['otherPv', 'seg-other'],
         ['suspectPv', 'seg-suspect'],
         ['spiderPv', 'seg-spider'],
@@ -369,6 +372,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .legend-home,
   .seg-home {
     background: var(--color-primary);
+  }
+
+  .legend-proxy,
+  .seg-proxy {
+    background: var(--color-error);
   }
 
   .legend-other,
