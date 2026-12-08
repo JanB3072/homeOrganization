@@ -1,16 +1,20 @@
 import { DurableObject } from 'cloudflare:workers';
 
 const VISITOR_COOKIE = 'os_vid';
-const CATEGORIES = ['normal', 'spider', 'suspect'];
+const CATEGORIES = ['home', 'other', 'spider', 'suspect'];
 const CATEGORY_PV_COLUMN = {
-  normal: 'normal_pv',
+  home: 'home_pv',
+  other: 'other_pv',
   spider: 'spider_pv',
   suspect: 'suspect_pv',
 };
+const ALL_PV_COLUMNS = ['normal_pv', 'home_pv', 'other_pv', 'spider_pv', 'suspect_pv'];
 const SPIDER_PATTERN =
   /(googlebot|bingbot|baiduspider|360spider|sogou|yandexbot|duckduckbot|applebot|slurp|petalbot|bytespider|seznam|naverbot)/i;
 const SUSPECT_PATTERN =
   /(ahrefsbot|semrushbot|mj12bot|dotbot|gptbot|ccbot|claudebot|pinterestbot|facebookexternalhit|twitterbot|linkedinbot|bot|crawler|spider|slurp|preview|monitor|python-requests|curl|wget|headless|lighthouse|fetch)/i;
+const NON_HOME_PATTERN =
+  /(amazon|aws|google cloud|microsoft|azure|digitalocean|ovh|hetzner|linode|vultr|cloudflare|oracle|ibm|alibaba|alicloud|tencent|baidu|meta platforms|facebook|fastly|akamai|leaseweb|contabo|scaleway|hostinger|namecheap|dreamhost|hostgator|bluehost|siteground|hosting|datacenter|data center|vps|vpn|proxy|colocation|cdn|server farm)/i;
 
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
@@ -60,7 +64,10 @@ function classifyRequest(request) {
   const userAgent = request.headers.get('user-agent') || '';
   if (SPIDER_PATTERN.test(userAgent)) return 'spider';
   if (SUSPECT_PATTERN.test(userAgent)) return 'suspect';
-  return 'normal';
+
+  const organization = String(request.cf?.asOrganization || '');
+  const asn = request.cf?.asn ? String(request.cf.asn) : '';
+  return NON_HOME_PATTERN.test(`${organization} ${asn}`) ? 'other' : 'home';
 }
 
 async function hashIp(salt, ip) {
@@ -140,7 +147,7 @@ export class SiteStatsStore extends DurableObject {
         `);
 
         const dailyColumns = this.columns('stats_daily');
-        for (const column of Object.values(CATEGORY_PV_COLUMN)) {
+        for (const column of ALL_PV_COLUMNS) {
           if (!dailyColumns.includes(column)) {
             this.sql.exec(`ALTER TABLE stats_daily ADD COLUMN ${column} INTEGER NOT NULL DEFAULT 0`);
           }
@@ -163,12 +170,24 @@ export class SiteStatsStore extends DurableObject {
           this.sql.exec("INSERT INTO stats_meta (key, value) VALUES ('ip_salt', ?)", salt);
         }
 
-        // 旧数据全部是在分类功能之前记录的，迁移时统一归为正常访客。
+        // 第一版分类之前的数据没有类别，统一归为正常访客。
         const backfilled = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'category_backfill_v1'").toArray()[0];
         if (!backfilled) {
           this.sql.exec('UPDATE stats_daily SET normal_pv = pv WHERE normal_pv = 0 AND pv > 0');
           this.sql.exec(
             "INSERT INTO stats_meta (key, value) VALUES ('category_backfill_v1', '1') ON CONFLICT(key) DO UPDATE SET value = '1'"
+          );
+        }
+
+        // 第二版把正常访客拆成家庭网络与其他网络，旧 normal 数据归入家庭网络。
+        const homeBackfilled = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'home_category_backfill_v1'").toArray()[0];
+        if (!homeBackfilled) {
+          this.sql.exec('UPDATE stats_daily SET home_pv = normal_pv WHERE home_pv = 0 AND normal_pv > 0');
+          this.sql.exec("UPDATE stats_pages SET category = 'home' WHERE category = 'normal'");
+          this.sql.exec("UPDATE stats_visitors SET category = 'home' WHERE category = 'normal'");
+          this.sql.exec("UPDATE stats_ips SET category = 'home' WHERE category = 'normal'");
+          this.sql.exec(
+            "INSERT INTO stats_meta (key, value) VALUES ('home_category_backfill_v1', '1') ON CONFLICT(key) DO UPDATE SET value = '1'"
           );
         }
       })().catch((error) => {
@@ -182,7 +201,7 @@ export class SiteStatsStore extends DurableObject {
   async record({ day, path, visitorId, ip, category }) {
     await this.ensureReady();
 
-    const safeCategory = CATEGORIES.includes(category) ? category : 'normal';
+    const safeCategory = CATEGORIES.includes(category) ? category : 'home';
     const pvColumn = CATEGORY_PV_COLUMN[safeCategory];
     const salt = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'ip_salt'").one().value;
     const ipHash = await hashIp(salt, ip);
@@ -324,7 +343,7 @@ export class SiteStatsStore extends DurableObject {
     const foundDays = new Map(
       this.sql
         .exec(
-          `SELECT day, pv, normal_pv, spider_pv, suspect_pv, uv, ips
+          `SELECT day, pv, home_pv, other_pv, spider_pv, suspect_pv, uv, ips
            FROM stats_daily WHERE day BETWEEN ? AND ? ORDER BY day`,
           start30,
           today
@@ -338,7 +357,8 @@ export class SiteStatsStore extends DurableObject {
       const row = foundDays.get(day) || {};
       daily.push({
         day,
-        pv: row.normal_pv ?? 0,
+        pv: row.home_pv ?? 0,
+        otherPv: row.other_pv ?? 0,
         spiderPv: row.spider_pv ?? 0,
         suspectPv: row.suspect_pv ?? 0,
         uv: row.uv ?? 0,
@@ -352,11 +372,11 @@ export class SiteStatsStore extends DurableObject {
 
     return {
       generatedAt: new Date().toISOString(),
-      today: categories.normal.today,
-      yesterday: categories.normal.yesterday,
-      last7: categories.normal.last7,
-      last30: categories.normal.last30,
-      allTime: categories.normal.allTime,
+      today: categories.home.today,
+      yesterday: categories.home.yesterday,
+      last7: categories.home.last7,
+      last30: categories.home.last30,
+      allTime: categories.home.allTime,
       totals: {
         today: dailyRow(today),
         yesterday: dailyRow(yesterday),
@@ -365,7 +385,7 @@ export class SiteStatsStore extends DurableObject {
         allTime: { pv: totalPv, uv: totalUv, ips: totalIps },
       },
       categories,
-      topPages: topPages('normal'),
+      topPages: topPages('home'),
       topSpiderPages: topPages('spider'),
       topSuspectPages: topPages('suspect'),
       daily,
@@ -410,7 +430,7 @@ export default {
       });
 
       const headers =
-        category === 'normal'
+        category === 'home' || category === 'other'
           ? { 'Set-Cookie': `${VISITOR_COOKIE}=${visitorId}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax` }
           : {};
       return json({ ok: true, category }, 200, headers);

@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="网站统计"
-  description="Organizing Small 的公开访问数据：独立 IP、页面浏览量、独立访客，以及搜索蜘蛛和其他疑似蜘蛛的区分统计。"
+  description="Organizing Small 的公开访问数据：家庭网络访客的独立 IP、页面浏览量、独立访客，以及搜索蜘蛛和其他疑似蜘蛛的区分统计。"
   robots="noindex, follow"
 >
   <section class="stats-section">
@@ -20,7 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     <div class="stats-grid">
       <article class="stat-card" data-stats="today">
-        <h2>今日 · 正常访客</h2>
+        <h2>今日 · 家庭网络（推测）</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
@@ -28,21 +28,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </article>
 
       <article class="stat-card" data-stats="last7">
-        <h2>近 7 天 · 正常访客</h2>
+        <h2>近 7 天 · 家庭网络（推测）</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="last30">
-        <h2>近 30 天 · 正常访客</h2>
+        <h2>近 30 天 · 家庭网络（推测）</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="allTime">
-        <h2>累计 · 正常访客</h2>
+        <h2>累计 · 家庭网络（推测）</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
@@ -50,7 +50,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
 
     <section class="stats-panel">
-      <h2>蜘蛛与疑似蜘蛛</h2>
+      <h2>访客类型明细</h2>
       <div class="chart-scroll">
         <table class="category-table">
           <thead>
@@ -65,7 +65,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             </tr>
           </thead>
           <tbody id="stats-category-body">
-            <tr data-category-row="normal"><td>正常访客</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr data-category-row="home"><td>家庭网络（推测）</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr data-category-row="other"><td>其他网络访客</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
             <tr data-category-row="spider"><td>搜索蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
             <tr data-category-row="suspect"><td>其他疑似蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
           </tbody>
@@ -76,7 +77,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <section class="stats-panel">
       <h2>近 30 天浏览量</h2>
       <div class="chart-legend" aria-hidden="true">
-        <span><i class="legend-dot legend-normal"></i>正常访客</span>
+        <span><i class="legend-dot legend-home"></i>家庭网络（推测）</span>
+        <span><i class="legend-dot legend-other"></i>其他网络访客</span>
         <span><i class="legend-dot legend-spider"></i>搜索蜘蛛</span>
         <span><i class="legend-dot legend-suspect"></i>其他疑似蜘蛛</span>
       </div>
@@ -86,7 +88,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </section>
 
     <section class="stats-panel">
-      <h2>近 30 天正常访客阅读最多的页面</h2>
+      <h2>近 30 天家庭网络访客阅读最多的页面</h2>
       <div id="stats-top-message" class="empty-message">加载中…</div>
       <table class="top-pages-table">
         <thead>
@@ -102,12 +104,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <section class="stats-panel stats-notes">
       <h2>统计口径说明</h2>
       <ul>
-        <li>访问被分为正常访客、搜索蜘蛛和其他疑似蜘蛛三类，分开统计。</li>
+        <li>访问被分为家庭网络、其他网络访客、搜索蜘蛛和其他疑似蜘蛛四类，分开统计。</li>
+        <li>家庭网络根据 Cloudflare 返回的 ASN 与运营商信息推测；VPN、代理和云服务器会归入其他网络访客。</li>
         <li>搜索蜘蛛按已知搜索引擎 User-Agent 识别；其他爬虫、抓取工具和预取请求归入其他疑似蜘蛛。</li>
         <li>PV 统计每次页面加载。</li>
         <li>UV 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
         <li>独立 IP 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
-        <li>数据从统计功能部署当天开始累计；部署前的数据统一归为正常访客。</li>
+        <li>数据从统计功能部署当天开始累计；早期数据统一归为家庭网络。</li>
       </ul>
     </section>
   </section>
@@ -133,7 +136,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   function renderCategories(categories) {
     if (!categories) return;
-    for (const key of ['normal', 'spider', 'suspect']) {
+    for (const key of ['home', 'other', 'spider', 'suspect']) {
       const row = document.querySelector(`[data-category-row="${key}"]`);
       const group = categories[key];
       if (!row) continue;
@@ -150,22 +153,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     if (!chartEl || !Array.isArray(daily)) return;
     const max = Math.max(
       1,
-      ...daily.map((item) => (item.pv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0))
+      ...daily.map((item) => (item.pv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0))
     );
     const fragment = document.createDocumentFragment();
 
     daily.forEach((item, index) => {
       const column = document.createElement('div');
       column.className = 'chart-column';
-      column.title = `${item.day}：正常访客 ${formatter.format(item.pv || 0)} 次，搜索蜘蛛 ${formatter.format(item.spiderPv || 0)} 次，其他疑似蜘蛛 ${formatter.format(item.suspectPv || 0)} 次`;
+      column.title = `${item.day}：家庭 ${formatter.format(item.pv || 0)} 次，其他网络 ${formatter.format(item.otherPv || 0)} 次，搜索蜘蛛 ${formatter.format(item.spiderPv || 0)} 次，其他疑似蜘蛛 ${formatter.format(item.suspectPv || 0)} 次`;
 
       const stack = document.createElement('div');
       stack.className = 'chart-bar-stack';
-      const total = (item.pv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0);
+      const total = (item.pv || 0) + (item.otherPv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0);
       stack.style.height = `${Math.max(2, (total / max) * 100)}%`;
 
       for (const [key, className] of [
-        ['pv', 'seg-normal'],
+        ['pv', 'seg-home'],
+        ['otherPv', 'seg-other'],
         ['suspectPv', 'seg-suspect'],
         ['spiderPv', 'seg-spider'],
       ]) {
@@ -188,7 +192,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   function renderTopPages(pages) {
     if (!topBody || !topMessage) return;
     if (!Array.isArray(pages) || pages.length === 0) {
-      topMessage.textContent = '暂无正常访客浏览记录。';
+      topMessage.textContent = '暂无家庭网络访客浏览记录。';
       topBody.replaceChildren();
       return;
     }
@@ -362,9 +366,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     vertical-align: middle;
   }
 
-  .legend-normal,
-  .seg-normal {
+  .legend-home,
+  .seg-home {
     background: var(--color-primary);
+  }
+
+  .legend-other,
+  .seg-other {
+    background: var(--color-secondary);
   }
 
   .legend-spider,
