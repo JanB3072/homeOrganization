@@ -1,7 +1,16 @@
 import { DurableObject } from 'cloudflare:workers';
 
 const VISITOR_COOKIE = 'os_vid';
-const BOT_PATTERN = /bot|crawler|spider|slurp|bingpreview|python-requests|curl|wget|headless|lighthouse/i;
+const CATEGORIES = ['normal', 'spider', 'suspect'];
+const CATEGORY_PV_COLUMN = {
+  normal: 'normal_pv',
+  spider: 'spider_pv',
+  suspect: 'suspect_pv',
+};
+const SPIDER_PATTERN =
+  /(googlebot|bingbot|baiduspider|360spider|sogou|yandexbot|duckduckbot|applebot|slurp|petalbot|bytespider|seznam|naverbot)/i;
+const SUSPECT_PATTERN =
+  /(ahrefsbot|semrushbot|mj12bot|dotbot|gptbot|ccbot|claudebot|pinterestbot|facebookexternalhit|twitterbot|linkedinbot|bot|crawler|spider|slurp|preview|monitor|python-requests|curl|wget|headless|lighthouse|fetch)/i;
 
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
@@ -46,6 +55,14 @@ function normalizePath(value) {
   return path.length > 300 ? path.slice(0, 300) : path;
 }
 
+function classifyRequest(request) {
+  if (request.headers.get('purpose') === 'prefetch') return 'suspect';
+  const userAgent = request.headers.get('user-agent') || '';
+  if (SPIDER_PATTERN.test(userAgent)) return 'spider';
+  if (SUSPECT_PATTERN.test(userAgent)) return 'suspect';
+  return 'normal';
+}
+
 async function hashIp(salt, ip) {
   const encoder = new TextEncoder();
   const key = await crypto.subtle.importKey(
@@ -64,6 +81,30 @@ export class SiteStatsStore extends DurableObject {
     super(ctx, env);
     this.sql = ctx.storage.sql;
     this.ready = null;
+  }
+
+  columns(table) {
+    return this.sql.exec(`PRAGMA table_info(${table})`).toArray().map((row) => row.name);
+  }
+
+  rebuildWithCategory(table, keyColumn, hasPv) {
+    const temporary = `${table}_v2`;
+    const pvDefinition = hasPv ? 'pv INTEGER NOT NULL DEFAULT 0,\n' : '';
+    const pvColumns = hasPv ? `${keyColumn}, pv, category` : `${keyColumn}, category`;
+    const pvSelect = hasPv ? `${keyColumn}, pv, 'normal'` : `${keyColumn}, 'normal'`;
+    this.sql.exec(`
+      DROP TABLE IF EXISTS ${temporary};
+      CREATE TABLE ${temporary} (
+        day TEXT NOT NULL,
+        ${keyColumn} TEXT NOT NULL,
+        ${pvDefinition}category TEXT NOT NULL DEFAULT 'normal',
+        PRIMARY KEY (day, ${keyColumn}, category)
+      );
+      INSERT INTO ${temporary} (day, ${pvColumns})
+      SELECT day, ${pvSelect} FROM ${table};
+      DROP TABLE ${table};
+      ALTER TABLE ${temporary} RENAME TO ${table};
+    `);
   }
 
   ensureReady() {
@@ -96,8 +137,23 @@ export class SiteStatsStore extends DurableObject {
             ip TEXT NOT NULL,
             PRIMARY KEY (day, ip)
           );
-          CREATE INDEX IF NOT EXISTS stats_visitors_visitor_idx ON stats_visitors (visitor, day);
-          CREATE INDEX IF NOT EXISTS stats_ips_ip_idx ON stats_ips (ip, day);
+        `);
+
+        const dailyColumns = this.columns('stats_daily');
+        for (const column of Object.values(CATEGORY_PV_COLUMN)) {
+          if (!dailyColumns.includes(column)) {
+            this.sql.exec(`ALTER TABLE stats_daily ADD COLUMN ${column} INTEGER NOT NULL DEFAULT 0`);
+          }
+        }
+
+        if (!this.columns('stats_pages').includes('category')) this.rebuildWithCategory('stats_pages', 'path', true);
+        if (!this.columns('stats_visitors').includes('category')) this.rebuildWithCategory('stats_visitors', 'visitor', false);
+        if (!this.columns('stats_ips').includes('category')) this.rebuildWithCategory('stats_ips', 'ip', false);
+
+        this.sql.exec(`
+          CREATE INDEX IF NOT EXISTS stats_pages_category_idx ON stats_pages (category, day);
+          CREATE INDEX IF NOT EXISTS stats_visitors_category_idx ON stats_visitors (category, visitor, day);
+          CREATE INDEX IF NOT EXISTS stats_ips_category_idx ON stats_ips (category, ip, day);
         `);
 
         const saltRow = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'ip_salt'").toArray()[0];
@@ -105,6 +161,15 @@ export class SiteStatsStore extends DurableObject {
           const bytes = crypto.getRandomValues(new Uint8Array(32));
           const salt = Array.from(bytes).map((byte) => byte.toString(16).padStart(2, '0')).join('');
           this.sql.exec("INSERT INTO stats_meta (key, value) VALUES ('ip_salt', ?)", salt);
+        }
+
+        // 旧数据全部是在分类功能之前记录的，迁移时统一归为正常访客。
+        const backfilled = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'category_backfill_v1'").toArray()[0];
+        if (!backfilled) {
+          this.sql.exec('UPDATE stats_daily SET normal_pv = pv WHERE normal_pv = 0 AND pv > 0');
+          this.sql.exec(
+            "INSERT INTO stats_meta (key, value) VALUES ('category_backfill_v1', '1') ON CONFLICT(key) DO UPDATE SET value = '1'"
+          );
         }
       })().catch((error) => {
         this.ready = null;
@@ -114,37 +179,40 @@ export class SiteStatsStore extends DurableObject {
     return this.ready;
   }
 
-  async record({ day, path, visitorId, ip }) {
+  async record({ day, path, visitorId, ip, category }) {
     await this.ensureReady();
 
+    const safeCategory = CATEGORIES.includes(category) ? category : 'normal';
+    const pvColumn = CATEGORY_PV_COLUMN[safeCategory];
     const salt = this.sql.exec("SELECT value FROM stats_meta WHERE key = 'ip_salt'").one().value;
     const ipHash = await hashIp(salt, ip);
 
     this.sql.exec(
-      `INSERT INTO stats_daily (day, pv, uv, ips) VALUES (?, 1, 0, 0)
-       ON CONFLICT(day) DO UPDATE SET pv = pv + 1`,
+      `INSERT INTO stats_daily (day, pv, uv, ips, ${pvColumn}) VALUES (?, 1, 0, 0, 1)
+       ON CONFLICT(day) DO UPDATE SET pv = pv + 1, ${pvColumn} = ${pvColumn} + 1`,
       day
     );
     this.sql.exec(
-      `INSERT INTO stats_pages (day, path, pv) VALUES (?, ?, 1)
-       ON CONFLICT(day, path) DO UPDATE SET pv = pv + 1`,
+      `INSERT INTO stats_pages (day, path, pv, category) VALUES (?, ?, 1, ?)
+       ON CONFLICT(day, path, category) DO UPDATE SET pv = pv + 1`,
       day,
-      path
+      path,
+      safeCategory
     );
 
     const visitorExists = this.sql
-      .exec('SELECT 1 FROM stats_visitors WHERE day = ? AND visitor = ? LIMIT 1', day, visitorId)
+      .exec('SELECT 1 FROM stats_visitors WHERE day = ? AND visitor = ? AND category = ? LIMIT 1', day, visitorId, safeCategory)
       .toArray().length > 0;
     if (!visitorExists) {
-      this.sql.exec('INSERT INTO stats_visitors (day, visitor) VALUES (?, ?)', day, visitorId);
+      this.sql.exec('INSERT INTO stats_visitors (day, visitor, category) VALUES (?, ?, ?)', day, visitorId, safeCategory);
       this.sql.exec('UPDATE stats_daily SET uv = uv + 1 WHERE day = ?', day);
     }
 
     const ipExists = this.sql
-      .exec('SELECT 1 FROM stats_ips WHERE day = ? AND ip = ? LIMIT 1', day, ipHash)
+      .exec('SELECT 1 FROM stats_ips WHERE day = ? AND ip = ? AND category = ? LIMIT 1', day, ipHash, safeCategory)
       .toArray().length > 0;
     if (!ipExists) {
-      this.sql.exec('INSERT INTO stats_ips (day, ip) VALUES (?, ?)', day, ipHash);
+      this.sql.exec('INSERT INTO stats_ips (day, ip, category) VALUES (?, ?, ?)', day, ipHash, safeCategory);
       this.sql.exec('UPDATE stats_daily SET ips = ips + 1 WHERE day = ?', day);
     }
   }
@@ -182,40 +250,124 @@ export class SiteStatsStore extends DurableObject {
       return { pv: totals.pv, uv, ips };
     };
 
-    const totalPv = this.sql.exec('SELECT COALESCE(SUM(pv), 0) AS n FROM stats_daily').one().n;
-    const totalUv = this.sql.exec('SELECT COUNT(DISTINCT visitor) AS n FROM stats_visitors').one().n;
-    const totalIps = this.sql.exec('SELECT COUNT(DISTINCT ip) AS n FROM stats_ips').one().n;
+    const dayCategoryStats = (category, day) => {
+      const pvColumn = CATEGORY_PV_COLUMN[category];
+      const row = this.sql.exec(`SELECT ${pvColumn} AS n FROM stats_daily WHERE day = ?`, day).toArray()[0];
+      const uv = this.sql
+        .exec('SELECT COUNT(DISTINCT visitor) AS n FROM stats_visitors WHERE category = ? AND day = ?', category, day)
+        .one().n;
+      const ips = this.sql
+        .exec('SELECT COUNT(DISTINCT ip) AS n FROM stats_ips WHERE category = ? AND day = ?', category, day)
+        .one().n;
+      return { pv: row?.n ?? 0, uv, ips, day };
+    };
 
-    const topPages = this.sql
-      .exec(
-        `SELECT path, SUM(pv) AS pv FROM stats_pages
-         WHERE day BETWEEN ? AND ? GROUP BY path ORDER BY pv DESC LIMIT 10`,
-        start30,
-        today
-      )
-      .toArray();
+    const rangeCategoryStats = (category, start, end) => {
+      const pvColumn = CATEGORY_PV_COLUMN[category];
+      const pv = this.sql
+        .exec(`SELECT COALESCE(SUM(${pvColumn}), 0) AS n FROM stats_daily WHERE day BETWEEN ? AND ?`, start, end)
+        .one().n;
+      const uv = this.sql
+        .exec(
+          'SELECT COUNT(DISTINCT visitor) AS n FROM stats_visitors WHERE category = ? AND day BETWEEN ? AND ?',
+          category,
+          start,
+          end
+        )
+        .one().n;
+      const ips = this.sql
+        .exec(
+          'SELECT COUNT(DISTINCT ip) AS n FROM stats_ips WHERE category = ? AND day BETWEEN ? AND ?',
+          category,
+          start,
+          end
+        )
+        .one().n;
+      return { pv, uv, ips };
+    };
+
+    const allCategoryStats = (category) => {
+      const pvColumn = CATEGORY_PV_COLUMN[category];
+      const pv = this.sql.exec(`SELECT COALESCE(SUM(${pvColumn}), 0) AS n FROM stats_daily`).one().n;
+      const uv = this.sql
+        .exec('SELECT COUNT(DISTINCT visitor) AS n FROM stats_visitors WHERE category = ?', category)
+        .one().n;
+      const ips = this.sql
+        .exec('SELECT COUNT(DISTINCT ip) AS n FROM stats_ips WHERE category = ?', category)
+        .one().n;
+      return { pv, uv, ips };
+    };
+
+    const categories = {};
+    for (const category of CATEGORIES) {
+      categories[category] = {
+        today: dayCategoryStats(category, today),
+        yesterday: dayCategoryStats(category, yesterday),
+        last7: rangeCategoryStats(category, start7, today),
+        last30: rangeCategoryStats(category, start30, today),
+        allTime: allCategoryStats(category),
+      };
+    }
+
+    const topPages = (category) =>
+      this.sql
+        .exec(
+          `SELECT path, SUM(pv) AS pv FROM stats_pages
+           WHERE category = ? AND day BETWEEN ? AND ?
+           GROUP BY path ORDER BY pv DESC LIMIT 10`,
+          category,
+          start30,
+          today
+        )
+        .toArray();
 
     const foundDays = new Map(
       this.sql
-        .exec('SELECT day, pv, uv, ips FROM stats_daily WHERE day BETWEEN ? AND ? ORDER BY day', start30, today)
+        .exec(
+          `SELECT day, pv, normal_pv, spider_pv, suspect_pv, uv, ips
+           FROM stats_daily WHERE day BETWEEN ? AND ? ORDER BY day`,
+          start30,
+          today
+        )
         .toArray()
         .map((row) => [row.day, row])
     );
     const daily = [];
     for (let offset = -29; offset <= 0; offset += 1) {
       const day = shiftDay(today, offset);
-      const row = foundDays.get(day) || { day, pv: 0, uv: 0, ips: 0 };
-      daily.push({ day, pv: row.pv, uv: row.uv, ips: row.ips });
+      const row = foundDays.get(day) || {};
+      daily.push({
+        day,
+        pv: row.normal_pv ?? 0,
+        spiderPv: row.spider_pv ?? 0,
+        suspectPv: row.suspect_pv ?? 0,
+        uv: row.uv ?? 0,
+        ips: row.ips ?? 0,
+      });
     }
+
+    const totalPv = this.sql.exec('SELECT COALESCE(SUM(pv), 0) AS n FROM stats_daily').one().n;
+    const totalUv = this.sql.exec('SELECT COUNT(DISTINCT visitor) AS n FROM stats_visitors').one().n;
+    const totalIps = this.sql.exec('SELECT COUNT(DISTINCT ip) AS n FROM stats_ips').one().n;
 
     return {
       generatedAt: new Date().toISOString(),
-      today: { ...dailyRow(today), day: today },
-      yesterday: { ...dailyRow(yesterday), day: yesterday },
-      last7: rangeRow(start7, today),
-      last30: rangeRow(start30, today),
-      allTime: { pv: totalPv, uv: totalUv, ips: totalIps },
-      topPages,
+      today: categories.normal.today,
+      yesterday: categories.normal.yesterday,
+      last7: categories.normal.last7,
+      last30: categories.normal.last30,
+      allTime: categories.normal.allTime,
+      totals: {
+        today: dailyRow(today),
+        yesterday: dailyRow(yesterday),
+        last7: rangeRow(start7, today),
+        last30: rangeRow(start30, today),
+        allTime: { pv: totalPv, uv: totalUv, ips: totalIps },
+      },
+      categories,
+      topPages: topPages('normal'),
+      topSpiderPages: topPages('spider'),
+      topSuspectPages: topPages('suspect'),
       daily,
     };
   }
@@ -234,14 +386,11 @@ export default {
       }
 
       const path = normalizePath(body?.path);
-      const userAgent = request.headers.get('user-agent') || '';
       if (path === '/' && body?.path !== '/') {
         return json({ ok: false }, 400);
       }
-      if (BOT_PATTERN.test(userAgent) || request.headers.get('purpose') === 'prefetch') {
-        return json({ ok: true, skipped: true });
-      }
 
+      const category = classifyRequest(request);
       const cookies = parseCookies(request.headers.get('cookie'));
       let visitorId = cookies[VISITOR_COOKIE];
       if (!isValidVisitorId(visitorId)) visitorId = crypto.randomUUID();
@@ -257,10 +406,14 @@ export default {
         path,
         visitorId,
         ip,
+        category,
       });
 
-      const cookie = `${VISITOR_COOKIE}=${visitorId}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax`;
-      return json({ ok: true }, 200, { 'Set-Cookie': cookie });
+      const headers =
+        category === 'normal'
+          ? { 'Set-Cookie': `${VISITOR_COOKIE}=${visitorId}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax` }
+          : {};
+      return json({ ok: true, category }, 200, headers);
     }
 
     if (url.pathname === '/api/stats' && request.method === 'GET') {

@@ -99,7 +99,7 @@ sitemap 只给 `/blog/<slug>/` 写 `lastmod`，取 `updatedDate || pubDate`，�
 
 ## 部署
 
-Cloudflare Workers Static Assets 同时托管 `dist/` 和 `worker.js`：构建命令 `npm run build`，部署命令 `npx wrangler deploy`。`SiteStatsStore` Durable Object 首次部署时由 Cloudflare 自动创建，无需手工建 KV/D1；统计页在 `/stats/`，接口为 `/api/track` 与 `/api/stats`。`public/_headers` 提供 HSTS、CSP 等响应头，`public/robots.txt` 指向 `/sitemap.xml`。若仓库仍通过 Cloudflare Pages Git 集成部署，需要改用 Workers Builds，否则新增的统计接口不会生效。
+Cloudflare Workers Static Assets 同时托管 `dist/` 和 `worker.js`：构建命令 `npm run build`，部署命令 `npx wrangler deploy`。`SiteStatsStore` Durable Object 首次部署时由 Cloudflare 自动创建，无需手工建 KV/D1；统计页在 `/stats/`，将访问分为正常访客、搜索蜘蛛和其他疑似蜘蛛三类，接口为 `/api/track` 与 `/api/stats`。`public/_headers` 提供 HSTS、CSP 等响应头，`public/robots.txt` 指向 `/sitemap.xml`。若仓库仍通过 Cloudflare Pages Git 集成部署，需要改用 Workers Builds，否则新增的统计接口不会生效。
 
 ## 联系
 

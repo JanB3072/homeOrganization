@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="网站统计"
-  description="Organizing Small 的公开访问数据：独立 IP、页面浏览量和独立访客。"
+  description="Organizing Small 的公开访问数据：独立 IP、页面浏览量、独立访客，以及搜索蜘蛛和其他疑似蜘蛛的区分统计。"
   robots="noindex, follow"
 >
   <section class="stats-section">
@@ -20,7 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     <div class="stats-grid">
       <article class="stat-card" data-stats="today">
-        <h2>今日</h2>
+        <h2>今日 · 正常访客</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
@@ -28,21 +28,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </article>
 
       <article class="stat-card" data-stats="last7">
-        <h2>近 7 天</h2>
+        <h2>近 7 天 · 正常访客</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="last30">
-        <h2>近 30 天</h2>
+        <h2>近 30 天 · 正常访客</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="allTime">
-        <h2>累计</h2>
+        <h2>累计 · 正常访客</h2>
         <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
         <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
         <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
@@ -50,14 +50,43 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
 
     <section class="stats-panel">
-      <h2>近 30 天浏览量</h2>
+      <h2>蜘蛛与疑似蜘蛛</h2>
       <div class="chart-scroll">
-        <div id="stats-chart" class="stats-chart" aria-label="近 30 天每日浏览量"></div>
+        <table class="category-table">
+          <thead>
+            <tr>
+              <th scope="col">类型</th>
+              <th scope="col">今日 PV</th>
+              <th scope="col">近 7 天 PV</th>
+              <th scope="col">近 30 天 PV</th>
+              <th scope="col">累计 PV</th>
+              <th scope="col">累计 UV</th>
+              <th scope="col">累计 IP</th>
+            </tr>
+          </thead>
+          <tbody id="stats-category-body">
+            <tr data-category-row="normal"><td>正常访客</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr data-category-row="spider"><td>搜索蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr data-category-row="suspect"><td>其他疑似蜘蛛</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section class="stats-panel">
-      <h2>近 30 天阅读最多的页面</h2>
+      <h2>近 30 天浏览量</h2>
+      <div class="chart-legend" aria-hidden="true">
+        <span><i class="legend-dot legend-normal"></i>正常访客</span>
+        <span><i class="legend-dot legend-spider"></i>搜索蜘蛛</span>
+        <span><i class="legend-dot legend-suspect"></i>其他疑似蜘蛛</span>
+      </div>
+      <div class="chart-scroll">
+        <div id="stats-chart" class="stats-chart" aria-label="近 30 天每日浏览量，按访客类型区分"></div>
+      </div>
+    </section>
+
+    <section class="stats-panel">
+      <h2>近 30 天正常访客阅读最多的页面</h2>
       <div id="stats-top-message" class="empty-message">加载中…</div>
       <table class="top-pages-table">
         <thead>
@@ -73,10 +102,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <section class="stats-panel stats-notes">
       <h2>统计口径说明</h2>
       <ul>
-        <li><strong>PV</strong> 统计每次页面加载。</li>
-        <li><strong>UV</strong> 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
-        <li><strong>独立 IP</strong> 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
-        <li>数据从统计功能部署当天开始累计。已知爬虫和预取请求不计入。</li>
+        <li>访问被分为正常访客、搜索蜘蛛和其他疑似蜘蛛三类，分开统计。</li>
+        <li>搜索蜘蛛按已知搜索引擎 User-Agent 识别；其他爬虫、抓取工具和预取请求归入其他疑似蜘蛛。</li>
+        <li>PV 统计每次页面加载。</li>
+        <li>UV 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
+        <li>独立 IP 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
+        <li>数据从统计功能部署当天开始累计；部署前的数据统一归为正常访客。</li>
       </ul>
     </section>
   </section>
@@ -100,24 +131,54 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
   }
 
+  function renderCategories(categories) {
+    if (!categories) return;
+    for (const key of ['normal', 'spider', 'suspect']) {
+      const row = document.querySelector(`[data-category-row="${key}"]`);
+      const group = categories[key];
+      if (!row) continue;
+      const values = group
+        ? [group.today?.pv, group.last7?.pv, group.last30?.pv, group.allTime?.pv, group.allTime?.uv, group.allTime?.ips]
+        : [];
+      row.querySelectorAll('td').forEach((cell, index) => {
+        if (index > 0) cell.textContent = formatter.format(values[index - 1] ?? 0);
+      });
+    }
+  }
+
   function renderDaily(daily) {
     if (!chartEl || !Array.isArray(daily)) return;
-    const max = Math.max(1, ...daily.map((item) => item.pv));
+    const max = Math.max(
+      1,
+      ...daily.map((item) => (item.pv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0))
+    );
     const fragment = document.createDocumentFragment();
 
     daily.forEach((item, index) => {
       const column = document.createElement('div');
       column.className = 'chart-column';
-      column.title = `${item.day}：${formatter.format(item.pv)} 次浏览`;
+      column.title = `${item.day}：正常访客 ${formatter.format(item.pv || 0)} 次，搜索蜘蛛 ${formatter.format(item.spiderPv || 0)} 次，其他疑似蜘蛛 ${formatter.format(item.suspectPv || 0)} 次`;
 
-      const bar = document.createElement('div');
-      bar.className = 'chart-bar';
-      bar.style.height = `${Math.max(2, (item.pv / max) * 100)}%`;
+      const stack = document.createElement('div');
+      stack.className = 'chart-bar-stack';
+      const total = (item.pv || 0) + (item.spiderPv || 0) + (item.suspectPv || 0);
+      stack.style.height = `${Math.max(2, (total / max) * 100)}%`;
+
+      for (const [key, className] of [
+        ['pv', 'seg-normal'],
+        ['suspectPv', 'seg-suspect'],
+        ['spiderPv', 'seg-spider'],
+      ]) {
+        const segment = document.createElement('div');
+        segment.className = `chart-seg ${className}`;
+        segment.style.flexGrow = String(item[key] || 0);
+        stack.append(segment);
+      }
 
       const label = document.createElement('span');
       label.textContent = index === 0 || index === daily.length - 1 || index % 7 === 0 ? item.day.slice(5) : '';
 
-      column.append(bar, label);
+      column.append(stack, label);
       fragment.append(column);
     });
 
@@ -127,7 +188,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   function renderTopPages(pages) {
     if (!topBody || !topMessage) return;
     if (!Array.isArray(pages) || pages.length === 0) {
-      topMessage.textContent = '暂无浏览记录。';
+      topMessage.textContent = '暂无正常访客浏览记录。';
       topBody.replaceChildren();
       return;
     }
@@ -164,6 +225,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       fillCard('last7', data.last7);
       fillCard('last30', data.last30);
       fillCard('allTime', data.allTime);
+      renderCategories(data.categories);
 
       if (yesterdayEl && data.yesterday) {
         yesterdayEl.textContent = `昨日：${formatter.format(data.yesterday.pv)} 次浏览`;
@@ -282,6 +344,39 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     color: var(--color-primary);
   }
 
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-text-light);
+    font-size: 0.85rem;
+  }
+
+  .legend-dot {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-right: 0.35rem;
+    border-radius: 2px;
+    vertical-align: middle;
+  }
+
+  .legend-normal,
+  .seg-normal {
+    background: var(--color-primary);
+  }
+
+  .legend-spider,
+  .seg-spider {
+    background: var(--color-success);
+  }
+
+  .legend-suspect,
+  .seg-suspect {
+    background: var(--color-warning);
+  }
+
   .chart-scroll {
     overflow-x: auto;
   }
@@ -305,11 +400,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     min-width: 12px;
   }
 
-  .chart-bar {
+  .chart-bar-stack {
+    display: flex;
+    flex-direction: column-reverse;
     width: 100%;
-    background: var(--color-primary);
+    min-height: 2px;
+    overflow: hidden;
     border-radius: 4px 4px 0 0;
-    transition: height 0.3s ease;
+  }
+
+  .chart-seg {
+    width: 100%;
+    min-height: 0;
   }
 
   .chart-column span {
@@ -319,25 +421,35 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     white-space: nowrap;
   }
 
+  .category-table,
   .top-pages-table {
     width: 100%;
     border-collapse: collapse;
   }
 
+  .category-table {
+    min-width: 620px;
+  }
+
+  .category-table th,
+  .category-table td,
   .top-pages-table th,
   .top-pages-table td {
     padding: 0.65rem 0.5rem;
-    text-align: left;
-    border-bottom: 1px solid var(--color-border);
-    font-size: 0.95rem;
-    overflow-wrap: anywhere;
-  }
-
-  .top-pages-table th:last-child,
-  .top-pages-table td:last-child {
     text-align: right;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.9rem;
     white-space: nowrap;
     font-variant-numeric: tabular-nums;
+  }
+
+  .category-table th:first-child,
+  .category-table td:first-child,
+  .top-pages-table th:first-child,
+  .top-pages-table td:first-child {
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .empty-message {
