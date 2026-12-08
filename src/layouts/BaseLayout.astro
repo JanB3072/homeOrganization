@@ -664,7 +664,8 @@ const ogImage = (() => {
         <a href="/privacy/">Privacy</a> |
         <a href="/affiliate-disclosure/">Affiliate Disclosure</a> |
         <a href="/tags/">Tags</a> |
-        <a href="/now/">Now</a>
+        <a href="/now/">Now</a> |
+        <a href="/stats/">Stats</a>
       </p>
       <p style="margin-top: 0.75rem;">
         📧 Contact: <a href="mailto:hello@organizingsmall.com">hello@organizingsmall.com</a>
@@ -757,6 +758,17 @@ const ogImage = (() => {
             navToggle.setAttribute('aria-label', 'Open menu');
           });
         });
+      }
+
+      // Privacy-friendly traffic counter (production only)
+      if (import.meta.env.PROD) {
+        fetch('/api/track', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ path: window.location.pathname }),
+          credentials: 'same-origin',
+          keepalive: true,
+        }).catch(() => {});
       }
     </script>
 

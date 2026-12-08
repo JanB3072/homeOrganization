@@ -1,0 +1,371 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Site Statistics"
+  description="Public traffic totals for Organizing Small: unique IP addresses, page views and unique visitors."
+  robots="noindex, follow"
+>
+  <section class="stats-section">
+    <div class="stats-header">
+      <div>
+        <h1>📊 Site Statistics</h1>
+        <p class="stats-description">A simple, privacy-friendly look at how the site is being read.</p>
+      </div>
+      <button id="stats-refresh" type="button" class="refresh-button">Refresh</button>
+    </div>
+
+    <p id="stats-status" class="stats-status" role="status" aria-live="polite">Loading statistics…</p>
+
+    <div class="stats-grid">
+      <article class="stat-card" data-stats="today">
+        <h2>Today</h2>
+        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+        <p class="stat-note" id="stats-yesterday">Yesterday: 0</p>
+      </article>
+
+      <article class="stat-card" data-stats="last7">
+        <h2>Last 7 days</h2>
+        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+      </article>
+
+      <article class="stat-card" data-stats="last30">
+        <h2>Last 30 days</h2>
+        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+      </article>
+
+      <article class="stat-card" data-stats="allTime">
+        <h2>All time</h2>
+        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+      </article>
+    </div>
+
+    <section class="stats-panel">
+      <h2>Page views in the last 30 days</h2>
+      <div class="chart-scroll">
+        <div id="stats-chart" class="stats-chart" aria-label="Daily page views over the last 30 days"></div>
+      </div>
+    </section>
+
+    <section class="stats-panel">
+      <h2>Most-read pages in the last 30 days</h2>
+      <div id="stats-top-message" class="empty-message">Loading…</div>
+      <table class="top-pages-table">
+        <thead>
+          <tr>
+            <th scope="col">Page</th>
+            <th scope="col">Page views</th>
+          </tr>
+        </thead>
+        <tbody id="stats-top-body"></tbody>
+      </table>
+    </section>
+
+    <section class="stats-panel stats-notes">
+      <h2>How these numbers work</h2>
+      <ul>
+        <li><strong>PV</strong> counts every page load.</li>
+        <li><strong>UV</strong> counts unique visitor cookies; one person on several devices may count more than once.</li>
+        <li><strong>Unique IP</strong> counts distinct network addresses after they are hashed. Raw IP addresses are never stored or displayed.</li>
+        <li>Counts start from the day this statistics page was deployed. Known crawlers and prefetch requests are excluded.</li>
+      </ul>
+    </section>
+  </section>
+</BaseLayout>
+
+<script>
+  const statusEl = document.getElementById('stats-status');
+  const refreshButton = document.getElementById('stats-refresh');
+  const chartEl = document.getElementById('stats-chart');
+  const topBody = document.getElementById('stats-top-body');
+  const topMessage = document.getElementById('stats-top-message');
+  const yesterdayEl = document.getElementById('stats-yesterday');
+  const formatter = new Intl.NumberFormat('en-US');
+
+  function fillCard(scope, values) {
+    const card = document.querySelector(`[data-stats="${scope}"]`);
+    if (!card || !values) return;
+    for (const metric of ['ips', 'pv', 'uv']) {
+      const target = card.querySelector(`[data-metric="${metric}"]`);
+      if (target) target.textContent = formatter.format(values[metric] ?? 0);
+    }
+  }
+
+  function renderDaily(daily) {
+    if (!chartEl || !Array.isArray(daily)) return;
+    const max = Math.max(1, ...daily.map((item) => item.pv));
+    const fragment = document.createDocumentFragment();
+
+    daily.forEach((item, index) => {
+      const column = document.createElement('div');
+      column.className = 'chart-column';
+      column.title = `${item.day}: ${formatter.format(item.pv)} page views`;
+
+      const bar = document.createElement('div');
+      bar.className = 'chart-bar';
+      bar.style.height = `${Math.max(2, (item.pv / max) * 100)}%`;
+
+      const label = document.createElement('span');
+      label.textContent = index === 0 || index === daily.length - 1 || index % 7 === 0 ? item.day.slice(5) : '';
+
+      column.append(bar, label);
+      fragment.append(column);
+    });
+
+    chartEl.replaceChildren(fragment);
+  }
+
+  function renderTopPages(pages) {
+    if (!topBody || !topMessage) return;
+    if (!Array.isArray(pages) || pages.length === 0) {
+      topMessage.textContent = 'No page views recorded yet.';
+      topBody.replaceChildren();
+      return;
+    }
+
+    topMessage.textContent = '';
+    const rows = pages.map((page) => {
+      const row = document.createElement('tr');
+      const pathCell = document.createElement('td');
+      const link = document.createElement('a');
+      link.href = page.path;
+      link.textContent = page.path;
+      pathCell.append(link);
+
+      const viewsCell = document.createElement('td');
+      viewsCell.textContent = formatter.format(page.pv);
+
+      row.append(pathCell, viewsCell);
+      return row;
+    });
+    topBody.replaceChildren(...rows);
+  }
+
+  async function loadStats() {
+    if (!statusEl || !refreshButton) return;
+    statusEl.textContent = 'Loading statistics…';
+    refreshButton.disabled = true;
+
+    try {
+      const response = await fetch('/api/stats', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+
+      fillCard('today', data.today);
+      fillCard('last7', data.last7);
+      fillCard('last30', data.last30);
+      fillCard('allTime', data.allTime);
+
+      if (yesterdayEl && data.yesterday) {
+        yesterdayEl.textContent = `Yesterday: ${formatter.format(data.yesterday.pv)} page views`;
+      }
+
+      renderDaily(data.daily);
+      renderTopPages(data.topPages);
+      statusEl.textContent = `Updated ${new Date(data.generatedAt).toLocaleString()}`;
+    } catch {
+      statusEl.textContent = 'Statistics are temporarily unavailable. Please try again.';
+    } finally {
+      refreshButton.disabled = false;
+    }
+  }
+
+  refreshButton?.addEventListener('click', loadStats);
+  loadStats();
+</script>
+
+<style>
+  .stats-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 0 4rem;
+    animation: fadeInUp 0.5s ease-out;
+  }
+
+  .stats-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .stats-header h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+  }
+
+  .stats-description {
+    margin: 0;
+    color: var(--color-text-light);
+  }
+
+  .refresh-button {
+    border: 1px solid var(--color-border);
+    background: var(--color-primary);
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .refresh-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+
+  .stats-status {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .stat-card,
+  .stats-panel {
+    background: var(--color-bg-light);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+  }
+
+  .stat-card h2 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    color: var(--color-primary);
+  }
+
+  .stat-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px dashed var(--color-border);
+    font-size: 0.95rem;
+  }
+
+  .stat-row strong {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-note {
+    margin: 0.8rem 0 0;
+    color: var(--color-text-light);
+    font-size: 0.85rem;
+  }
+
+  .stats-panel {
+    margin-bottom: 2rem;
+  }
+
+  .stats-panel h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.2rem;
+    color: var(--color-primary);
+  }
+
+  .chart-scroll {
+    overflow-x: auto;
+  }
+
+  .stats-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    min-width: 620px;
+    height: 190px;
+    padding-top: 1rem;
+  }
+
+  .chart-column {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+    min-width: 12px;
+  }
+
+  .chart-bar {
+    width: 100%;
+    background: var(--color-primary);
+    border-radius: 4px 4px 0 0;
+    transition: height 0.3s ease;
+  }
+
+  .chart-column span {
+    margin-top: 0.4rem;
+    color: var(--color-text-light);
+    font-size: 0.6rem;
+    white-space: nowrap;
+  }
+
+  .top-pages-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .top-pages-table th,
+  .top-pages-table td {
+    padding: 0.65rem 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .top-pages-table th:last-child,
+  .top-pages-table td:last-child {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .empty-message {
+    color: var(--color-text-light);
+  }
+
+  .stats-notes ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--color-text-light);
+    line-height: 1.7;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .stats-header {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+</style>

@@ -10,7 +10,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <article style="max-width: 800px; margin: 0 auto; padding: 2rem 0;">
     <h1>Privacy Policy</h1>
     <p style="color: var(--color-text-light); font-size: 0.95rem;">
-      Last updated: February 20, 2024
+      Last updated: December 8, 2026
     </p>
 
     <h2 style="margin-top: 2rem;">Introduction</h2>
@@ -25,7 +25,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <ul>
       <li><strong>Personal Data:</strong> Email address and name (if you choose to subscribe to our newsletter)</li>
       <li><strong>Automatic Data:</strong> Browser type, operating system, referring URL, and pages visited</li>
-      <li><strong>Analytics Data:</strong> How you interact with our website through Google Analytics</li>
+      <li><strong>Analytics Data:</strong> Anonymous traffic counts (IP, PV, UV) and the pages you visit. Raw IP addresses are never stored.</li>
     </ul>
 
     <h2 style="margin-top: 2rem;">How We Use Your Information</h2>
@@ -42,12 +42,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     <h2 style="margin-top: 2rem;">Third-Party Services</h2>
     <p>
-      Our website uses Google Analytics to track and analyze website traffic. Google Analytics collects data about your browsing behavior but does not identify you personally. You can opt out of Google Analytics tracking by installing the Google Analytics Opt-out Browser Add-on.
+      Our website does not use Google Analytics or third-party analytics providers. Traffic counts are stored on our own Cloudflare infrastructure. IP addresses are hashed with a private salt before being saved, and only aggregate totals are shown on the <a href="/stats/">statistics page</a>.
     </p>
 
     <h2 style="margin-top: 2rem;">Cookies</h2>
     <p>
-      We use cookies to remember your preferences and improve your browsing experience. Most web browsers automatically accept cookies, but you can usually modify your browser settings to decline cookies if you prefer.
+      We use a first-party cookie to remember your theme preference and a separate first-party visitor cookie to count unique visitors. You can block or delete cookies in your browser settings; this only affects the accuracy of visitor counts.
     </p>
 
     <h2 style="margin-top: 2rem;">Security</h2>

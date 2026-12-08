@@ -1,8 +1,27 @@
 {
-  // 纯静态站点：直接部署 dist 目录，禁用 wrangler 的框架自动配置（避免误加 @astrojs/cloudflare SSR 适配器）
+  // 静态资源由 Worker 一起部署：页面文件来自 dist，/api/* 走 Worker 统计接口。
   "name": "home-organization-blog",
-  "compatibility_date": "2026-01-01",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-08",
   "assets": {
-    "directory": "./dist"
-  }
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Durable Object 首次部署时由 Cloudflare 自动创建，无需先建 KV 或 D1。
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SITE_STATS",
+        "class_name": "SiteStatsStore"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["SiteStatsStore"]
+    }
+  ]
 }

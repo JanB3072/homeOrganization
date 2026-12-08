@@ -35,7 +35,8 @@ scripts/
 └── install-scheduled-push.ps1
 public/                    # robots.txt、_headers、llms.txt、logo、实拍图
 astro.config.mjs
-wrangler.jsonc             # Cloudflare 静态部署，发布目录 ./dist
+wrangler.jsonc             # Cloudflare Workers 静态部署 + 统计接口，发布目录 ./dist
+worker.js                  # /api/track 与 /api/stats，使用 Durable Object 存储
 ```
 
 ## 新增文章
@@ -98,7 +99,7 @@ sitemap 只给 `/blog/<slug>/` 写 `lastmod`，取 `updatedDate || pubDate`，�
 
 ## 部署
 
-静态输出 `dist/`，`wrangler.jsonc` 指向该目录；也可用于任意静态托管。构建命令 `npm run build`，发布目录 `dist`。`public/_headers` 提供 HSTS、CSP 等响应头，`public/robots.txt` 指向 `/sitemap.xml`。
+Cloudflare Workers Static Assets 同时托管 `dist/` 和 `worker.js`：构建命令 `npm run build`，部署命令 `npx wrangler deploy`。`SiteStatsStore` Durable Object 首次部署时由 Cloudflare 自动创建，无需手工建 KV/D1；统计页在 `/stats/`，接口为 `/api/track` 与 `/api/stats`。`public/_headers` 提供 HSTS、CSP 等响应头，`public/robots.txt` 指向 `/sitemap.xml`。若仓库仍通过 Cloudflare Pages Git 集成部署，需要改用 Workers Builds，否则新增的统计接口不会生效。
 
 ## 联系
 
