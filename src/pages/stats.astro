@@ -3,67 +3,67 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout
-  title="Site Statistics"
-  description="Public traffic totals for Organizing Small: unique IP addresses, page views and unique visitors."
+  title="网站统计"
+  description="Organizing Small 的公开访问数据：独立 IP、页面浏览量和独立访客。"
   robots="noindex, follow"
 >
   <section class="stats-section">
     <div class="stats-header">
       <div>
-        <h1>📊 Site Statistics</h1>
-        <p class="stats-description">A simple, privacy-friendly look at how the site is being read.</p>
+        <h1>📊 网站统计</h1>
+        <p class="stats-description">以简单、注重隐私的方式了解网站的阅读情况。</p>
       </div>
-      <button id="stats-refresh" type="button" class="refresh-button">Refresh</button>
+      <button id="stats-refresh" type="button" class="refresh-button">刷新</button>
     </div>
 
-    <p id="stats-status" class="stats-status" role="status" aria-live="polite">Loading statistics…</p>
+    <p id="stats-status" class="stats-status" role="status" aria-live="polite">正在加载统计…</p>
 
     <div class="stats-grid">
       <article class="stat-card" data-stats="today">
-        <h2>Today</h2>
-        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
-        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
-        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
-        <p class="stat-note" id="stats-yesterday">Yesterday: 0</p>
+        <h2>今日</h2>
+        <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
+        <p class="stat-note" id="stats-yesterday">昨日：0 次浏览</p>
       </article>
 
       <article class="stat-card" data-stats="last7">
-        <h2>Last 7 days</h2>
-        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
-        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
-        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+        <h2>近 7 天</h2>
+        <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="last30">
-        <h2>Last 30 days</h2>
-        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
-        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
-        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+        <h2>近 30 天</h2>
+        <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
 
       <article class="stat-card" data-stats="allTime">
-        <h2>All time</h2>
-        <div class="stat-row"><span>Unique IPs</span><strong data-metric="ips">0</strong></div>
-        <div class="stat-row"><span>Page views</span><strong data-metric="pv">0</strong></div>
-        <div class="stat-row"><span>Unique visitors</span><strong data-metric="uv">0</strong></div>
+        <h2>累计</h2>
+        <div class="stat-row"><span>独立 IP</span><strong data-metric="ips">0</strong></div>
+        <div class="stat-row"><span>浏览量</span><strong data-metric="pv">0</strong></div>
+        <div class="stat-row"><span>独立访客</span><strong data-metric="uv">0</strong></div>
       </article>
     </div>
 
     <section class="stats-panel">
-      <h2>Page views in the last 30 days</h2>
+      <h2>近 30 天浏览量</h2>
       <div class="chart-scroll">
-        <div id="stats-chart" class="stats-chart" aria-label="Daily page views over the last 30 days"></div>
+        <div id="stats-chart" class="stats-chart" aria-label="近 30 天每日浏览量"></div>
       </div>
     </section>
 
     <section class="stats-panel">
-      <h2>Most-read pages in the last 30 days</h2>
-      <div id="stats-top-message" class="empty-message">Loading…</div>
+      <h2>近 30 天阅读最多的页面</h2>
+      <div id="stats-top-message" class="empty-message">加载中…</div>
       <table class="top-pages-table">
         <thead>
           <tr>
-            <th scope="col">Page</th>
-            <th scope="col">Page views</th>
+            <th scope="col">页面</th>
+            <th scope="col">浏览量</th>
           </tr>
         </thead>
         <tbody id="stats-top-body"></tbody>
@@ -71,12 +71,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </section>
 
     <section class="stats-panel stats-notes">
-      <h2>How these numbers work</h2>
+      <h2>统计口径说明</h2>
       <ul>
-        <li><strong>PV</strong> counts every page load.</li>
-        <li><strong>UV</strong> counts unique visitor cookies; one person on several devices may count more than once.</li>
-        <li><strong>Unique IP</strong> counts distinct network addresses after they are hashed. Raw IP addresses are never stored or displayed.</li>
-        <li>Counts start from the day this statistics page was deployed. Known crawlers and prefetch requests are excluded.</li>
+        <li><strong>PV</strong> 统计每次页面加载。</li>
+        <li><strong>UV</strong> 按独立访客 Cookie 计数；同一人在不同设备上可能被算作多位访客。</li>
+        <li><strong>独立 IP</strong> 按哈希后的不同网络地址计数。原始 IP 地址不会被存储或展示。</li>
+        <li>数据从统计功能部署当天开始累计。已知爬虫和预取请求不计入。</li>
       </ul>
     </section>
   </section>
@@ -89,7 +89,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   const topBody = document.getElementById('stats-top-body');
   const topMessage = document.getElementById('stats-top-message');
   const yesterdayEl = document.getElementById('stats-yesterday');
-  const formatter = new Intl.NumberFormat('en-US');
+  const formatter = new Intl.NumberFormat('zh-CN');
 
   function fillCard(scope, values) {
     const card = document.querySelector(`[data-stats="${scope}"]`);
@@ -108,7 +108,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     daily.forEach((item, index) => {
       const column = document.createElement('div');
       column.className = 'chart-column';
-      column.title = `${item.day}: ${formatter.format(item.pv)} page views`;
+      column.title = `${item.day}：${formatter.format(item.pv)} 次浏览`;
 
       const bar = document.createElement('div');
       bar.className = 'chart-bar';
@@ -127,7 +127,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   function renderTopPages(pages) {
     if (!topBody || !topMessage) return;
     if (!Array.isArray(pages) || pages.length === 0) {
-      topMessage.textContent = 'No page views recorded yet.';
+      topMessage.textContent = '暂无浏览记录。';
       topBody.replaceChildren();
       return;
     }
@@ -152,7 +152,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   async function loadStats() {
     if (!statusEl || !refreshButton) return;
-    statusEl.textContent = 'Loading statistics…';
+    statusEl.textContent = '正在加载统计…';
     refreshButton.disabled = true;
 
     try {
@@ -166,14 +166,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       fillCard('allTime', data.allTime);
 
       if (yesterdayEl && data.yesterday) {
-        yesterdayEl.textContent = `Yesterday: ${formatter.format(data.yesterday.pv)} page views`;
+        yesterdayEl.textContent = `昨日：${formatter.format(data.yesterday.pv)} 次浏览`;
       }
 
       renderDaily(data.daily);
       renderTopPages(data.topPages);
-      statusEl.textContent = `Updated ${new Date(data.generatedAt).toLocaleString()}`;
+      statusEl.textContent = `更新于 ${new Date(data.generatedAt).toLocaleString('zh-CN')}`;
     } catch {
-      statusEl.textContent = 'Statistics are temporarily unavailable. Please try again.';
+      statusEl.textContent = '统计暂时不可用，请稍后重试。';
     } finally {
       refreshButton.disabled = false;
     }
